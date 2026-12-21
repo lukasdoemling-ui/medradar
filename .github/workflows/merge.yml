@@ -1,0 +1,37 @@
+name: Feeds zusammenführen
+
+on:
+  schedule:
+    - cron: "41 6 * * *"   # täglich ca. 07:41 / 08:41 Uhr deutscher Zeit (nach den Einzel-Feeds)
+  workflow_dispatch: {}     # zusätzlich manuell startbar ("Run workflow")
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Feeds zusammenführen (ohne KI, kostenlos)
+        run: node merge.mjs
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "medradar-bot"
+          git config user.email "medradar-bot@users.noreply.github.com"
+          git add feed.json
+          git diff --cached --quiet || git commit -m "Feed zusammengeführt $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -X theirs origin main || { git rebase --abort; git pull --no-rebase -X ours origin main; }
+            sleep 5
+          done
+          exit 1
