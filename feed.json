@@ -1,15 +1,75 @@
 {
  "version": 1,
- "generated": "2026-12-21T14:57:25.879Z",
+ "generated": "2026-12-22T14:36:43.268Z",
  "quellen": {
-  "ou": "2026-12-21T10:42:00.548Z",
-  "uro": "2026-12-21T10:41:49.438Z",
-  "vis": "2026-12-21T10:58:30.319Z",
+  "ou": "2026-12-22T10:21:00.060Z",
+  "uro": "2026-12-22T10:21:14.667Z",
+  "vis": "2026-12-22T10:33:12.185Z",
   "inn": "2026-12-21T13:48:08.346Z",
-  "phy": "2026-12-21T14:55:08.892Z"
+  "phy": "2026-12-22T10:15:57.732Z"
  },
  "hinweis": "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere und Physio Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
  "items": [
+  {
+   "id": "pm43080062",
+   "typ": "studie",
+   "status": "RCT · Indian J Pharmacol",
+   "datum": "2026-12",
+   "bereich": [
+    "ou-knie"
+   ],
+   "titel": "Vergleichende Wirksamkeit von Tapentadol versus Pregabalin als präemptive Analgesie bei totaler Knieendoprothese: Eine randomisierte, doppelblinde Nicht-Unterlegenheitsstudie.",
+   "quelle": "Chatterjee et al., Indian J Pharmacol 2027 · PMID 43080062",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43080062/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative efficacy of tapentadol versus pregabalin as preemptive analgesia in total knee arthroplasty: A randomized double-blind noninferiority trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43198393",
+   "typ": "studie",
+   "status": "RCT · J Biomech",
+   "datum": "2026-12",
+   "bereich": [
+    "ou-knie",
+    "ou-kinder",
+    "phy-knie",
+    "phy-sport",
+    "phy-kinder"
+   ],
+   "titel": "Eine neuartige Biofeedback-Intervention verbessert und erhält die Kniebeugen-Symmetrie nach einer Kreuzbandplastik: Sekundäranalyse einer randomisiert-kontrollierten Studie",
+   "quelle": "Rathod et al., J Biomech 2027 · PMID 43198393",
+   "kurz": "Es wurde untersucht, ob ein sechswöchiges Biofeedback bei beidseitigen Kniebeugen die Bewegungssymmetrie nach einer vorderen Kreuzbandrekonstruktion verbessert. Eingeschlossen waren jugendliche Sportler (Biofeedback-Gruppe n = 13, Kontrollgruppe n = 16). Bei den Symmetriemaßen zeigten sich signifikante Gruppe-×-Zeit-Interaktionen für die vertikale Bodenreaktionskraft (p < 0,001), den Knieflexionswinkel (p = 0,019) und die frontale Knie-Bewegungsreichweite (p < 0,001), nicht aber für das Kniestreckmoment (p = 0,380). Die Symmetrie der Bodenreaktionskraft und der frontalen Bewegungsreichweite verbesserte sich in der Biofeedback-Gruppe nach der Intervention und blieb zur Nachuntersuchung erhalten; die Verbesserung des Knieflexionswinkels zeigte sich erst zur Nachuntersuchung (p = 0,022).",
+   "praxis": "Die Autoren schließen, dass ein sechswöchiges Biofeedback die Symmetrie der Belastung der unteren Extremität und der frontalen Bewegung bei beidseitigen Kniebeugen nach einer Kreuzbandrekonstruktion verbessert und erhält. Sie sehen darin eine Unterstützung für den Einsatz aufgabenspezifischen Biofeedbacks zur Verbesserung der Bewegungsqualität in der Rehabilitation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43198393/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Novel Biofeedback Intervention Improves and Retains Squat Symmetry following Anterior Cruciate Ligament Reconstruction: A Secondary Analysis of a Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43212731",
+   "typ": "studie",
+   "status": "RCT · Med Sci Monit",
+   "datum": "2026-12",
+   "bereich": [
+    "ou-schulter"
+   ],
+   "titel": "Wacher interskalenärer Plexusblock ist mit veränderten perioperativen Biomarker-Antworten und einer geringeren wundbezogenen Symptomlast nach offener Rotatorenmanschetten-Rekonstruktion assoziiert.",
+   "quelle": "Tekeli et al., Med Sci Monit 2026 · PMID 43212731",
+   "kurz": "Die Studie prüfte, ob ein wacher interskalenärer Plexusblock (ISB) im Vergleich zur Allgemeinanästhesie (AN) mit einer geringeren wundbezogenen Symptomlast und veränderten Biomarker-Antworten verbunden ist. Es handelte sich um eine explorative randomisierte Studie mit 34 randomisierten Patienten (ISB n=17, AN n=17); in der Per-Protocol-Analyse blieben 15 AN- und 17 ISB-Patienten. Der TSAS-W-Score war in der ISB-Gruppe am postoperativen Tag 5 niedriger (Median 44 vs. 60, P=0,001) und am Tag 14 niedriger (Median 32 vs. 54, P=0,004). In einer post-hoc-Sensitivitätsanalyse mit allen randomisierten Teilnehmern blieb der Unterschied signifikant (Tag 5: P=0,021; Tag 14: P=0,034). ISB war in unbereinigten Analysen mit veränderten postoperativen Biomarker-Mustern assoziiert.",
+   "praxis": "Die Autoren schließen, dass wacher ISB mit niedrigeren TSAS-W-Scores und veränderten perioperativen Biomarker-Antworten nach offener Rotatorenmanschetten-Rekonstruktion assoziiert war. Die Befunde sind hypothesengenerierend und müssen in ausreichend gepowerten Studien mit validierten postoperativen Outcome-Messinstrumenten bestätigt werden. Außerdem merken die Autoren an, dass der TSAS-W für akute Schulterinzisionen nicht validiert ist.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212731/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Awake Interscalene Block Associated With Altered Perioperative Biomarker Responses and Lower Wound-Related Symptom Burden After Open Rotator Cuff Repair.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
   {
    "id": "pm43211021",
    "typ": "studie",
@@ -74,7 +134,8 @@
    "datum": "2026-12",
    "bereich": [
     "ou-endo",
-    "ou-infekt"
+    "ou-infekt",
+    "vis-periop"
    ],
    "titel": "Faktoren im Zusammenhang mit postoperativen Infektionen und Wundkomplikationen bei Patienten mit rheumatoider Arthritis: eine systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Baek et al., Nurs Open 2026 · PMID 43197706",
@@ -595,6 +656,45 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43212326",
+   "typ": "studie",
+   "status": "RCT · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "uro-prostata",
+    "uro-niere"
+   ],
+   "titel": "Auswirkung eines niedrigen versus standardmäßigen Pneumoperitoneum-Drucks bei der robotergestützten radikalen Prostatektomie auf die postoperative Nierenfunktion: eine randomisierte klinische Studie",
+   "quelle": "Zhao et al., J Robot Surg 2026 · PMID 43212326",
+   "kurz": "Fazit der Autoren: Der frühe Vorteil war gering, vorübergehend und basierte auf dem Kreatininwert; seine klinische Relevanz ist unsicher. Ein niedriger Druck ist eine akzeptable Option, aber keine Voraussetzung; ein langfristiger Nutzen ist nicht belegt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212326/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of low-pressure vs. standard-pressure pneumoperitoneum in robotic radical prostatectomy on postoperative renal function: a randomised clinical trial.",
+   "pruefung": 2,
+   "aenderung": "Ein niedriger Pneumoperitoneum-Druck kann als akzeptable Option bei der robotergestützten radikalen Prostatektomie gelten, wobei ein langfristiger Nutzen nicht belegt ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43217784",
+   "typ": "studie",
+   "status": "Meta-Analyse · Sex Med Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "uro-andro"
+   ],
+   "titel": "Erektile Dysfunktion bei jüngeren Männern im Alter von 18 bis 40 Jahren: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Jee Ngee Ling et al., Sex Med Rev 2026 · PMID 43217784",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217784/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Erectile dysfunction in younger men aged 18-40 years: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43147686",
    "typ": "studie",
    "status": "RCT · Ann Behav Med",
@@ -968,7 +1068,8 @@
    "status": "RCT · Urogynecology (Phila)",
    "datum": "2026-12",
    "bereich": [
-    "uro-blase"
+    "uro-blase",
+    "phy-becken"
    ],
    "titel": "Sakral-abdominale Elektroakupunktur bei weiblicher Belastungsinkontinenz",
    "quelle": "Jia et al., Urogynecology (Phila) 2027 · PMID 43142661",
@@ -978,6 +1079,105 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Sacral-Abdominal Electroacupuncture for Female Stress Urinary Incontinence.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43222495",
+   "typ": "studie",
+   "status": "RCT · Dis Esophagus",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-oeso",
+    "vis-periop",
+    "vis-mic"
+   ],
+   "titel": "Indocyanin-Grün-Fluoreszenzangiographie ist mit einer geringeren Anastomoseninsuffizienz nach minimalinvasiver Ösophagektomie assoziiert: Ergebnisse einer randomisierten kontrollierten Studie der Phase II.",
+   "quelle": "Kamatham et al., Dis Esophagus 2026 · PMID 43222495",
+   "kurz": "Untersucht wurde, ob eine Indocyanin-Grün-Fluoreszenzangiographie zur objektiven Beurteilung der Perfusion die Anastomoseninsuffizienz nach minimalinvasiver Ösophagektomie senkt. Es handelt sich um eine monozentrische randomisierte kontrollierte Studie der Phase II mit 80 Patienten (40 pro Gruppe). Anastomoseninsuffizienzen traten in 2/40 (5,0%) der ICG-Gruppe und 7/40 (17,5%) der Kontrollgruppe auf (OR 0,25; 95%-KI 0,05-1,28). Das 95%-Konfidenzintervall war weit und schloss den Wert 1 ein. Die Krankenhausverweildauer und die Operationsdauer unterschieden sich nicht signifikant, und es traten keine ICG-bezogenen unerwünschten Ereignisse auf.",
+   "praxis": "Die ICG-Fluoreszenzangiographie war in dieser Studie mit einer niedrigeren Rate an Anastomoseninsuffizienzen assoziiert, überwiegend vom ECCG-Typ I, ohne Verlängerung der Operationszeit und mit gutem Sicherheitsprofil. Die Autoren betonen, dass die Schätzwerte aus dieser Phase-II-Studie in ausreichend gepowerten randomisierten Studien bestätigt werden müssen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222495/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Indocyanine green fluorescence angiography is associated with reduced anastomotic leakage after minimally invasive esophagectomy: results of a phase II randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Studie stützt den Einsatz der ICG-Fluoreszenzangiographie zur Perfusionsbeurteilung bei der minimalinvasiven Ösophagektomie als möglicherweise vorteilhaft, muss aber durch größere Studien bestätigt werden."
+  },
+  {
+   "id": "pm42767841",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Med Genet",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-oeso"
+   ],
+   "titel": "Prophylaktische totale Gastrektomie bei Keimbahnträgern mit CDH1-Mutation: Ergebnisse aus 25 Jahren einer systematischen Übersichtsarbeit und Metaanalyse",
+   "quelle": "Corso et al., J Med Genet 2026 · PMID 42767841",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42767841/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prophylactic total gastrectomy in germline CDH1 carriers: results across 25 years from a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43166426",
+   "typ": "studie",
+   "status": "RCT · Patient Educ Couns",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-kolo"
+   ],
+   "titel": "Einfluss quantitativer Informationen in einer Entscheidungshilfe zur Darmkrebsvorsorge auf die informierte Entscheidungsfindung: Eine randomisierte kontrollierte Studie",
+   "quelle": "Rager et al., Patient Educ Couns 2027 · PMID 43166426",
+   "kurz": "Es wurde untersucht, ob quantitative Informationen (numerische Risiko- und Nutzenangaben mit Icon-Arrays) in einer Entscheidungshilfe zur Darmkrebsvorsorge Wissen, Übereinstimmung zwischen Vorsorgepräferenz und Vorsorgeverhalten sowie die informierte Übereinstimmung verbessern, verglichen mit einer Entscheidungshilfe mit rein verbalen Informationen. Es handelte sich um eine randomisierte kontrollierte Studie mit 728 Teilnehmenden (364 pro Gruppe) an 24 Hausarztpraxen in Zentral-Indiana. 688 Teilnehmende (344 pro Gruppe) sahen eine Entscheidungshilfe. Es gab keinen signifikanten Unterschied zwischen den Gruppen beim ausreichenden Wissen (84,0 % vs. 85,0 %, p = 0,71) oder bei der Verbesserung der Wissenswerte (mittlerer Anstieg: 3,6 vs. 3,9 richtige Antworten, p = 0,11). Auch die Übereinstimmung und die informierte Übereinstimmung unterschieden sich nicht zwischen den Gruppen.",
+   "praxis": "Quantitative Informationen in einer Entscheidungshilfe zur Darmkrebsvorsorge verbesserten weder das Wissen noch die Übereinstimmung oder die informierte Übereinstimmung. Die Autoren empfehlen, die routinemäßige Aufnahme quantitativer Informationen in solche Entscheidungshilfen zu überdenken.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43166426/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of quantitative information in a colorectal cancer screening decision aid on informed decision making: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Autoren legen nahe, dass die routinemäßige Aufnahme quantitativer Informationen in Entscheidungshilfen zur Darmkrebsvorsorge überdacht werden sollte."
+  },
+  {
+   "id": "pm43199208",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Zhonghua Nei Ke Za Zhi",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-hpb"
+   ],
+   "titel": "Management-Standards und Qualitätskontrollindex für die klinische Anwendung von Ablationstechniken bei der Behandlung von Leberkrebs (Ausgabe 2026)",
+   "quelle": "National Center for Healthcare Quality Management in Comprehensive Interventional Radiology et al., Zhonghua Nei Ke Za Zhi 2026 · PMID 43199208",
+   "kurz": "Das Abstract nennt keine Fragestellung im engeren Sinn, kein Studiendesign und keine Fallzahl. Es beschreibt die Erstellung einer Leitlinie zur Qualitätskontrolle der Ablationstherapie bei Leberkrebs.",
+   "praxis": "Ablationstechniken sind eine wichtige Behandlungsmethode bei Leberkrebs; hohe Qualität der Ablation ist entscheidend für die Wirksamkeit. Die Leitlinie soll die standardisierte Anwendung in der klinischen Praxis fördern und die Gesamtwirksamkeit bei Patienten mit Leberkrebs verbessern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43199208/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Management standards and quality control index for the clinical application of ablation techniques in the treatment of liver cancer (2026 edition)].",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43181562",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Robot Surg",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-kolo",
+    "vis-mic"
+   ],
+   "titel": "Single-Port- versus Multi-Port-robotische kolorektale Chirurgie: systematische Übersichtsarbeit und Metaanalyse kurzfristiger perioperativer und pathologischer Ergebnisse",
+   "quelle": "Tawadros et al., J Robot Surg 2026 · PMID 43181562",
+   "kurz": "Es wird verglichen, ob sich die Single-Port- und die Multi-Port-Robotik in der kolorektalen Chirurgie kurzfristig perioperativ und pathologisch unterscheiden, da dies bisher unklar ist. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse vergleichender Studien bei Erwachsenen. Elf Berichte, die zehn unabhängige Kohorten darstellen, wurden eingeschlossen. Für die Gesamtrate postoperativer Komplikationen zeigten sich anatomie-spezifisch unpräzise Schätzungen (Kolon: RR 0,48; 95%-KI 0,17 bis 1,30; Rektum: RR 0,85; 95%-KI 0,45 bis 1,58). Die Operationszeit (MD -25,5 min; 95%-KI -52,4 bis 1,5) und die Krankenhausverweildauer (MD -0,6 Tage; 95%-KI -1,5 bis 0,2) zeigten eine hohe Heterogenität.",
+   "praxis": "Die Evidenz niedriger bis sehr niedriger Sicherheit zeigt keine statistisch signifikanten Unterschiede bei kurzfristigen Ergebnissen zwischen Single-Port- und Multi-Port-robotischer kolorektaler Chirurgie. Dieser fehlende statistische Nachweis ist wahrscheinlich durch kleine Stichproben und hohe Heterogenität bedingt und darf nicht als eindeutiger Beweis klinischer Gleichwertigkeit missverstanden werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43181562/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Single-port versus multi-port robotic colorectal surgery: a systematic review and meta-analysis of short-term perioperative and pathological outcomes.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
@@ -1985,6 +2185,183 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Incidence and risk factors of delirium in critically ill patients after neurosurgery: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43222241",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Med Internet Res",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Wirksamkeit digitaler Rehabilitationstechnologien zur Verbesserung der oberen Extremitätenfunktion und der Aktivitäten des täglichen Lebens bei Patienten nach Schlaganfall: Systematische Übersichtsarbeit und Netzwerk-Metaanalyse",
+   "quelle": "Zhang et al., J Med Internet Res 2026 · PMID 43222241",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222241/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of Digital Rehabilitation Technologies in Improving Upper Extremity Function and Activities of Daily Living in Patients After Stroke: Systematic Review and Network Meta-Analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43217493",
+   "typ": "studie",
+   "status": "Meta-Analyse · PeerJ",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-geri",
+    "phy-schmerz"
+   ],
+   "titel": "Vergleichende Wirksamkeit von sechs traditionellen chinesischen Geist-Körper-Übungstherapien auf Schlafqualität und Lebensqualität bei Patienten mittleren und höheren Alters mit Schlafstörungen: Netzwerk-Metaanalyse von 62 randomisiert kontrollierten Studien",
+   "quelle": "Sun et al., PeerJ 2026 · PMID 43217493",
+   "kurz": "Es wurde verglichen, wie wirksam sechs traditionelle chinesische Geist-Körper-Übungen (Tai Chi, Baduanjin, Liuzijue, Yijinjing, Qigong und Wuqinxi) bei Menschen mittleren und höheren Alters mit Schlafstörungen sind. Die Studie ist eine Netzwerk-Metaanalyse randomisiert kontrollierter Studien. In die Analyse wurden 56 Publikationen mit 62 randomisiert kontrollierten Studien und 4.803 Teilnehmenden eingeschlossen. Yijinjing verbesserte am stärksten die subjektive Schlafqualität, Baduanjin verlängerte die Gesamtschlafzeit und verbesserte die Lebensqualität, Tai Chi verringerte das nächtliche Wachliegen nach dem Einschlafen, und Qigong verkürzte die Einschlafzeit und verbesserte die Schlafeffizienz.",
+   "praxis": "Die Autoren schließen, dass traditionelle chinesische Geist-Körper-Übungen sichere und wirksame nicht-medikamentöse Strategien zur Verbesserung von Schlafqualität und Lebensqualität bei Menschen mittleren und höheren Alters sind. Sie empfehlen, die Übungen individuell nach spezifischen Schlafmerkmalen auszuwählen, und eine Häufigkeit von 3 bis 5 Einheiten pro Woche à 45 bis 60 Minuten über mindestens 12 Wochen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217493/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative efficacy of six traditional Chinese mind-body exercise therapies on sleep quality and quality of life in middle-aged and elderly patients with sleep disorders: a network meta-analysis of 62 randomized controlled trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43215965",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Int Soc Sports Nutr",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-sport"
+   ],
+   "titel": "Auswirkungen einer Supplementierung mit polyphenolreichen Lebensmitteln auf die Erholung nach Belastung bei Mannschaftssportlern: eine systematische Übersichtsarbeit und Dreistufen-Metaanalyse",
+   "quelle": "Wang et al., J Int Soc Sports Nutr 2026 · PMID 43215965",
+   "kurz": "Es wurde untersucht, ob polyphenolreiche Lebensmittel die Erholung nach körperlicher Belastung bei Mannschaftssportlern verbessern. Die Autoren werteten dazu systematisch die Literatur aus und führten eine Dreistufen-Metaanalyse durch, die randomisierte, placebokontrollierte Studien einschloss. Bei der Erholung der Sprungkraft (Countermovement-Jump) zeigte sich ein positiver, statistisch nicht signifikanter Effekt, mit einem breiten Konfidenzintervall. Ein kleiner, statistisch nicht signifikanter Rückgang des Muskelkaters (DOMS) wurde beobachtet. Für Kreatinkinase, Interleukin-6, Gesamtantioxidantienkapazität, Vertikalsprung und maximale isometrische Willkürkontraktion fanden sich keine signifikanten Effekte.",
+   "praxis": "Polyphenolreiche Lebensmittel zeigten positive, aber statistisch nicht signifikante Effekte auf ausgewählte Erholungsparameter. Die Evidenz bleibt für Biomarker und weitere neuromuskuläre Parameter unklar. Aufgrund der begrenzten Evidenzbasis und der niedrigen bis sehr niedrigen Sicherheit der Evidenz sollten polyphenolreiche Lebensmittel als möglicher Zusatz und nicht als etablierte eigenständige Erholungsstrategie betrachtet werden. Da die Daten überwiegend von männlichen Athleten stammen, bleibt die Übertragbarkeit auf Sportlerinnen unsicher.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43215965/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of polyphenol-rich food supplementation on post-exercise recovery in team sport athletes: a systematic review and three-level meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Polyphenolreiche Lebensmittel können als möglicher Zusatz betrachtet werden, gelten aber nicht als etablierte eigenständige Erholungsstrategie."
+  },
+  {
+   "id": "pm43221747",
+   "typ": "studie",
+   "status": "RCT · J Eval Clin Pract",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro",
+    "phy-schulter"
+   ],
+   "titel": "Effekte einer individualisierten robotergestützten Handtherapie auf die Erholung der oberen Extremität nach subakutem Schlaganfall: Eine randomisierte kontrollierte Studie mit verblindeten Assessoren",
+   "quelle": "Adar et al., J Eval Clin Pract 2026 · PMID 43221747",
+   "kurz": "Fazit der Autoren: Das Hinzufügen einer individualisierten robotergestützten Handtherapie zur konventionellen Rehabilitation ging mit größeren Verbesserungen der Erholung der oberen Extremität einher, die 6 Monate nach Studienbeginn erhalten blieben. Die Autoren weisen jedoch darauf hin, dass diese Vorteile auf die größere Gesamttherapiedosis (90 vs. 60 min/Tag) zurückzuführen sein könnten und der spezifische Beitrag der Robotik nicht isoliert werden kann. Dosisangepasste Studien sind erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43221747/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Individualized Robot-Assisted Hand Therapy on Upper-Extremity Recovery After Subacute Stroke: An Assessor-Blinded Randomized Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Studie stützt den Einsatz robotergestützter Handtherapie als Ergänzung zur konventionellen Rehabilitation nach subakutem Schlaganfall, wobei der Zusatznutzen der Robotik selbst laut den Autoren noch nicht von der höheren Therapiedosis zu trennen ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43196348",
+   "typ": "studie",
+   "status": "RCT · Cardiovasc Ther",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-kardio",
+    "phy-geri"
+   ],
+   "titel": "Die Auswirkungen von 4 Wochen Intervall-Nordic-Walking, Virtual-Reality-Exergaming und Musiktherapie-Rehabilitation auf HRV, Elektro-Echokardiographie und Belastungstoleranz bei Patienten mit Internetsucht und CHFrEF: Eine prospektive randomisierte kontrollierte Studie",
+   "quelle": "Makaremi et al., Cardiovasc Ther 2026 · PMID 43196348",
+   "kurz": "Untersucht wurde, ob 4 Wochen Virtual-Reality-Exergaming-Rehabilitation oder musiktherapiebasierte kardiovaskuläre Rehabilitation größere Verbesserungen bringen als konventionelles Intervall-Nordic-Walking, verglichen mit einer Kontrollgruppe ohne studienspezifische Rehabilitation. Eingeschlossen wurden ältere Erwachsene mit Internetsucht und chronischer Herzinsuffizienz mit reduzierter Ejektionsfraktion. Nach 4 Wochen verbesserten sich Myokardfunktion und Belastungstoleranz in der Exergaming- und der Nordic-Walking-Gruppe gegenüber der Kontrollgruppe und der Musiktherapie-Gruppe bzw. dem Ausgangswert (alle p < 0,05). Zwischen Exergaming und Nordic Walking zeigten sich bei den übrigen Vergleichen keine signifikanten Unterschiede (p > 0,05).",
+   "praxis": "Die Autoren schließen, dass die Wirksamkeit von Exergaming und Nordic Walking hinsichtlich sympathovagaler Balance und Belastungstoleranz bei älteren Patienten mit Internetsucht und CHFrEF ähnlich ist.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43196348/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Impact of 4 Weeks of the Interval Nordic Walking, Virtual Reality Exergame and Music Rehabilitation on HRV, Electro-Echocardiography and Exercise Tolerance Capacity Among Internet Addiction Patients With CHFrEF: A Prospective Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit könnten je nach verfügbaren Einrichtungen Nordic Walking oder Virtual-Reality-Exergaming als Strategien in kardiovaskuläre Gesundheitsprogramme für diese Patientengruppe aufgenommen werden."
+  },
+  {
+   "id": "pm43213809",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Neurol",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Virtuelle Realität zur Rehabilitation der einseitigen räumlichen Vernachlässigung nach Schlaganfall: systematische Übersichtsarbeit und Metaanalyse randomisierter Studien",
+   "quelle": "Liang et al., Front Neurol 2026 · PMID 43213809",
+   "kurz": "Die Arbeit fragt, ob VR-basierte Rehabilitation die einseitige räumliche Vernachlässigung nach Schlaganfall verbessert, mit besonderem Blick auf alltagsnah beobachtete funktionelle Ergebnisse (Catherine Bergego Scale). Eingeschlossen wurden randomisierte Studien; die Metaanalyse umfasst 5 Studien mit 129 Teilnehmenden. Auf der Catherine Bergego Scale zeigte sich unter VR eine kleine Reduktion der Werte (MD -1,65 Punkte; 95%-KI -3,21 bis -0,09; p = 0,04; I² = 0 %). Für den Line Bisection Test, den Behavioral Inattention Test und den Star Cancellation Test fanden sich keine signifikanten Gruppenunterschiede.",
+   "praxis": "Ausgewählte VR-Protokolle können laut den Autoren einen kleinen Nutzen bei alltagsnah beobachteter, vernachlässigungsbedingter Beeinträchtigung haben. Die aktuelle randomisierte Evidenz belegt jedoch weder einen geräteunabhängigen klinischen Nutzen, noch einen Immersionsgradienten, noch eine klinisch bedeutsame Verbesserung durch die Differenz von 1,65 Punkten auf der CBS. Die Autoren fordern größere multizentrische Studien mit standardisierten ökologischen Outcomes, transparenten Messversionen, abhängigkeitsbewussten Analysen und mindestens 3 Monaten Nachbeobachtung.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43213809/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Virtual reality for post-stroke unilateral spatial neglect: a systematic review and meta-analysis of randomized trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt VR nur als möglicherweise kleine Ergänzung bei alltagsnaher Vernachlässigung, ohne klinisch bedeutsamen oder geräteunabhängigen Nutzen zu belegen."
+  },
+  {
+   "id": "pm43194622",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Respiration",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-kardio"
+   ],
+   "titel": "Management der Bronchiektasie bei Erwachsenen: Konsensbasierte Leitlinien der Deutschen Atemwegsliga",
+   "quelle": "Ringshausen et al., Respiration 2026 · PMID 43194622",
+   "kurz": "Fazit der Autoren: Ziel ist eine umfassende, konsensbasierte und patientenzentrierte Versorgung, die individuelle Risiken und Bedürfnisse berücksichtigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194622/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Management of Adult Bronchiectasis: Consensus-Based Guidelines of the German Respiratory Society.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43202109",
+   "typ": "studie",
+   "status": "RCT · Front Immunol",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro",
+    "phy-geri"
+   ],
+   "titel": "\"Geist-regulierende Akupunktur\" verbessert post-Schlaganfall-Depression und neurologische Defizite bei älteren Patienten über die Regulation der darmmikrobiota-vermittelten neuroimmunen Homöostase: eine randomisierte kontrollierte Studie",
+   "quelle": "Xie et al., Front Immunol 2026 · PMID 43202109",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43202109/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "\"Mind-regulating acupuncture\" ameliorates post-stroke depression and neurological deficits in elderly patients via regulating gut microbiota-mediated neuroimmune homeostasis: a randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43192962",
+   "typ": "studie",
+   "status": "RCT · Int J Nurs Pract",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-kardio"
+   ],
+   "titel": "Der Effekt von zwei unterschiedlichen Atemtechniken und der Oberkörpervorlage-Position auf physiologische Parameter bei Patienten mit chronisch obstruktiver Lungenerkrankung (COPD): eine randomisierte kontrollierte Studie",
+   "quelle": "Yukselturk Simsek et al., Int J Nurs Pract 2026 · PMID 43192962",
+   "kurz": "Untersucht wurden Ballonblasen (BI) und Lippenbremsatmung (PLB) in Kombination mit der nach vorn geneigten Position bei COPD-Patienten, wobei das Verhältnis FEV1/FVC als primäres Zielkriterium diente. An der randomisierten kontrollierten Studie nahmen 96 Patienten mit COPD im Stadium II-III teil, die auf BI-, PLB- oder Kontrollgruppe (je n = 32) verteilt wurden. Nach der Intervention war das an den Ausgangswert angepasste FEV1/FVC sowohl bei PLB als auch bei BI höher als in der Kontrollgruppe (jeweils p < 0,001); zwischen BI und PLB zeigte sich beim primären Ergebnis kein Unterschied. Die Belastungsfähigkeit (6-Minuten-Gehstrecke) war in beiden Interventionsgruppen ebenfalls höher als in der Kontrolle. Die Sauerstoffsättigung nach Belastung war in beiden Interventionsgruppen niedriger als in der Kontrollgruppe.",
+   "praxis": "Beide Ateminterventionen gingen mit einem höheren angepassten FEV1/FVC und einer besseren Belastungsfähigkeit einher als die übliche Versorgung. Es gibt keinen Beleg, dass BI dem PLB beim primären Ergebnis oder bei der 6-Minuten-Gehstrecke überlegen ist. Die beobachtete Sauerstoffentsättigung nach Belastung erfordert eine vorsichtige Interpretation und klinische Überwachung bei der Umsetzung.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43192962/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Effect of Two Different Breathing Techniques and the Forward-Leaning Position on Physiological Parameters in Patients With Chronic Obstructive Pulmonary Disease: A Randomised Controlled Trial.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
@@ -3114,6 +3491,26 @@
    "pruefung": 2
   },
   {
+   "id": "pm43014569",
+   "typ": "studie",
+   "status": "RCT · Radiother Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "uro-prostata"
+   ],
+   "titel": "Toxizität und patientenberichtete Lebensqualität über 12 Monate nach beckeneinschließender, einmal wöchentlicher stereotaktischer Körperbestrahlung (SBRT) im Vergleich zur konventionellen IMRT bei Hochrisiko-Prostatakarzinom: aktualisierte Ergebnisse der randomisierten Phase-II-Studie SRAM",
+   "quelle": "Poon et al., Radiother Oncol 2027 · PMID 43014569",
+   "kurz": "Verglichen wurden Toxizität über 12 Monate und patientenberichtete Lebensqualität nach beckeneinschließender SBRT versus konventioneller IMRT bei Männern mit Hochrisiko-Prostatakarzinom in der SRAM-Studie. Die Patienten wurden randomisiert 1:1 einer der beiden Behandlungen zugeteilt; ausgewertet wurden 121 Patienten (60 SBRT, 61 IMRT). Zwischen 6 und 12 Monaten nach Bestrahlung traten Grad-≥2-GI- und GU-Toxizitäten nicht signifikant unterschiedlich häufig auf (GI: 16,7 % vs. 13,1 %, p = 0,583; GU: 11,7 % vs. 16,4 %, p = 0,455); in der SBRT-Gruppe trat eine Rektumblutung Grad 3 auf. Der EPIC-Darmwert war in der SBRT-Gruppe nach 9 Monaten (83,2 vs. 92,4; p = 0,0022) und 12 Monaten (82,5 vs. 90,1; p = 0,0181) niedriger. Andere EPIC-Bereiche und IPSS-Ergebnisse waren zwischen den Gruppen weitgehend ähnlich.",
+   "praxis": "Einmal wöchentliche beckeneinschließende SBRT zeigte im Zeitraum von 6 bis 12 Monaten keinen signifikanten Unterschied bei Grad-≥2-GI- und GU-Toxizität gegenüber konventioneller IMRT, war aber mit einer schlechteren patientenberichteten Darm-Lebensqualität zwischen 9 und 12 Monaten verbunden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43014569/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Toxicity and patient-reported quality of life through 12 months following pelvis-inclusive once-weekly stereotactic body radiotherapy versus conventional IMRT for high-risk prostate cancer: updated results of the SRAM randomized phase II trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, dass die einmal wöchentliche beckeneinschließende SBRT hinsichtlich später Toxizität vergleichbar zur IMRT sein kann, jedoch mit einer schlechteren Darm-Lebensqualität einhergeht, was bei der Therapieentscheidung zu berücksichtigen ist."
+  },
+  {
    "id": "pm43076362",
    "typ": "studie",
    "status": "Meta-Analyse · Immun Inflamm Dis",
@@ -3513,6 +3910,88 @@
    "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43110143",
+   "typ": "studie",
+   "status": "RCT · Radiother Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-kolo",
+    "vis-prokto"
+   ],
+   "titel": "Qualitätskontrolle der Strahlentherapie und deren Einfluss auf lokoregionäre Rezidive bei Patienten mit Rektumkarzinom, die in der RAPIDO-Studie mit TNT oder Radiochemotherapie behandelt wurden.",
+   "quelle": "Tanaka et al., Radiother Oncol 2027 · PMID 43110143",
+   "kurz": "Es wurde untersucht, wie es um die Qualität der Strahlentherapie in der RAPIDO-Studie stand und ob sich Strahlentherapie-Faktoren auf die lokoregionäre Rezidivrate auswirkten. Die Studie umfasste 920 Patienten mit lokal fortgeschrittenem Rektumkarzinom mit hohem Risiko, die Total neoadjuvante Therapie (TNT) oder Radiochemotherapie (RCT) erhielten, gefolgt von einer Operation. Die Qualität der Strahlentherapie war zwischen beiden Armen vergleichbar. Ein nicht abgegrenztes CTV war in beiden Armen mit lokoregionären Rezidiven assoziiert. Keiner der untersuchten Faktoren erklärte den Unterschied der lokoregionären Rezidivrate zwischen den Armen, und die meisten Rezidive traten im Bestrahlungsfeld auf.",
+   "praxis": "Die untersuchten Strahlentherapie-Faktoren erklärten die erhöhte Rate lokoregionärer Rezidive im TNT-Arm nicht.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43110143/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Radiotherapy quality control and the impact on locoregional recurrences in patients with rectal cancer treated with TNT or chemoradiotherapy in the RAPIDO trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43070035",
+   "typ": "studie",
+   "status": "RCT · J Evid Based Med",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-periop",
+    "vis-notfall"
+   ],
+   "titel": "Elektroakupunktur bei postoperativem Ileus nach offener dorsaler Lumbalchirurgie: Eine multizentrische randomisierte kontrollierte Studie",
+   "quelle": "Ding et al., J Evid Based Med 2026 · PMID 43070035",
+   "kurz": "Untersucht wird, ob Elektroakupunktur (EA) bei Patienten nach offener dorsaler Lumbalchirurgie einen postoperativen Ileus (POI) verhindern kann. Es handelt sich um eine multizentrische randomisierte kontrollierte Studie an 4 Krankenhäusern in China mit 1:1-Randomisierung in eine EA-Gruppe und eine Scheinakupunktur-Gruppe (SA); in die Auswertung (full analysis set) gingen 497 Teilnehmer ein. In der EA-Gruppe setzten Blähungen (erster Windabgang) und Stuhlgang früher ein als in der SA-Gruppe (Blähungen: Median 18,04 h vs. 22,11 h, Differenz -3,64 h; Stuhlgang: 42,18 h vs. 45,87 h, Differenz -4,53 h; jeweils p < 0,001). Auch die Kosterholung war in der EA-Gruppe schneller, und gastrointestinale Nebenwirkungen wie Übelkeit/Erbrechen, Bauchschmerzen, Blähungsbauch sowie Wundschmerzen traten seltener auf (alle p < 0,05).",
+   "praxis": "Die Autoren schließen, dass EA die Zeit bis zur gastrointestinalen Erholung verkürzt und die Häufigkeit postoperativer gastrointestinaler Nebenwirkungen bei Patienten nach Lumbalchirurgie reduziert.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43070035/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Electroacupuncture for Postoperative Ileus Following Open Posterior Lumbar Surgery: A Multicenter Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43103490",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Nutr ESPEN",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-oeso",
+    "vis-mic"
+   ],
+   "titel": "Cut-and-push-Entfernung perkutaner endoskopischer Gastrostomie-Sonden bei Kindern: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Hogerwerf et al., Clin Nutr ESPEN 2026 · PMID 43103490",
+   "kurz": "Die Arbeit untersucht Wirksamkeit und Sicherheit der Cut-and-push-Methode zur Entfernung perkutaner endoskopischer Gastrostomie-Sonden bei Kindern, ohne Narkose. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse von fünf Studien mit insgesamt 392 Kindern. Die gepoolte Versagensrate lag bei 5% (95%-KI: 1-18%), die Komplikationsrate bei 7% (95%-KI: 2-22%), jeweils bei sehr geringer Evidenzsicherheit und hoher Heterogenität. Zu den schweren Komplikationen zählten Perforationen von Ösophagus, Magen und Duodenum (n = 4), eine tracheoösophageale Fistel (n = 1), Ösophagusstenosen (n = 4) und ein Todesfall (n = 1).",
+   "praxis": "Die Cut-and-push-Methode zeigt bei Kindern variable Versagens- und Komplikationsraten, wobei auch schwere Komplikationen berichtet wurden und die Evidenzsicherheit sehr gering ist. Die Autoren halten eine sorgfältige Patientenauswahl, eine verbesserte Risikostratifizierung und ein standardisiertes radiologisches Follow-up bei röntgendichten Bumpern für erwägenswert, bis robustere Evidenz vorliegt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43103490/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cut-and-push removal of percutaneous endoscopic gastrostomy tubes in children: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, bei der Cut-and-push-Methode bei Kindern sorgfältig auszuwählen und radiologisch nachzukontrollieren, bis belastbarere Daten vorliegen."
+  },
+  {
+   "id": "pm43025549",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Nutr ESPEN",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-kolo",
+    "vis-periop"
+   ],
+   "titel": "Effekt der präoperativen Kohlenhydratbeladung auf metabolische, entzündliche und klinische Erholungsergebnisse in der Kolorektalchirurgie: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Alzaghateet et al., Clin Nutr ESPEN 2026 · PMID 43025549",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Kohlenhydratbeladung mit niedrigerem postoperativem CRP und kürzerer Krankenhausverweildauer assoziiert war. Wegen erheblicher Heterogenität und fehlender signifikanter Unterschiede bei einigen Ergebnissen raten sie zu vorsichtiger Interpretation; weitere randomisierte Studien seien nötig, um die Befunde zu bestätigen und die Mechanismen zu klären.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43025549/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of preoperative carbohydrate loading on metabolic, inflammatory, and clinical recovery outcomes in colorectal surgery: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt den Einsatz der präoperativen Kohlenhydratbeladung im Rahmen von ERAS-Protokollen bei elektiver Kolorektalchirurgie, wobei die Autoren die Befunde wegen der Heterogenität nur vorsichtig bewerten.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43044180",
@@ -4205,6 +4684,109 @@
    "pruefung": 2
   },
   {
+   "id": "pm43168664",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Public Health",
+   "datum": "2026-11",
+   "bereich": [
+    "phy-geri"
+   ],
+   "titel": "Optimale Übungsarten und Dosierungen zur Verbesserung der Gleichgewichtsfunktion bei älteren Menschen in stationärer Pflegeeinrichtung: ein systematischer Review und dosis-wirkungs-Netzwerk-Metaanalyse.",
+   "quelle": "Duan et al., Front Public Health 2026 · PMID 43168664",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass kombiniertes Training mit einer Dosis von etwa 710 MET-min/Woche einen vielversprechenden Ansatz zur Verbesserung des Gleichgewichts darstellen kann, und stufen die Evidenz als moderat sicher ein. Weitere hochwertige randomisierte kontrollierte Studien sind nötig, um diese Dosis-Wirkungs-Beziehungen zu bestätigen und die Übungsempfehlungen zu präzisieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43168664/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Optimal exercise types and doses for improving balance function among older adults living in residential care: a systematic review and dose-response network meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Kombiniertes Training könnte laut dieser Arbeit als vielversprechender Ansatz zur Gleichgewichtsverbesserung bei älteren Menschen in Pflegeeinrichtungen gelten, die Evidenz ist jedoch moderat und muss durch weitere Studien bestätigt werden.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43102154",
+   "typ": "studie",
+   "status": "RCT · West J Nurs Res",
+   "datum": "2026-11",
+   "bereich": [
+    "phy-kinder",
+    "phy-knie",
+    "phy-sport"
+   ],
+   "titel": "Auswirkungen digitalgestützter Rehabilitationsübungen bei jugendlichen Patienten nach Operation eines Osteosarkoms der unteren Extremität",
+   "quelle": "Hou et al., West J Nurs Res 2027 · PMID 43102154",
+   "kurz": "Fazit der Autoren: Ein digitalgestütztes Rehabilitationsübungsprogramm aus plattformbasierter Übungsanleitung, Videoanleitung, Erinnerungen und Nachsorge-Begleitung kann laut den Autoren Reha-Selbstwirksamkeit und Übungsadhärenz verbessern sowie die funktionelle Erholung des Kniegelenks bei jugendlichen Patienten nach Operation eines Osteosarkoms der unteren Extremität fördern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43102154/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Digital Therapy-Based Rehabilitation Exercise on Adolescent Patients Following Lower-Extremity Osteosarcoma Surgery.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit kann ein digital unterstütztes Übungsprogramm mit Videoanleitung, Erinnerungen und Nachsorge die Übungsadhärenz und die Kniefunktion bei jugendlichen Patienten nach solchen Operationen positiv beeinflussen; Schmerzen wurden dadurch nicht signifikant beeinflusst.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200390",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-11",
+   "bereich": [
+    "phy-becken",
+    "phy-schmerz",
+    "phy-ws"
+   ],
+   "titel": "Effekte von Core-Stabilitätsübungen in Kombination mit der Muscle-Energy-Technik auf Schmerz, Leistungsfähigkeit und neurokognitive Parameter bei Personen mit chronischer Sakroiliakalgelenk-Dysfunktion: Studienprotokoll für eine randomisierte klinische Studie mit zwei Armen",
+   "quelle": "Rajabian et al., J Bodyw Mov Ther 2026 · PMID 43200390",
+   "kurz": "Fazit der Autoren: Die Autoren schreiben, dass das Protokoll darauf ausgelegt ist zu prüfen, ob das Hinzufügen von CSE zur MET im Vergleich zur MET allein zusätzliche körperliche und neurokognitive Vorteile bringt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200390/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of core stability exercises combined with muscle energy technique on pain, performance, and neurocognitive parameters in individuals with chronic sacroiliac joint dysfunction: Protocol study for a two-arm randomized clinical trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200403",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-11",
+   "bereich": [
+    "phy-neuro",
+    "phy-geri"
+   ],
+   "titel": "Die Kombination von transkranieller Gleichstromstimulation mit Physiotherapie verstärkte nicht ihre Wirkung auf die dynamische Balance bei Menschen mit Parkinson: eine Pilotstudie zu einer einzelnen Sitzung",
+   "quelle": "Torres et al., J Bodyw Mov Ther 2026 · PMID 43200403",
+   "kurz": "Fazit der Autoren: Die Kombination einer einzelnen tDCS-Sitzung mit Physiotherapie verstärkte ihre Wirkung auf die Balance bei Menschen mit Parkinson nicht.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200403/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Combining transcranial direct current stimulation with physiotherapy did not enhance its effects on dynamic balance in people with Parkinson's disease: a single session pilot study.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Pilotstudie lässt sich der zusätzliche Nutzen von tDCS zur Physiotherapie für die Balance nach einer einzelnen Sitzung nicht bestätigen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43051037",
+   "typ": "studie",
+   "status": "RCT · Heart Lung",
+   "datum": "2026-11",
+   "bereich": [
+    "phy-kardio"
+   ],
+   "titel": "Integration des Common-Sense-Modells der Selbstregulation in ein frühes, progressives Mobilisationsprogramm bei Patienten mit akuter dekompensierter Herzinsuffizienz: eine randomisierte kontrollierte Studie",
+   "quelle": "Liu et al., Heart Lung 2026 · PMID 43051037",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass das auf dem Common-Sense-Modell basierende Programm funktionelle und hämodynamische Ergebnisse sowie die Einstellung zum Training verbesserte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43051037/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Integrating the common-sense model of self-regulation into early progressive mobilization program in patients hospitalized for acute decompensated heart failure: a randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43016107",
    "typ": "studie",
    "status": "RCT · Phys Ther",
@@ -4240,6 +4822,27 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Internet-Delivered Cognitive Behavioral Therapy for Pediatric Chronic Pain: A Systematic Review and Meta-Analysis.",
    "pruefung": 2
+  },
+  {
+   "id": "pm43217645",
+   "typ": "studie",
+   "status": "RCT · Vopr Kurortol Fizioter Lech Fiz Kult",
+   "datum": "2026-10",
+   "bereich": [
+    "ou-trauma",
+    "ou-fuss",
+    "phy-sport"
+   ],
+   "titel": "Die Rolle der virtuellen Realität (VR) in der Rehabilitation von Sprunggelenksverletzungen, unter Verwendung des Foot and Ankle Outcome Score (FAOS) als Bewertungsinstrument (eine randomisierte klinische Kontrollstudie)",
+   "quelle": "Deme et al., Vopr Kurortol Fizioter Lech Fiz Kult 2026 · PMID 43217645",
+   "kurz": "Die Studie untersucht, welche Rolle virtuelle Realität (VR) in der Rehabilitation von Sprunggelenksverletzungen spielen kann. Es handelt sich um eine randomisierte, einfach verblindete Studie mit drei Gruppen und insgesamt 75 Patienten. 94 % der rekrutierten Teilnehmer schlossen die Studie ab. Patienten der Kontrollgruppe (konventionelle Physiotherapie) zeigten mehr Steifigkeit, Schwierigkeiten bei Beugen, Strecken, Drehen, Flexion und Extension des Fußes, sowie mehr Schwellung und Schmerzen als Patienten der VR-Gruppe und der Gruppe mit VR und Kinesiotaping. Laut Abstract verbessern VR-basierte Übungen und deren Kombination mit Kinesiotaping die Funktion des Sprunggelenks und verringern Schwierigkeiten bei alltäglicher körperlicher Aktivität.",
+   "praxis": "Die Autoren schlussfolgern, dass VR-basierte Rehabilitation in Kombination mit Kinesiotaping im kurzfristigen Verlauf deutliche Verbesserungen gegenüber der traditionellen Physiotherapie zeigt. Bereits zwei Wochen VR-Übungen können die alltägliche körperliche Aktivität deutlich verbessern. Dieser Ansatz ist besonders wirksam bei der Linderung von Schmerzen und der Reduktion von Beschwerden bei Sprunggelenksverletzungen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217645/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Role of virtual reality (VR) in ankle injury rehabilitation, utilizing foot and ankle outcome score (FAOS) as the assessment tool (a randomized clinical control study).",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
    "id": "pm42955543",
@@ -5119,6 +5722,42 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42864969",
+   "typ": "studie",
+   "status": "Meta-Analyse · BJU Int",
+   "datum": "2026-10",
+   "bereich": [
+    "uro-prostata"
+   ],
+   "titel": "Transurethrale Ultraschallablation (TULSA) beim Prostatakarzinom: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Wang et al., BJU Int 2026 · PMID 42864969",
+   "kurz": "Zusammenfassung der Evidenz zu onkologischen, funktionellen und Sicherheitsergebnissen der MRT-gesteuerten transurethralen Ultraschallablation bei primärem und rezidiviertem Prostatakarzinom. Eingeschlossen wurden 12 Studien mit 630 Patienten. Das 12-Monats-Überleben ohne klinisch signifikantes Prostatakarzinom-Rezidiv (csPCa-RFS) lag bei primärer TULSA bei 70 % (95 %-KI 50-84) und bei Salvage-TULSA bei 80 % (95 %-KI 66-89). Die Kontinenz ohne Vorlage lag bei 90 % (95 %-KI 71-97), der Erhalt der erektilen Funktion bei 81 % (95 %-KI 56-94). Schwere Nebenwirkungen Grad 3 traten bei 6 % auf (95 %-KI 4-11).",
+   "praxis": "Die primäre TULSA ist eine sichere Behandlungsmethode mit einem geringen Risiko funktioneller Morbidität. Es fehlt jedoch an Evidenz zur langfristigen onkologischen Kontrolle, und Änderungen der Behandlungstechnik und der Ablationsparameter sind noch experimentell. Für die Salvage-TULSA liegen weniger Daten vor.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42864969/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Transurethral ultrasound ablation (TULSA) for prostate cancer: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt die primäre TULSA als sichere Option mit geringem Risiko funktioneller Folgen, während die langfristige onkologische Wirksamkeit weiterhin nicht ausreichend belegt ist."
+  },
+  {
+   "id": "pm43222134",
+   "typ": "studie",
+   "status": "RCT · Langenbecks Arch Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "uro-blase"
+   ],
+   "titel": "The efficacy of regular lidocaine gel delivery via drug-injectable catheter set for postoperative catheter-related urethral pain in male patients undergoing transurethral resection of the bladder tumor.",
+   "quelle": "Park et al., Langenbecks Arch Surg 2026 · PMID 43222134",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222134/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
    "id": "pm42963292",
    "typ": "studie",
    "status": "Meta-Analyse · Ultrasound Med Biol",
@@ -5539,6 +6178,47 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42900776",
+   "typ": "studie",
+   "status": "RCT · Diabetes Care",
+   "datum": "2026-10",
+   "bereich": [
+    "vis-adipo",
+    "vis-endokrin"
+   ],
+   "titel": "Prädiktoren für Remission und Rückfall des Typ-2-Diabetes nach metabolisch-bariatrischer Chirurgie oder medizinisch-lebensstilbezogener Therapie in der ARMMS-T2D-Studie",
+   "quelle": "Simonson et al., Diabetes Care 2027 · PMID 42900776",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Ausgangsmerkmale, die Remission und späteren Rückfall vorhersagen, bei der individualisierten Auswahl der Diabetes-Behandlung helfen sollten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42900776/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Predictors of Type 2 Diabetes Remission and Relapse After Metabolic-Bariatric Surgery or Medical-Lifestyle Therapy in the ARMMS-T2D Study.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass Diabetesdauer, Insulinbedarf und Gewichtsverlauf nach einem Jahr Hinweise auf die Wahrscheinlichkeit einer Remission geben können, was bei der Therapieauswahl berücksichtigt werden könnte.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42913857",
+   "typ": "studie",
+   "status": "RCT · J Stomatol Oral Maxillofac Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "vis-periop",
+    "vis-mic"
+   ],
+   "titel": "Sicherheit und Wirksamkeit von adjuvanter prophylaktischer Gabe von Nitroimidazolen bei der Resektion intraoraler Tumoren mit niedrigem Risiko: eine randomisierte kontrollierte Studie",
+   "quelle": "Ju et al., J Stomatol Oral Maxillofac Surg 2026 · PMID 42913857",
+   "kurz": "Verglichen wurden Metronidazol, Tinidazol und Ornidazol als adjuvante Prophylaxe zur Verhinderung von Operationswundinfektionen nach intraoraler Tumorresektion mit niedrigem Risiko, jeweils zusätzlich zu einer perioperativen Cefazolin-Prophylaxe, gegenüber einer Kontrollgruppe mit Cephalosporin allein. Es handelte sich um eine prospektive, randomisierte, einfach verblindete, monozentrische explorative Studie mit 160 randomisierten Erwachsenen. In der Analyse wurden 157 Patienten berücksichtigt, von denen 146 (93,0 %) die 30-tägige Nachbeobachtung abschlossen. Die kumulative Inzidenz von Wundinfektionen unterschied sich zwischen den vier Gruppen nicht signifikant (P = 0,781): 2,6 % (Ornidazol), 5,1 % (Metronidazol), 2,5 % (Tinidazol) und 7,5 % (Kontrolle).",
+   "praxis": "Die adjuvante Nitroimidazol-Prophylaxe senkte die Inzidenz von Wundinfektionen nicht signifikant. Aufgrund der breiten Konfidenzintervalle und der begrenzten statistischen Power können ein klinisch bedeutsamer Nutzen oder Schaden nicht ausgeschlossen werden. Die Befunde müssen in größeren, ausreichend powerten Studien bestätigt werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42913857/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Safety and efficacy of adjunctive prophylactic nitroimidazoles in low-risk intraoral tumor resection: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43199912",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Cancer",
@@ -5886,6 +6566,64 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43218439",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "ou-knie"
+   ],
+   "titel": "Rückkehr-zum-Spiel-Rate und Zeit bis zur Rückkehr zum Spiel nach vorderer Kreuzbandrekonstruktion bei professionellen Fußballspielern: eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Cao et al., BMC Musculoskelet Disord 2026 · PMID 43218439",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass professionelle Fußballspieler nach einer Kreuzbandrekonstruktion eine hohe Rückkehrrate zum Sport von etwa 92 % zeigen. Die Rückkehrzeiten variierten je nach Definition der Rückkehr zum Sport und Behandlungsform, wobei die Rückkehr zu offiziellen Pflichtspielen und Begleiteingriffe mit längeren Erholungszeiten einhergingen. Die Ergebnisse liefern aktualisierte Richtwerte und können Klinikern bei der Planung individueller Rückkehrstrategien helfen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218439/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Return-to-play rate and time to return to play after anterior cruciate ligament reconstruction in professional football players: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43218412",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "ou-trauma",
+    "ou-alter"
+   ],
+   "titel": "Proximale Femurgeometrie und Hüftfrakturrisiko bei niederenergetischen Traumata jenseits der Knochendichte: eine aktualisierte und erweiterte systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Jokar et al., BMC Musculoskelet Disord 2026 · PMID 43218412",
+   "kurz": "Fazit der Autoren: Die konventionelle proximale Femurgeometrie, insbesondere längen- und breitenbasierte Parameter, kann frakturrelevante strukturelle Informationen über die BMD hinaus liefern. Die erhebliche Heterogenität und die die Nulllinie überschreitenden Prädiktionsintervalle schränken die Verallgemeinerbarkeit der gepoolten Schätzer jedoch ein. Die Evidenz ist für die Hüftachsenlänge am stärksten und für die Schenkelhalsbreite etwas schwächer, während sie für die Schenkelhalsachsenlänge und den Schenkelhals-Schaft-Winkel weniger konsistent ist. Diese Messgrößen sollten daher als ergänzende, nicht als eigenständige Marker des Frakturrisikos betrachtet werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218412/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Proximal femoral geometry and low-trauma hip fracture risk beyond bone mineral density: an updated and expanded systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43214118",
+   "typ": "studie",
+   "status": "RCT · Clin Orthop Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "ou-endo"
+   ],
+   "titel": "Minimales wirksames Volumen von Ropivacain für den ultraschallgesteuerten transmuskulären Quadratus-lumborum-Block bei totalem Hüftgelenkersatz: eine randomisierte klinische Studie",
+   "quelle": "Li et al., Clin Orthop Surg 2026 · PMID 43214118",
+   "kurz": "Die Studie untersuchte das minimale wirksame Volumen von 0,33 %igem Ropivacain (MEV90), das bei 90 % der Patienten einen erfolgreichen transmuskulären Quadratus-lumborum-Block bei Patienten mit totalem Hüftgelenkersatz ermöglicht. Es handelte sich um eine randomisierte Studie mit sequenziellem Design (biased coin up-and-down), an der 51 Patienten analysiert wurden. Das MEV90 betrug 28,81 mL (95 %-KI 27,90 bis 30,03), das MEV95 29,45 mL (95 %-KI 28,70 bis 30,49) und das MEV99 30,69 mL (95 %-KI 28,95 bis 30,90). Eine Lösung mit 0,33 %igem Ropivacain in 28,81 mL kann laut Abstract bei 90 % der Patienten einen erfolgreichen Block bewirken.",
+   "praxis": "Die Autoren schließen, dass 0,33 %iges Ropivacain in 28,81 mL bei 90 % der Patienten mit totalem Hüftgelenkersatz einen erfolgreichen transmuskulären Quadratus-lumborum-Block ergeben kann. Sie weisen selbst darauf hin, dass viele veröffentlichte Studien unterschiedliche Volumina verwendet haben und die Befunde in größeren und weiterführenden Studien überprüft werden sollten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43214118/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Minimum Effective Volume of Ropivacaine for Ultrasound-Guided Transmuscular Quadratus Lumborum Block in Total Hip Arthroplasty: A Randomized Clinical Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43207045",
    "typ": "studie",
    "status": "Meta-Analyse · J Orthop Surg Res",
@@ -5968,7 +6706,9 @@
    "status": "RCT · J Bodyw Mov Ther",
    "datum": "2026-09",
    "bereich": [
-    "ou-schulter"
+    "ou-schulter",
+    "phy-schulter",
+    "phy-sport"
    ],
    "titel": "Wirksamkeit eines sportspezifischen Übungsprogramms für Überkopfsportler mit einseitigen subakromialen Schulterschmerzen: Eine randomisierte kontrollierte Pilotstudie",
    "quelle": "Guérineau et al., J Bodyw Mov Ther 2026 · PMID 43200302",
@@ -6905,6 +7645,27 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43199934",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Urol",
+   "datum": "2026-09",
+   "bereich": [
+    "uro-funktion",
+    "uro-rekon"
+   ],
+   "titel": "Behandle (den ganzen) mich: Eine systematische Übersichtsarbeit und qualitative metaethnographische Synthese der Erfahrungen von Frauen mit POP, SUI oder Mesh-Komplikationen im Kontext chirurgischer Behandlung",
+   "quelle": "Budds et al., BMC Urol 2026 · PMID 43199934",
+   "kurz": "Fazit der Autoren: Chirurgische Ergebnisse lassen sich laut den Autoren nicht allein über die Erfassung klinischer Symptome verstehen; die Wahrnehmung der Erkrankung ist eng mit den Erfahrungen der Versorgung und den sozialen Rollen der Frauen verbunden. Die Autoren betonen, wichtig sei zu bestimmen, was Frauen als gutes Operationsergebnis wichtig ist, und Bedingungen zu schaffen, in denen sie ihre Bedürfnisse mitteilen können. Ein validiertes PROM und PREM könne helfen, funktionelle und lebensqualitätsbezogene Ergebnisse vor und nach der Operation zu erfassen und Gespräche mit Behandelnden zu unterstützen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43199934/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Treat (the whole of) me: a systematic review and qualitative meta-ethnographic synthesis of the experiences of women with POP, SUI or mesh complications in the context of surgical treatment.",
+   "pruefung": 2,
+   "aenderung": "Laut den Autoren unterstützt die Arbeit den Nutzen eines validierten PROM und PREM, um Ergebnisse aus Sicht der betroffenen Frauen zu erfassen und Gespräche über ihre Bedürfnisse zu fördern.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43086749",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Cancer",
@@ -7103,7 +7864,8 @@
    "bereich": [
     "uro-blase",
     "uro-funktion",
-    "uro-rekon"
+    "uro-rekon",
+    "phy-becken"
    ],
    "titel": "Auswirkungen verschiedener Beckenbodentrainingsformen und kombinierter Behandlungsschemata auf Muskelkraft, Funktion und Rezidivrate bei Patientinnen mit Belastungsinkontinenz nach vaginaler Entbindung",
    "quelle": "Li et al., Clinics (Sao Paulo) 2026 · PMID 42700545",
@@ -7113,6 +7875,45 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Effects of various pelvic floor muscle training forms and combined regimens on muscle strength, function, and recurrence rate in post-vaginal delivery stress urinary incontinence patients.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43212475",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Med Imaging",
+   "datum": "2026-09",
+   "bereich": [
+    "vis-kolo"
+   ],
+   "titel": "Künstliche Intelligenz zur Vorhersage der lymphovaskulären Invasion in der Bildgebung des kolorektalen Karzinoms: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Rahnama et al., BMC Med Imaging 2026 · PMID 43212475",
+   "kurz": "Es soll untersucht werden, wie gut KI-Modelle (Radiomics und Deep Learning) aus präoperativer Bildgebung (MRT, CT oder PET) eine lymphovaskuläre Invasion (LVI) beim kolorektalen Karzinom nicht-invasiv vorhersagen können. Eingeschlossen wurden Studien mit histopathologisch gesichertem Karzinom; die Fallzahl laut Abstract beträgt insgesamt 5.524 Patienten in 18 Studien. Die gepoolte Sensitivität betrug 0,77 (95%-KI: 0,70-0,82), die Spezifität 0,81 (95%-KI: 0,77-0,85). Die AUC der SROC-Kurve lag bei 0,84 (pAUC: 0,74). Bei einer Vortest-Wahrscheinlichkeit von 38% ergaben sich ein positiver prädiktiver Wert von 72% und ein negativer prädiktiver Wert von 85%. Die mittlere RQS-2.0-Bewertung lag bei 24,7 (44%), was methodische Einschränkungen der bisherigen Literatur zeigt.",
+   "praxis": "Die KI-basierte Bildanalyse zeigt laut den Autoren eine vielversprechende diagnostische Genauigkeit für die präoperative LVI-Vorhersage beim kolorektalen Karzinom und kann möglicherweise als ergänzendes Werkzeug zur Risikostratifizierung dienen. Vor einer breiteren klinischen Anwendung sind jedoch prospektive, multizentrische Validierungen in geografisch und ethnisch vielfältigen Populationen sowie standardisierte Bildgebungsprotokolle erforderlich. Alle eingeschlossenen Studien stammen aus China und sind retrospektiv, was die Übertragbarkeit der Ergebnisse einschränkt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212475/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Artificial intelligence in predicting lymphovascular invasion in colorectal cancer imaging: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse legen nahe, dass KI-Modelle künftig eine ergänzende Rolle bei der präoperativen Risikostratifizierung spielen könnten, sofern prospektive, multizentrische Validierungen dies bestätigen."
+  },
+  {
+   "id": "pm43212474",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Gastroenterol",
+   "datum": "2026-09",
+   "bereich": [
+    "vis-hpb",
+    "vis-notfall"
+   ],
+   "titel": "Mehr Berechnung, begrenzter Nutzen: Systemischer Immun-Entzündungs-Index im Vergleich zu einfacheren, aus dem Blutbild abgeleiteten Indizes zur Vorhersage des Schweregrads der akuten Pankreatitis und der kurzfristigen Mortalität (systematische Übersichtsarbeit und Metaanalyse)",
+   "quelle": "Chooklin et al., BMC Gastroenterol 2026 · PMID 43212474",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212474/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "More calculation, limited gain: systemic immune-inflammation index versus simpler blood count-derived indices for predicting acute pancreatitis severity and short-term mortality (a systematic review and meta-analysis).",
    "pruefung": 2
   },
   {
@@ -7161,13 +7962,17 @@
    "bereich": [
     "vis-hpb"
    ],
-   "titel": "Association of Alcohol Consumption with Risk of Pancreatic Cancer: A Systematic Review and Dose-Response Meta‑Analysis of Prospective Cohort Studies.",
+   "titel": "Zusammenhang zwischen Alkoholkonsum und dem Risiko für Pankreaskarzinom: Systematische Übersichtsarbeit und Dosis-Wirkungs-Metaanalyse prospektiver Kohortenstudien",
    "quelle": "Li et al., Nutr Cancer 2027 · PMID 42801473",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Alkoholkonsum das Pankreaskarzinomrisiko linear dosisabhängig zu erhöhen scheint. Die Risikoerhöhung bei leichtem Trinken war jedoch statistisch nicht signifikant.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42801473/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association of Alcohol Consumption with Risk of Pancreatic Cancer: A Systematic Review and Dose-Response Meta‑Analysis of Prospective Cohort Studies.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt einen dosisabhängigen Zusammenhang zwischen Alkoholkonsum und Pankreaskarzinomrisiko, wobei für leichten Konsum die Datenlage laut Autoren nicht eindeutig ist.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42700536",
@@ -7757,6 +8562,145 @@
    "pruefung": 2
   },
   {
+   "id": "pm43218427",
+   "typ": "studie",
+   "status": "RCT · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "phy-ws",
+    "phy-schulter",
+    "phy-kinder"
+   ],
+   "titel": "Auswirkungen des propriozeptiven neuromuskulären Fazilitations-Trainings (PNF) auf die Schulter-Propriozeption und die posturale Kontrolle bei Jugendlichen mit idiopathischer Skoliose: eine randomisiert kontrollierte Studie",
+   "quelle": "Xu et al., BMC Musculoskelet Disord 2026 · PMID 43218427",
+   "kurz": "Es wurde untersucht, ob PNF zusätzlich zur konventionellen Rehabilitation die Schulter-Propriozeption, die Kontrolle der Schulterblätter und funktionelle Ergebnisse bei Jugendlichen mit idiopathischer Skoliose verbessert. Die Studie war eine randomisiert kontrollierte Studie mit verblindeter Auswertung; 46 Jugendliche wurden randomisiert. Beide Gruppen verbesserten sich bei einigen Haltungs- und Funktionsparametern. Die PNF-Gruppe zeigte signifikant größere Verbesserungen beim Gelenkpositionssinn (ART) bei mittleren und hohen Zielwinkeln sowie stärkere Reduktionen der Schulterblatt-Balance (SBA) und des lateralen Scapula-Slide-Tests (LSST, 0°-Position). Bei Rumpfrotation (ATR) und Lebensqualität (SC-SRS-22) gab es keine Unterschiede zwischen den Gruppen.",
+   "praxis": "PNF bringt laut den Autoren zusätzlichen Nutzen für die Schulter-Propriozeption und die neuromuskuläre Kontrolle der Schulterblätter über die konventionelle Rehabilitation hinaus. Diese Verbesserungen führten jedoch nicht zu kurzfristigen Veränderungen der Rumpfrotation oder der gesundheitsbezogenen Lebensqualität. Die Autoren schlussfolgern, dass die Schulterblatt-Propriozeption einen eigenständigen, veränderbaren neuromuskulären Bereich darstellt, der möglicherweise gezielt und unabhängig von der globalen Haltungskorrektur behandelt werden muss.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218427/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of proprioceptive neuromuscular facilitation training on shoulder proprioception and postural control in adolescents with idiopathic scoliosis: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Diese Arbeit legt nahe, dass PNF als Ergänzung zur konventionellen Rehabilitation die Schulter-Propriozeption und die Schulterblattkontrolle bei Jugendlichen mit idiopathischer Skoliose gezielt verbessern kann, ohne dass sich dadurch Rumpfrotation oder Lebensqualität kurzfristig ändern."
+  },
+  {
+   "id": "pm43212639",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Adv Rheumatol",
+   "datum": "2026-09",
+   "bereich": [
+    "phy-knie",
+    "phy-schmerz"
+   ],
+   "titel": "Empfehlungen 2025 der Brasilianischen Gesellschaft für Rheumatologie zur nicht-medikamentösen Behandlung der Kniearthrose",
+   "quelle": "Fuller et al., Adv Rheumatol 2026 · PMID 43212639",
+   "kurz": "Fazit der Autoren: Die Autoren betonen, dass die Empfehlungen zwar auf einer systematischen Literaturrecherche beruhen, im Entscheidungsprozess aber auch Expertenmeinungen berücksichtigt wurden. Die Arbeitsgruppe hebt die Notwendigkeit besser konzipierter Studien hervor, um das Wissen in diesem Feld weiter zu verbessern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212639/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "2025 Recommendations of the Brazilian society of Rheumatology for the non-pharmacological treatment of knee osteoarthritis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42806072",
+   "typ": "studie",
+   "status": "RCT · Eur J Appl Physiol",
+   "datum": "2026-09",
+   "bereich": [
+    "phy-geri"
+   ],
+   "titel": "Hochvolumiges versus niedervolumiges statisches Dehnen und exzentrisches Training: Eine randomisierte kontrollierte Studie bei älteren Erwachsenen mit Hamstring-Verkürzung und möglicher Sarkopenie",
+   "quelle": "Luangpon et al., Eur J Appl Physiol 2026 · PMID 42806072",
+   "kurz": "Fazit der Autoren: Zwischen hoch- und niedervolumigem Dehnen wurde kein statistisch nachweisbarer Unterschied im Bewegungsumfang festgestellt. Explorative Analysen deuten darauf hin, dass exzentrisches Training die Kraft stärker verbesserte als die Kontrolle, während die dehnbedingten Veränderungen unterhalb der minimal nachweisbaren Veränderung blieben. Niedervolumiges Dehnen erforderte deutlich weniger wöchentliche Übungszeit; die Gleichwertigkeit beider Ansätze wurde jedoch nicht nachgewiesen. Dehnen und exzentrisches Training können daher bei älteren Erwachsenen unterschiedliche Anpassungen in Beweglichkeit und Kraft bewirken.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42806072/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "High- versus low-volume static stretching and eccentric exercise: a randomized controlled trial in older adults with hamstring tightness and possible sarcopenia.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit legt nahe, dass Dehnen und exzentrisches Training bei älteren Erwachsenen unterschiedliche Effekte auf Beweglichkeit und Kraft haben, wobei die Gleichwertigkeit von hoch- und niedervolumigem Dehnen nicht belegt ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43218520",
+   "typ": "studie",
+   "status": "RCT · J Neuroeng Rehabil",
+   "datum": "2026-09",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Vorteilhafte Effekte von acht Wochen FES-unterstütztem Radfahren auf die aerobe Kapazität und die Dicke des paretischen Quadrizeps bei Hemiparese nach Schlaganfall",
+   "quelle": "Descollonges et al., J Neuroeng Rehabil 2026 · PMID 43218520",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218520/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Beneficial effects of eight weeks of FES-assisted cycling on aerobic capacity and paretic quadriceps thickness in post-stroke hemiparesis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43180231",
+   "typ": "studie",
+   "status": "RCT · Int J Yoga Therap",
+   "datum": "2026-09",
+   "bereich": [
+    "phy-kardio",
+    "phy-schmerz"
+   ],
+   "titel": "Effekte von yogabasiertem Zwerchfellatmen und systematischer Entspannung auf Depression, Angst, Stress und krankheitsbedingte unerwünschte Ereignisse bei terminaler Niereninsuffizienz",
+   "quelle": "Joshi et al., Int J Yoga Therap 2026 · PMID 43180231",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180231/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Yoga-Based Diaphragmatic Breathing and Systematic Relaxation on Depression, Anxiety, Stress, and Disease-Related Adverse Events in End-Stage Renal Disease.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43200293",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-09",
+   "bereich": [
+    "phy-ws",
+    "phy-schmerz"
+   ],
+   "titel": "Trockenschröpftherapie bei unspezifischen chronischen Kreuzschmerzen: Eine prospektive, randomisierte, scheinkontrollierte Einfachblindstudie",
+   "quelle": "Pourahmadi et al., J Bodyw Mov Ther 2026 · PMID 43200293",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass diese kleine Überlegenheitsstudie keine statistisch signifikanten Gruppenunterschiede bei Schmerz oder Beeinträchtigung fand. Wegen der begrenzten Stichprobengröße und unpräzisen Schätzungen sind die Hauptergebnisse nach ihrer Aussage nicht schlüssig und belegen keine Gleichwertigkeit von bewegtem Trockenschröpfen und Scheinschröpfen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200293/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Dry cupping therapy for non-specific chronic low back pain: A prospective, randomized, sham-controlled, single-blind trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42721772",
+   "typ": "studie",
+   "status": "RCT · Clinics (Sao Paulo)",
+   "datum": "2026-09",
+   "bereich": [
+    "phy-kardio"
+   ],
+   "titel": "Biomarker und arterielle Steifigkeit. Eine Subanalyse der Studie „Exercise training in heart failure with reduced ejection fraction and permanent atrial fibrillation: A randomized clinical trial“",
+   "quelle": "Guimarães et al., Clinics (Sao Paulo) 2026 · PMID 42721772",
+   "kurz": "Untersucht wurde, ob ein 12-wöchiges aerobes Trainingsprogramm Entzündungs- und Neurohormon-Biomarker sowie die arterielle Steifigkeit bei Patienten mit HFrEF und permanentem Vorhofflimmern beeinflusst. Es handelt sich um eine Sekundäranalyse einer randomisierten Studie mit 26 Patienten, die die Studie abgeschlossen haben (je 13 pro Gruppe; 32 randomisiert). In der Trainingsgruppe sanken BNP, ANP, IL-6, TNF-α und Angiotensin II signifikant. In der Kontrollgruppe stiegen ANP, IL-6, TNF-α und Angiotensin II signifikant. Die arterielle Steifigkeit blieb in der Trainingsgruppe unverändert und stieg in der Kontrollgruppe an; der Unterschied zwischen den Gruppen war statistisch nicht signifikant.",
+   "praxis": "Ein 12-wöchiges aerobes Trainingsprogramm beeinflusste Entzündungs- und Neurohormon-Biomarker bei Patienten mit HFrEF und permanentem Vorhofflimmern günstig; der Effekt auf die arterielle Steifigkeit war weniger klar. Da es sich um eine Sekundäranalyse einer randomisierten Studie handelt, sollten die Befunde mit Vorsicht interpretiert werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42721772/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Biomarkers and arterial stiffness. A sub-analysis of the \"Exercise training in heart failure with reduced ejection fraction and permanent atrial fibrillation: A randomized clinical trial\".",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass ein 12-wöchiges überwachtes Ausdauertraining bei Patienten mit HFrEF und permanentem Vorhofflimmern günstige Effekte auf Entzündungs- und Neurohormon-Biomarker haben kann; für die arterielle Steifigkeit ist die Datenlage laut den Autoren unklar."
+  },
+  {
    "id": "pm43200316",
    "typ": "studie",
    "status": "RCT · J Bodyw Mov Ther",
@@ -7803,13 +8747,17 @@
    "bereich": [
     "phy-kardio"
    ],
-   "titel": "A combined virtual reality-guided breathing and range-of-motion exercise program for sleep quality in patients with heart failure: A randomized controlled trial.",
+   "titel": "Ein kombiniertes Programm aus virtual-reality-geführter Atem- und Bewegungsübung zur Verbesserung der Schlafqualität bei Patienten mit Herzinsuffizienz: eine randomisierte kontrollierte Studie",
    "quelle": "Abbasi et al., J Bodyw Mov Ther 2026 · PMID 43200335",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Untersucht wird, ob ein einmonatiges kombiniertes Programm aus VR-geführter Zwerchfellatmung und Bewegungsübungen die selbst berichtete Schlafqualität bei stabilen Herzinsuffizienz-Patienten verbessert. Es handelt sich um eine randomisierte kontrollierte Studie mit 110 Patienten (je 55 in Interventions- und Kontrollgruppe). Der Unterschied zwischen den Gruppen bei der Veränderung des PSQI-Gesamtwerts betrug -3 Punkte (95%-KI: -5,0 bis -1,0; p = 0,002) und lag damit über der minimal klinisch wichtigen Differenz von 3 Punkten. Signifikante Verbesserungen zeigten sich bei Schlafstörungen, Atemstörungen im Schlaf und Einschlafzeit. Es wurden keine unerwünschten Ereignisse berichtet.",
+   "praxis": "Ein multikomponentes Programm mit VR-geführter Atmung und Übungen war mit klinisch bedeutsamen Verbesserungen der selbst berichteten Schlafqualität bei stabilen Herzinsuffizienz-Patienten assoziiert. Da das Programm mehrere Komponenten umfasste, lässt sich der eigenständige Effekt der VR jedoch nicht isolieren.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43200335/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A combined virtual reality-guided breathing and range-of-motion exercise program for sleep quality in patients with heart failure: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Das Programm kann als Baustein zur Verbesserung der Schlafqualität bei stabiler Herzinsuffizienz betrachtet werden, wobei der Anteil der VR-Komponente offenbleibt."
   },
   {
    "id": "pm43188193",
@@ -7828,6 +8776,26 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Non-invasive stimulation techniques for fall prevention and balance control: an overview of reviews and meta-analyses.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42627620",
+   "typ": "studie",
+   "status": "Meta-Analyse · Infection",
+   "datum": "2026-08",
+   "bereich": [
+    "ou-endo",
+    "ou-infekt"
+   ],
+   "titel": "Inzidenz und mikrobiologische Ätiologie von Gefäßprothesen- und Endoprothesen-Infektionen: ein systematischer Review und eine Meta-Analyse",
+   "quelle": "Geremia et al., Infection 2026 · PMID 42627620",
+   "kurz": "Fazit der Autoren: VGEIs bleiben nach AAA-Versorgung ungewöhnlich, aber relevant, mit einer niedrigeren Inzidenz nach EVAR als nach offener Operation. Künftige Studien sollten standardisierte diagnostische Kriterien und detaillierte Angaben zur Ätiologie priorisieren, um das epidemiologische und klinische Verständnis zu verbessern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42627620/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Incidence and microbiological etiology of vascular graft and endograft infections: a systematic review and meta-analysis.",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
@@ -8799,6 +9767,106 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43200262",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-08",
+   "bereich": [
+    "phy-kardio"
+   ],
+   "titel": "Wirkung von Zwerchfelldehnung auf kardiopulmonale Parameter bei Patienten mit Folgen einer Lungentuberkulose: eine randomisierte klinische Studie",
+   "quelle": "Fiza et al., J Bodyw Mov Ther 2026 · PMID 43200262",
+   "kurz": "Untersucht wird, ob eine einzelne Sitzung mit Zwerchfelldehnung, zusätzlich zur üblichen Physiotherapie, Lungenfunktion und kardiopulmonale Parameter bei Personen mit Lungenfolgen nach Tuberkulose unmittelbar verbessert. Die Studie ist eine einfach verblindete randomisierte kontrollierte Studie mit 40 Erwachsenen (18–55 Jahre). Alle Teilnehmenden absolvierten die Intervention ohne unerwünschte Ereignisse. Die Versuchsgruppe verbesserte sich im Vergleich zur Kontrollgruppe signifikant stärker bei der Peak-Expiratory-Flow-Rate (mittlere Differenz 12,75 L/min; p = 0,008) sowie bei der Thoraxexpansion auf Achsel-, Mamillen- und Xiphoidhöhe (mittlere Differenzen 0,86 cm, p = 0,008; 0,58 cm, p = 0,031; 1,34 cm, p = 0,003). Bei Herzfrequenz und Blutdruck gab es keine signifikanten Gruppenunterschiede.",
+   "praxis": "Eine einzelne Sitzung Zwerchfelldehnung, ergänzend zur konventionellen Physiotherapie, verbesserte den expiratorischen Fluss und die Thoraxexpansion bei Personen mit Lungenfolgen nach Tuberkulose, ohne kardiovaskuläre Parameter zu beeinflussen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200262/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of diaphragmatic stretching on cardiopulmonary parameters in post-pulmonary TB sequelae patients: A randomized clinical trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, dass Zwerchfelldehnung als Ergänzung zur konventionellen Physiotherapie bei Lungenfolgen nach Tuberkulose die Atemmechanik kurzfristig verbessern kann; die Befunde beziehen sich auf eine einzelne Sitzung."
+  },
+  {
+   "id": "pm42671435",
+   "typ": "studie",
+   "status": "RCT · Obstet Gynecol",
+   "datum": "2026-08",
+   "bereich": [
+    "phy-becken"
+   ],
+   "titel": "Vibrationsinterventionen für die sexuelle und Beckenboden-Gesundheit: Eine randomisierte kontrollierte Studie",
+   "quelle": "Roberts et al., Obstet Gynecol 2027 · PMID 42671435",
+   "kurz": "Es wurde untersucht, ob die geplante Anwendung eines Vibrators zusammen mit einem Aufklärungsmerkblatt die sexuelle Funktion und Beckenbodengesundheit bei Frauen mit sexuellen Funktionsstörungen und Beckenbodenerkrankungen stärker verbessert als das Merkblatt allein. Es handelte sich um eine randomisierte kontrollierte Studie an einem Zentrum in den USA mit 84 randomisierten Teilnehmerinnen. 81 Teilnehmerinnen schlossen die Studie ab. Nach 8 Wochen war der FSFI-Gesamtwert in der Vibratorgruppe mit 22,2±7,5 signifikant höher als in der Merkblattgruppe mit 16,3±8,7 (P =,002). Die Vibratorgruppe verbesserte sich im Mittel um 8,8 Punkte, die Merkblattgruppe um 4,9 Punkte; mit normalem Gesamtwert waren 35,0 % gegenüber 12,2 % der Teilnehmerinnen (P =,02).",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42671435/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Vibrational Interventions for Sexual and Pelvic Health: A Randomized Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43200510",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Bodyw Mov Ther",
+   "datum": "2026-08",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Mobile Anwendung zur Rehabilitation der oberen Extremität nach Schlaganfall: ein systematischer Review und eine Metaanalyse",
+   "quelle": "da Silva et al., J Bodyw Mov Ther 2026 · PMID 43200510",
+   "kurz": "Fazit der Autoren: Evidenz niedriger Qualität deutet darauf hin, dass mApp-basierte Rehabilitation die motorische Beeinträchtigung der oberen Extremität nach Schlaganfall verbessert. Es werden weitere hochwertige randomisierte Studien zur Wirksamkeit von mApp auf die Aktivität der oberen Extremität nach Schlaganfall benötigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200510/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Mobile application for upper extremity rehabilitation after stroke: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit legt nahe, dass mApp-basierte Rehabilitation bei der motorischen Beeinträchtigung der oberen Extremität nach Schlaganfall hilfreich sein kann, wobei die Evidenz nur niedrige Qualität hat und für Aktivität, Kraft und Geschicklichkeit keine belastbare Verbesserung zeigt.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43200289",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Bodyw Mov Ther",
+   "datum": "2026-08",
+   "bereich": [
+    "phy-becken",
+    "phy-ws",
+    "phy-schmerz"
+   ],
+   "titel": "Zusammenhang zwischen spinopelvischer Ausrichtung und primärer Dysmenorrhoe: eine systematische Übersichtsarbeit mit Meta-Analyse",
+   "quelle": "de Souza et al., J Bodyw Mov Ther 2026 · PMID 43200289",
+   "kurz": "Die Studie untersucht, ob die spinopelvische Ausrichtung mit primärer Dysmenorrhoe (PD) zusammenhängt, und betrachtet zusätzlich Schmerzintensität, Beckenmobilität und die Morphologie der Bauchmuskeln. Es handelt sich um eine systematische Übersichtsarbeit mit Meta-Analyse, die Beobachtungsstudien einschloss; insgesamt wurden neun Studien mit 938 Teilnehmerinnen einbezogen. Frauen mit PD zeigten einen geringeren thorakalen Kyphosewinkel, eine verringerte lumbale Mobilität in der Frontalebene und eine verringerte sakrale Mobilität in der Sagittalebene. Die Dicke des M. rectus abdominis und des M. obliquus externus war bei Frauen mit PD ebenfalls geringer, und die Schmerzintensität war signifikant höher.",
+   "praxis": "Primäre Dysmenorrhoe war mit Unterschieden bei Schmerz, einigen Parametern der spinopelvischen Ausrichtung, der lumbalen Mobilität und der Dicke einiger Bauchmuskeln assoziiert. Die vorliegende Evidenz bleibt jedoch explorativ und erlaubt keine kausalen Schlussfolgerungen. Weitere Längsschnittstudien sind nötig, um die zeitlichen Zusammenhänge und die klinische Relevanz dieser Assoziationen zu klären.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200289/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association between spinopelvic alignment and primary dysmenorrhea: a systematic review with meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit bestätigt lediglich, dass bei Frauen mit primärer Dysmenorrhoe Unterschiede in Haltungs- und Mobilitätsparametern sowie in der Bauchmuskeldicke vorkommen, ohne daraus einen kausalen Behandlungsbedarf abzuleiten."
+  },
+  {
+   "id": "pm43200273",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-08",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Auswirkungen der plantaren extrakorporalen Stoßwellentherapie auf die somatosensorische Funktion, raumzeitliche Gangparameter und die posturale Stabilität bei Multipler Sklerose: Eine randomisierte kontrollierte Studie.",
+   "quelle": "Bilek et al., J Bodyw Mov Ther 2026 · PMID 43200273",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die beidseitige plantare rESWT eine nicht-invasive sensorische Vorbereitungsstrategie darstellt, die periphere kutane Schwellen senkt und zu objektiv messbaren klinischen Verbesserungen bei Gangcharakteristik und statischem Gleichgewicht bei RRMS führt. Die propriozeptive Wahrnehmung des Knies auf Gruppenebene blieb unverändert; die lokalen Korrelationsmuster legen nahe, dass individuelle Therapieantworten bei einer Untergruppe von Respondern Anpassungen der sensomotorischen Integration widerspiegeln könnten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200273/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of plantar extracorporeal shock wave therapy on somatosensory function, spatiotemporal gait parameters, and postural stability in multiple sclerosis: A randomized controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Die Studie stützt den Einsatz der plantaren rESWT als möglichen ergänzenden Ansatz zur Verbesserung von Sensibilität, Gangbild und Gleichgewicht bei RRMS, wobei die Autoren die fehlende Gruppenwirkung auf die Kniepositionswahrnehmung und den explorativen Charakter der Korrelationen ausdrücklich einschränken.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43200511",
    "typ": "studie",
    "status": "RCT · J Bodyw Mov Ther",
@@ -9630,6 +10698,26 @@
    "pruefung": 2
   },
   {
+   "id": "pm43200440",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-07",
+   "bereich": [
+    "phy-ws",
+    "phy-schmerz"
+   ],
+   "titel": "Korrelationsanalysen zwischen funktionellen und klinischen Ergebnissen nach Low-Level-Laser-Akupunktur und Trockennadelung beim chronischen zervikalen myofaszialen Schmerzsyndrom: Eine sekundäre explorative Analyse einer RCT",
+   "quelle": "Zaidi et al., J Bodyw Mov Ther 2026 · PMID 43200440",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass zwischen Schmerzintensität, funktioneller Behinderung und gesundheitsbezogener Lebensqualität stabile Zusammenhänge bestehen. Beide Interventionsgruppen zeigten ähnliche Zusammenhangsmuster. Die Ergebnisse sind jedoch als korrelative Beobachtungen zu verstehen und nicht als eindeutiger Beleg für kausale oder modalitätsspezifische Mechanismen. Da keine Korrektur für multiple Vergleiche erfolgte, sind die Ergebnisse rein deskriptiv.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200440/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Correlation Analyses between Functional and Clinical Outcomes after Low-Level Laser Acupuncture and Dry Needling in Chronic Cervical Myofascial Pain Syndrome: A secondary exploratory analysis of RCT.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43200452",
    "typ": "studie",
    "status": "RCT · J Bodyw Mov Ther",
@@ -9716,7 +10804,8 @@
    "bereich": [
     "ou-trauma",
     "ou-knie",
-    "ou-infekt"
+    "ou-infekt",
+    "vis-periop"
    ],
    "titel": "Frühe definitive Versorgung und Risiko einer tiefen Operationswundinfektion nach ORIF bei Tibiakopffrakturen: Systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Le et al., J Orthop Trauma 2027 · PMID 42320007",
@@ -10043,7 +11132,8 @@
    "status": "RCT · Urogynecology (Phila)",
    "datum": "2026-06",
    "bereich": [
-    "uro-funktion"
+    "uro-funktion",
+    "phy-becken"
    ],
    "titel": "Erreichung persönlicher Behandlungsziele bei Frauen mit Harninkontinenz nach midurethralem Schlinge-Eingriff",
    "quelle": "Shinnick et al., Urogynecology (Phila) 2027 · PMID 42319982",
@@ -10120,7 +11210,9 @@
    "status": "RCT · J Bodyw Mov Ther",
    "datum": "2026-06",
    "bereich": [
-    "inn-rheuma"
+    "inn-rheuma",
+    "phy-schmerz",
+    "phy-ws"
    ],
    "titel": "Yoga als adjuvante Therapie bei Morbus Bechterew (Ankylosierende Spondylitis): Auswirkungen auf Krankheitsaktivität, C-reaktives Protein und psychische Ergebnisse",
    "quelle": "Kapas et al., J Bodyw Mov Ther 2026 · PMID 43200414",
@@ -10153,6 +11245,45 @@
    "pruefung": 2
   },
   {
+   "id": "pm42259669",
+   "typ": "studie",
+   "status": "RCT · J Hand Ther",
+   "datum": "2026-06",
+   "bereich": [
+    "phy-schulter"
+   ],
+   "titel": "Wirksamkeit von verbalen, schriftlichen und videobasierten Schulungsmaßnahmen in der Handrehabilitation bei beruflich bedingten Verletzungen von Hand und Unterarm: Eine randomisierte kontrollierte, einfach verblindete Studie.",
+   "quelle": "Usta Ozdemir et al., J Hand Ther 2026 · PMID 42259669",
+   "kurz": "Verglichen wurden verbale, schriftliche (Merkblatt) und videobasierte Patientenschulung hinsichtlich traumabedingter Belastung, funktioneller Ergebnisse und Patientenwahrnehmung bei beruflich bedingten Hand- und Unterarmverletzungen. Die Studie war randomisiert, kontrolliert, einfach verblindet und hatte ein Parallelgruppendesign. In der Merkblatt- und der Videogruppe zeigten sich signifikante Reduktionen der IES-R-Werte innerhalb der Gruppen. Zwischen den Gruppen gab es keine signifikanten Unterschiede bei IES-R und STAI-S. Für die Spitzgriff-Kraft und den MHQ-Bereich Arbeitsfähigkeit fanden sich signifikante Gruppenunterschiede mit kleinen Effektstärken; die Patientenwahrnehmung unterschied sich nicht.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42259669/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effectiveness of verbal, written, and video-based educational interventions in hand rehabilitation for occupational hand and forearm injuries: A randomized controlled, single-blinded trial.",
+   "pruefung": 2,
+   "aenderung": "Die Wahl des Schulungsformats (verbal, Merkblatt oder Video) kann sich nach Patientenpräferenz und klinischem Kontext richten, da keine Methode klar überlegen war."
+  },
+  {
+   "id": "pm43200417",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-06",
+   "bereich": [
+    "phy-ws",
+    "phy-sport"
+   ],
+   "titel": "Unmittelbare Effekte einer yogabasierten statischen Dehnungssequenz auf die Scherbeweglichkeit der thorakolumbalen Faszie und den lumbalen Bewegungsumfang",
+   "quelle": "Schleip et al., J Bodyw Mov Ther 2026 · PMID 43200417",
+   "kurz": "Untersucht wurde, ob eine einzelne 15-minütige yogabasierte statische Dehnungssequenz die Scherbeweglichkeit der thorakolumbalen Faszie (TLF) und den lumbalen Flexions-Bewegungsumfang akut beeinflussen kann. Es handelt sich um eine randomisierte Studie mit Parallelgruppen, an der 31 gesunde Erwachsene teilnahmen. In beiden Gruppen zeigten sich kleine deskriptive Veränderungen vor und nach der Intervention bei der TLF-Scherbeweglichkeit und dem lumbalen Flexions-Bewegungsumfang. Die gemischte ANOVA ergab jedoch weder signifikante Haupteffekte für Zeit oder Gruppe noch signifikante Zeit-×-Gruppe-Interaktionen. Der Low-Back-Pain-Status beeinflusste die Ergebnisse nicht signifikant.",
+   "praxis": "Eine einzelne kurze Yoga-Einheit führte nicht zu signifikanten unmittelbaren Veränderungen der TLF-Scherbeweglichkeit oder des lumbalen Flexions-Bewegungsumfangs. Längere oder wiederholte Interventionen könnten erforderlich sein, um messbare faszale oder spinale Anpassungen nachzuweisen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200417/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Immediate effects of a yoga-based static stretching sequence on thoracolumbar fascia shear mobility and lumbar range of motion.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43200422",
    "typ": "studie",
    "status": "RCT · J Bodyw Mov Ther",
@@ -10160,13 +11291,17 @@
    "bereich": [
     "phy-geri"
    ],
-   "titel": "MUSIC-GUIDED therapy versus conventional balance TRAINING: A novel approach to fall prevention in older adults.",
+   "titel": "Musikgeführte Therapie versus konventionelles Gleichgewichtstraining: Ein neuartiger Ansatz zur Sturzprävention bei älteren Erwachsenen",
    "quelle": "Naik et al., J Bodyw Mov Ther 2026 · PMID 43200422",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Die Studie vergleicht, ob Musiktherapie in Kombination mit Laban-Bewegungsübungen das Gleichgewicht bei älteren Menschen stärker verbessert als konventionelles Gleichgewichtstraining. Es handelt sich um eine randomisierte kontrollierte Studie mit 30 gesunden Personen über 60 Jahren, die in zwei Gruppen mit je 15 Personen aufgeteilt wurden. Beide Gruppen verbesserten sich signifikant (p < 0,001) in ihren Gleichgewichtswerten. Die Gruppe mit Musiktherapie und Laban-Übungen erzielte nach der Intervention 24,66 ± 1,11 im Tinetti-Test und 13,73 ± 1,38 im Functional Reach Test, die Vergleichsgruppe 23,8 ± 1,93 bzw. 12,9 ± 2,11. Die Gruppenunterschiede waren statistisch signifikant (p = 0,006 bzw. p = 0,001).",
+   "praxis": "Musiktherapie in Kombination mit Laban-Übungen führte zu größeren Gleichgewichtsverbesserungen als konventionelles Training, mit moderaten Effektstärken bei statischen und dynamischen Messungen. Der multisensorische, kulturell anpassbare Ansatz erscheint für die Sturzprävention bei älteren Erwachsenen vielversprechend. Größere, längerfristige randomisierte kontrollierte Studien sind nötig, um den klinischen Nutzen und die Übertragbarkeit zu bestätigen.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43200422/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "MUSIC-GUIDED therapy versus conventional balance TRAINING: A novel approach to fall prevention in older adults.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Studie stützt den Einsatz von Musiktherapie mit Laban-Übungen als mögliche Ergänzung zur Gleichgewichtsschulung in der Sturzprävention, wobei die Autoren weitere größere Studien für eine sichere Übertragung in die Praxis fordern."
   },
   {
    "id": "pm43200426",
@@ -10234,7 +11369,9 @@
    "datum": "2026-05",
    "bereich": [
     "ou-knie",
-    "ou-trauma"
+    "ou-trauma",
+    "phy-knie",
+    "phy-sport"
    ],
    "titel": "Verschiedene Übungsinterventionen zur Wiederherstellung der Kniefunktion nach Rekonstruktion des vorderen Kreuzbands: Ein systematisches Review mit Netzwerk-Meta-Analyse",
    "quelle": "Si et al., Am J Phys Med Rehabil 2027 · PMID 42214450",
@@ -10738,6 +11875,25 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43200331",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-05",
+   "bereich": [
+    "phy-ws",
+    "phy-schmerz"
+   ],
+   "titel": "Auswirkungen eines 8-wöchigen 4D-Pro-Schlingentrainingsprogramms auf die Symmetrie der plantaren Druckverteilung bei Frauen mit chronischen Kreuzschmerzen: Eine randomisiert kontrollierte Studie",
+   "quelle": "Nematzadeh et al., J Bodyw Mov Ther 2026 · PMID 43200331",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200331/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of an 8-week 4D pro suspension training program on plantar pressure symmetry in women with chronic low back pain: A randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42069021",
    "typ": "studie",
    "status": "Meta-Analyse · J Arthroplasty",
@@ -10893,6 +12049,48 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm41987689",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ann R Coll Surg Engl",
+   "datum": "2026-04",
+   "bereich": [
+    "vis-hernie",
+    "vis-mic",
+    "vis-periop"
+   ],
+   "titel": "Transabdominelles präperitoneales (TAPP) versus totales extraperitoneales (TEP) Verfahren bei Leistenhernien: systematische Übersicht und Metaanalyse",
+   "quelle": "Naim et al., Ann R Coll Surg Engl 2027 · PMID 41987689",
+   "kurz": "Verglichen werden die beiden minimalinvasiven laparoskopischen Verfahren TAPP und TEP zur Leistenhernienreparatur hinsichtlich perioperativer und postoperativer Ergebnisse. Eingeschlossen wurden randomisierte kontrollierte Studien und vergleichende Kohortenstudien mit insgesamt 986 erwachsenen Patienten (TAPP 533; TEP 453) aus sieben Studien. Operationszeit, frühe postoperative Schmerzen und Krankenhausaufenthalt unterschieden sich nicht signifikant. Wundinfektionen waren selten und vergleichbar. TAPP war mit signifikant weniger Seromen assoziiert, TEP hingegen mit signifikant seltenerem skrotalem Ödem.",
+   "praxis": "TAPP und TEP zeigen vergleichbare perioperative Ergebnisse mit unterschiedlichen Komplikationsprofilen, die eine individualisierte chirurgische Entscheidung unterstützen können. Beide Verfahren gelten als sicher und wirksam; die Wahl sollte sich nach Patientenfaktoren und der Erfahrung des Chirurgen richten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41987689/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Transabdominal preperitoneal (TAPP) versus totally extraperitoneal (TEP) repair for inguinal hernia: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Wahl zwischen TAPP und TEP kann sich nach Patientenfaktoren und Chirurgenerfahrung richten, da beide Verfahren vergleichbar sicher und wirksam sind."
+  },
+  {
+   "id": "pm41942119",
+   "typ": "studie",
+   "status": "RCT · Korean J Anesthesiol",
+   "datum": "2026-04",
+   "bereich": [
+    "vis-periop",
+    "vis-mic"
+   ],
+   "titel": "Auswirkung der ERAS-Implementierung auf die Erholungsqualität nach robotisch-laparoskopischer gynäkologischer Chirurgie: eine randomisierte kontrollierte Studie",
+   "quelle": "Song et al., Korean J Anesthesiol 2026 · PMID 41942119",
+   "kurz": "Verglichen wurde die ERAS-Behandlung mit der konventionellen Versorgung bei robotischer gynäkologischer Chirurgie. Die Studie war eine randomisierte kontrollierte Studie mit Patientinnen im Alter von 20 bis 70 Jahren an einem einzelnen Zentrum in Südkorea; von 66 eingeschlossenen Patientinnen wurden 65 analysiert. Die Erholungsqualität (QoR-15-Score) war in der ERAS-Gruppe nach 24 Stunden (93 [71-117] vs. 124 [103-135], P < 0,001) und nach einer Woche (135 [131-142] vs. 142 [136-148], P = 0,002) signifikant besser. Komplikations- und Wiederaufnahmeraten waren zwischen den Gruppen vergleichbar.",
+   "praxis": "Die Autoren schließen, dass die ERAS-Implementierung in der robotischen gynäkologischen Chirurgie die Erholungsqualität verbessert und eine bessere Schmerzkontrolle als die konventionelle Versorgung ermöglicht, ohne die Patientensicherheit zu beeinträchtigen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41942119/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of ERAS implementation on the quality of recovery following robotic laparoscopic gynecological surgery: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm42053954",
    "typ": "studie",
    "status": "Meta-Analyse · Updates Surg",
@@ -10910,6 +12108,26 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Management of inguinal and femoral hernias in women: meta analysis of current practices and review of international guidelines.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43217625",
+   "typ": "studie",
+   "status": "RCT · Vopr Kurortol Fizioter Lech Fiz Kult",
+   "datum": "2026-04",
+   "bereich": [
+    "phy-knie",
+    "phy-schmerz"
+   ],
+   "titel": "Pathogenetisch-therapeutische Wirkung der intratissulären Elektrostimulation bei Gonarthrose älterer Patienten",
+   "quelle": "Gerasimov et al., Vopr Kurortol Fizioter Lech Fiz Kult 2026 · PMID 43217625",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass IES durch Verbesserung der Durchblutung des subchondralen Knochengewebes und der umgebenden Gewebe zur raschen Schmerzbeseitigung beiträgt und die Biomechanik der Bewegungen der unteren Extremitäten sowie die klinischen Symptome insgesamt verbessert. Der positive Effekt wurde insgesamt in 77 % der Fälle erreicht.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217625/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Pathogenetic therapeutic action of intra-tissue electrical stimulation in gonartrosis in elderly patients].",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
@@ -10988,6 +12206,26 @@
    "originaltitel": "Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41833852",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Pain",
+   "datum": "2026-03",
+   "bereich": [
+    "phy-schmerz"
+   ],
+   "titel": "Verhaltensbezogene Einzelsitzungs-Interventionen bei chronischen Schmerzen: Eine systematische Übersichtsarbeit und Metaanalyse randomisiert kontrollierter Studien",
+   "quelle": "Ziadni et al., J Pain 2027 · PMID 41833852",
+   "kurz": "Die Übersichtsarbeit fasst randomisiert kontrollierte Studien zu psychologischen Einzelsitzungs-Interventionen (SSIs) bei chronischen Schmerzen bei Erwachsenen zusammen. Eingeschlossen wurden 17 RCTs. Verschiedene SSIs verbesserten die Schmerzergebnisse. Im Vergleich zu Kontrollbedingungen zeigten sich kleine, aber signifikante Effekte auf die Schmerzintensität (SMD=0,17) und die Schmerzbeeinträchtigung (SMD=0,27). Außerdem sanken Schmerzkatastrophisieren, Angst und Depression signifikant (SMD=0,37; 0,29; 0,25). Von den 17 Studien hatten 13 (76%) eine gute und 4 (24%) eine ausreichende interne Validität.",
+   "praxis": "Die Autoren nennen SSIs als wenig belastend, die den Zugang zu verhaltensbezogener Schmerzversorgung verbessern können. Sie diskutieren außerdem Empfehlungen zu Design und Methodik künftiger Forschung zu SSIs bei chronischen Schmerzen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41833852/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Single session behavioral interventions for chronic pain: A systematic review and meta analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Einzelsitzungs-Interventionen könnten eine wenig belastende Option sein, besonders dort, wo längere verhaltensbezogene Behandlungen nicht durchführbar oder nicht angeboten werden."
   },
   {
    "id": "pm41784138",
@@ -11604,6 +12842,25 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Prostate-specific Antigen and Objective Response Analyses in PROpel: Olaparib Plus Abiraterone Versus Placebo Plus Abiraterone as First-line Therapy for Metastatic Castration-resistant Prostate Cancer.",
    "pruefung": 2
+  },
+  {
+   "id": "pm40976803",
+   "typ": "studie",
+   "status": "Meta-Analyse · Updates Surg",
+   "datum": "2025-09",
+   "bereich": [
+    "vis-oeso"
+   ],
+   "titel": "Der Einfluss der Expression des Rezeptors für fortgeschrittene Glykationsendprodukte (RAGE) auf Auftreten, Entwicklung und Prognose des Magenkarzinoms",
+   "quelle": "Wang et al., Updates Surg 2026 · PMID 40976803",
+   "kurz": "Fazit der Autoren: Die RAGE-Expression ist beim Magenkarzinom erhöht und mit dem Risiko für Lymphknotenmetastasen und einer schlechteren Prognose verbunden. Die Autoren schlussfolgern, dass RAGE möglicherweise als potenzieller Biomarker für das Magenkarzinom dienen könnte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/40976803/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effect of receptor for advanced glycation end products (RAGE) expression on the occurrence, development, and prognosis of gastric cancer.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm40598973",
