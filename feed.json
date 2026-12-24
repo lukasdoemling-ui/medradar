@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generated": "2026-12-23T14:19:31.167Z",
+ "generated": "2026-12-24T14:20:36.280Z",
  "quellen": {
-  "ou": "2026-12-23T10:11:20.135Z",
-  "uro": "2026-12-23T10:11:16.803Z",
-  "vis": "2026-12-23T10:28:35.688Z",
+  "ou": "2026-12-24T10:29:31.990Z",
+  "uro": "2026-12-24T10:29:39.781Z",
+  "vis": "2026-12-24T10:41:33.549Z",
   "inn": "2026-12-21T13:48:08.346Z",
-  "phy": "2026-12-23T10:03:13.800Z"
+  "phy": "2026-12-24T10:19:49.342Z"
  },
  "hinweis": "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere und Physio Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
  "items": [
@@ -658,6 +658,26 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43229786",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Int J Urol",
+   "datum": "2026-12",
+   "bereich": [
+    "uro-kinder"
+   ],
+   "titel": "Leitlinien zum medizinischen Management von Maldescensus testis (Hodenhochstand)",
+   "quelle": "Satoh et al., Int J Urol 2026 · PMID 43229786",
+   "kurz": "Fazit der Autoren: Die Leitlinie soll die therapeutische Begründung und den optimalen Zeitpunkt für die Intervention verdeutlichen und in verschiedenen aktuellen klinischen Situationen anwendbar sein.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229786/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Guidelines for the Medical Management of Undescended Testes.",
+   "pruefung": 2,
+   "aenderung": "Laut Abstract wird der Zeitpunkt der Intervention, typischerweise etwa im Alter von 2 Jahren, durch die Leitlinien verdeutlicht; das Abstract macht jedoch keine Aussage darüber, ob sich die bisherige Praxis konkret ändert.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43227243",
    "typ": "studie",
    "status": "Meta-Analyse · J Int Med Res",
@@ -1122,6 +1142,46 @@
    "originaltitel": "Sacral-Abdominal Electroacupuncture for Female Stress Urinary Incontinence.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43235684",
+   "typ": "studie",
+   "status": "RCT · Zhonghua Zhong Liu Za Zhi",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-kolo"
+   ],
+   "titel": "Fruquintinib versus Regorafenib in der Behandlung des metastasierten kolorektalen Karzinoms: ein matching-adjustierter indirekter Vergleich",
+   "quelle": "Li et al., Zhonghua Zhong Liu Za Zhi 2026 · PMID 43235684",
+   "kurz": "Es wird untersucht, wie wirksam Fruquintinib im Vergleich zu Regorafenib bei vorbehandelten Patienten mit metastasiertem kolorektalem Karzinom ist. Die Studie ist ein matching-adjustierter indirekter Vergleich (MAIC) mit einem nicht verankerten Design, bei dem Daten der FRESCO-Studie (Fruquintinib) und der chinesischen Subgruppe der CONCUR-Studie (Regorafenib) verglichen wurden; die Fallzahl des Fruquintinib-Arms betrug nach Gewichtung eine effektive Stichprobe von 157 (von ursprünglich 278 Patienten). Nach dem Matching waren alle fünf prognostischen Faktoren zwischen den Gruppen gut ausbalanciert. Das progressionsfreie Überleben war unter Fruquintinib signifikant besser als unter Regorafenib (HR=0,66; 95% KI: 0,49 bis 0,89; P=0,012). Das Gesamtüberleben zeigte einen Trend zugunsten von Fruquintinib, der nicht statistisch signifikant war (HR=0,81; 95% KI: 0,60 bis 1,10; P=0,179).",
+   "praxis": "Die Autoren schließen, dass Fruquintinib bei vorbehandelten mCRC-Patienten im progressionsfreien Überleben Regorafenib überlegen ist, mit statistisch signifikantem Unterschied, und beim Gesamtüberleben einen numerischen Vorteil zeigt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235684/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Fruquintinib versus regorafenib in the treatment of metastatic colorectal cancer: a matching-adjusted indirect comparison].",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass Fruquintinib im Hinblick auf das progressionsfreie Überleben eine mögliche Alternative zu Regorafenib bei vorbehandeltem mCRC darstellt, wobei es sich um einen indirekten Vergleich handelt."
+  },
+  {
+   "id": "pm43231430",
+   "typ": "studie",
+   "status": "Meta-Analyse · Endocrine",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-endokrin"
+   ],
+   "titel": "Chirurgische Behandlung des papillären Schilddrüsenkarzinoms: Hemithyreoidektomie oder totale Thyreoidektomie? Ergebnisse einer aktualisierten systematischen Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Busonero et al., Endocrine 2026 · PMID 43231430",
+   "kurz": "Fazit der Autoren: Die beiden Verfahren sind onkologisch nicht vollständig gleichwertig. Da gut konzipierte, spezifische Studien fehlen, lassen sich laut den Autoren keine endgültigen Schlussfolgerungen ziehen. Die chirurgische Entscheidung sollte daher individuell getroffen werden, unter Berücksichtigung der Tumoreigenschaften und der Patientenpräferenzen im Rahmen einer gemeinsamen Entscheidungsfindung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231430/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Surgical treatment for papillary thyroid cancer: hemithyroidectomy or total thyroidectomy? Results of an updated systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit spricht dafür, die Wahl zwischen Hemithyreoidektomie und totaler Thyreoidektomie individuell und im Rahmen einer gemeinsamen Entscheidungsfindung zu treffen, da die Verfahren laut den Autoren onkologisch nicht vollständig gleichwertig sind.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43149490",
@@ -2267,6 +2327,82 @@
    "originaltitel": "Incidence and risk factors of delirium in critically ill patients after neurosurgery: a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43233384",
+   "typ": "studie",
+   "status": "RCT · JMIR Mhealth Uhealth",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-ws",
+    "phy-geri"
+   ],
+   "titel": "Eine Text-Message-Intervention (TEXT4myBACK) zur Unterstützung von Menschen mit Kreuzschmerzen: randomisierte kontrollierte Studie",
+   "quelle": "Ferreira et al., JMIR Mhealth Uhealth 2026 · PMID 43233384",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43233384/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A Text Message Intervention (TEXT4myBACK) to Support People With Low Back Pain: Randomized Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43229463",
+   "typ": "studie",
+   "status": "RCT · Eur J Clin Invest",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-kardio"
+   ],
+   "titel": "Telerehabilitationsbasiertes kombiniertes Einatmungs- und Ausatmungstraining bei niedrigem Risiko für ischämische Herzkrankheit (CIER-IHD-Studie): Eine doppelblinde randomisierte kontrollierte Studie",
+   "quelle": "Fabero-Garrido et al., Eur J Clin Invest 2026 · PMID 43229463",
+   "kurz": "Es wurde untersucht, ob das Hinzufügen von Ausatemmuskeltraining (EMT) zum Einatemmuskeltraining (IMT) bei Menschen mit niedrigem Risiko für ischämische Herzkrankheit zusätzlichen Nutzen bringt. Die Studie war eine doppelblinde randomisierte kontrollierte Studie mit 104 Teilnehmenden, die auf vier Gruppen verteilt wurden. Zwischen den Gruppen gab es keine Unterschiede bei der gesundheitsbezogenen Lebensqualität, der Handkraft, der Leistungsabgabe oder den selbst eingeschätzten Gesundheitsmaßen. Nach 8 Wochen zeigten die aktiven Gruppen bessere Werte bei Atemmuskelkraft und Beinkraft als die Sham-Gruppen.",
+   "praxis": "Acht Wochen IMT oder IMT + EMT verbesserten die Atemmuskelfunktion und die Leistungsfähigkeit der Beine, aber es wurde kein Nutzen für die Lebensqualität, die Belastbarkeit oder die selbst eingeschätzte Gesundheit bei Menschen mit niedrigem Risiko für ischämische Herzkrankheit festgestellt. Abgesehen von einem Vorteil bei der Ausatemkraft brachte das vorherige Atemtraining keinen Zusatznutzen für die anschließende kardiale Rehabilitation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229463/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Telerehabilitation-Based Combined Inspiratory and Expiratory Training in Low-Risk Ischemic Heart Disease (CIER-IHD Trial): A Double-Blind Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43230506",
+   "typ": "studie",
+   "status": "RCT · Pain Res Manag",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-ws",
+    "phy-schmerz"
+   ],
+   "titel": "Kombination von Quanduzhong-Kapseln und lumbaler Schräg-Zug-Manipulation bei leichten Schmerzen bei lumbalem Bandscheibenvorfall mit Radikulopathie: Eine multizentrische, randomisierte kontrollierte Studie mit drei Armen und Parallelgruppen",
+   "quelle": "Lu et al., Pain Res Manag 2026 · PMID 43230506",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43230506/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Combination of Quanduzhong Capsules and Lumbar Oblique Pull Manipulation for Mild Pain in Lumbar Disc Herniation With Radiculopathy: A Multicenter, Randomized, Three-Arm, Parallel-Group Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43229948",
+   "typ": "studie",
+   "status": "RCT · Top Spinal Cord Inj Rehabil",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Individuelle Unterschiede in der Reorganisation sensomotorischer Netzwerke spiegeln die motorische Erholung nach FES-unterstütztem Radfahren bei chronischer Querschnittlähmung wider: Eine randomisierte Pilotstudie",
+   "quelle": "Ismaila et al., Top Spinal Cord Inj Rehabil 2026 · PMID 43229948",
+   "kurz": "Fazit der Autoren: Der erwartete Gruppenvorteil von FES-unterstütztem gegenüber passivem Radfahren wurde nicht bestätigt. Die Ergebnisse legen nahe, dass die zeitliche Stabilität der Zugehörigkeit zu sensomotorischen Netzwerk-Gemeinschaften bedeutsame individuelle Unterschiede in der Neuroplastizität nach radfahrbasierter Rehabilitation bei chronischer Querschnittlähmung erfassen kann. Der RC sollte als möglicher Zusammenhang mit dem Rehabilitationsansprechen weiter untersucht werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229948/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Individual Differences in Sensorimotor Network Reorganization Track Motor Recovery Following FES-Assisted Cycling in Chronic SCI: A Randomized Pilot Study.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43226384",
@@ -4071,6 +4207,65 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43038843",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Surg Res",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-hpb",
+    "vis-periop"
+   ],
+   "titel": "Gebrechlichkeit beeinträchtigt die Ergebnisse bei Patienten, die sich einer Pankreaschirurgie unterziehen: Eine systematische Übersichtsarbeit und Metaanalyse von 154.500 Patienten",
+   "quelle": "Zhang et al., J Surg Res 2026 · PMID 43038843",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43038843/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Frailty Adversely Affects Outcomes of Patients Undergoing Pancreatic Surgery: A Systematic Review and Meta-Analysis of 154,500 Patients.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43110043",
+   "typ": "studie",
+   "status": "RCT · Contemp Clin Trials",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-kolo",
+    "vis-periop"
+   ],
+   "titel": "Auswirkungen präoperativer oraler Antibiotika auf das Mikrobiom des Kolons: Ein klinisches Protokoll",
+   "quelle": "Melhopt et al., Contemp Clin Trials 2027 · PMID 43110043",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43110043/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of preoperative oral antibiotics on the colonic microbiome: A clinical protocol.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43050999",
+   "typ": "studie",
+   "status": "RCT · J Surg Res",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-periop",
+    "vis-kolo",
+    "vis-hpb",
+    "vis-oeso"
+   ],
+   "titel": "Fünf-Jahres-Überleben nach perioperativer Ernährungssupplementierung bei Chirurgie gastrointestinaler Tumoren: Nachbeobachtung der PROGRESS-Machbarkeitsstudie",
+   "quelle": "Tejani et al., J Surg Res 2026 · PMID 43050999",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43050999/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Five-Year Survival After Perioperative Nutritional Supplementation in Gastrointestinal Cancer Surgery: Follow-Up of the PROGRESS Feasibility Trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43009616",
    "typ": "studie",
    "status": "Meta-Analyse · Surg Endosc",
@@ -5239,6 +5434,25 @@
    "pruefung": 2
   },
   {
+   "id": "pm43229123",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-10",
+   "bereich": [
+    "ou-ws",
+    "ou-alter"
+   ],
+   "titel": "Die Wirkung einer sequenziellen antiresorptiven Therapie nach Absetzen von Denosumab auf das Frakturrisiko: eine systematische Übersichtsarbeit und Metaanalyse.",
+   "quelle": "Bao et al., BMC Musculoskelet Disord 2026 · PMID 43229123",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229123/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effect of sequential antiresorptive therapy after denosumab discontinuation on fracture risk: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43217645",
    "typ": "studie",
    "status": "RCT · Vopr Kurortol Fizioter Lech Fiz Kult",
@@ -6162,16 +6376,20 @@
    "status": "RCT · Langenbecks Arch Surg",
    "datum": "2026-10",
    "bereich": [
-    "uro-blase"
+    "uro-blase",
+    "uro-funktion"
    ],
-   "titel": "The efficacy of regular lidocaine gel delivery via drug-injectable catheter set for postoperative catheter-related urethral pain in male patients undergoing transurethral resection of the bladder tumor.",
+   "titel": "Die Wirksamkeit der regelmäßigen Lidocain-Gel-Gabe über einen medikamenten-injizierbaren Katheter-Satz bei katheterbedingten Harnröhrenschmerzen nach postoperativem Verlauf bei männlichen Patienten, die eine transurethrale Resektion eines Blasentumors erhalten",
    "quelle": "Park et al., Langenbecks Arch Surg 2026 · PMID 43222134",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Ziel war die Entwicklung einer sicheren und praktikablen neuartigen Behandlungsstrategie zur Reduktion von Harnröhrenschmerzen mit einem medikamenten-injizierbaren Katheter-Satz und regelmäßigen Lidocain-Gel-Injektionen. Die Studie umfasste 87 Patienten mit Verdacht auf Blasenkrebs, die randomisiert in zwei Gruppen eingeteilt wurden. Die Behandlungsgruppe hatte signifikant niedrigere VAS-Schmerzwerte nach 6 Stunden (2,6 vs. 3,6; p = 0,001) und nach 24 Stunden (2,1 vs. 2,9; p = 0,001). Nach 12 Stunden zeigte sich ein Trend zu niedrigeren Werten (2,6 vs. 3,2; p = 0,067). Die Zufriedenheit mit der Schmerzbehandlung war in der Behandlungsgruppe signifikant höher (3,7 vs. 3,2; p = 0,015). Der Analgetikaverbrauch unterschied sich zwischen den Gruppen nicht signifikant, und es wurden keine unerwarteten Nebenwirkungen berichtet.",
+   "praxis": "Die Autoren schließen, dass ein neuartiger medikamenten-injizierbarer Harnröhrenkatheter-Satz mit regelmäßigen Injektionen von 4 cc Lidocain-Gel katheterbedingte Harnröhrenschmerzen im Vergleich zum Standardvorgehen bis zu 24 Stunden nach der Operation sicher reduzierte, obwohl der Analgetikabedarf ähnlich blieb. Diese Strategie könnte besonders für männliche Patienten mit kurzfristiger Foley-Katheterisierung von Nutzen sein.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43222134/",
-   "ki": false,
+   "ki": true,
    "quelleTyp": "pubmed",
-   "nachholVersuche": 1
+   "originaltitel": "The efficacy of regular lidocaine gel delivery via drug-injectable catheter set for postoperative catheter-related urethral pain in male patients undergoing transurethral resection of the bladder tumor.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit könnte der Lidocain-Gel-Katheter-Satz bei Männern mit kurzfristiger Foley-Katheterisierung nach TURB eine Option zur Reduktion von Harnröhrenschmerzen sein, wobei der Analgetikabedarf unverändert blieb."
   },
   {
    "id": "pm42963292",
@@ -6594,6 +6812,47 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43235077",
+   "typ": "studie",
+   "status": "Meta-Analyse · Mol Med",
+   "datum": "2026-10",
+   "bereich": [
+    "vis-oeso"
+   ],
+   "titel": "Das CD8⁺T/MDSC-Verhältnis: ein neuartiger prognostischer und prädiktiver Biomarker für das Ansprechen auf Immuntherapie beim Magenkarzinom",
+   "quelle": "Wang et al., Mol Med 2026 · PMID 43235077",
+   "kurz": "Die Studie untersucht, ob das Verhältnis von CD8⁺T-Zellen zu myeloiden Suppressorzellen (MDSC) Prognose und Ansprechen auf Immuntherapie beim Magenkarzinom vorhersagen kann. Es handelt sich um eine Meta-Analyse von 5 Studien sowie Untersuchungen an 236 Magenkarzinom-Patienten mit Multiplex-Immunfluoreszenz, Zell- und Tierexperimenten sowie Durchflusszytometrie. In der Meta-Analyse war eine hohe MDSC-Infiltration mit schlechter Prognose und fortgeschrittenem Stadium assoziiert. Das CD8⁺T/MDSC-Verhältnis hatte eine deutlich bessere AUC für das Vorhersagen des Gesamtüberlebens als CD8⁺T-Zellen oder MDSC allein. Ein niedriges Verhältnis (≤ 5,38) war eng mit Lymphknotenmetastasen und fortgeschrittenem TNM-Stadium verbunden, und bei mit Sintilimab behandelten Patienten war die Ansprechrate in der Gruppe mit hohem Verhältnis deutlich höher.",
+   "praxis": "Die Autoren sehen das CD8⁺T/MDSC-Verhältnis als neuartigen, verlässlichen prädiktiven Biomarker für Prognose, Metastasierung und Ansprechen auf Immuntherapie beim Magenkarzinom an.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235077/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The CD8⁺T/MDSC ratio: a novel prognostic and predictive biomarker for immunotherapy response in gastric cancer.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit könnte das CD8⁺T/MDSC-Verhältnis künftig als zusätzlicher Biomarker zur Einschätzung von Prognose und Immuntherapie-Ansprechen beim Magenkarzinom dienen, wobei die Befunde noch einer weiteren Validierung bedürfen."
+  },
+  {
+   "id": "pm42962611",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Surg Res",
+   "datum": "2026-10",
+   "bereich": [
+    "vis-notfall",
+    "vis-periop"
+   ],
+   "titel": "Negative-Druck-Wundtherapie bei Notfall-Laparotomie: Eine Meta-Analyse mit Trial-Sequential-Analyse",
+   "quelle": "Alharran et al., J Surg Res 2026 · PMID 42962611",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die prophylaktische NPWT bei Notfall-Laparotomie ein gerichtetes, aber unsicheres SSI-Signal zeigt und mit einem geringeren Risiko für Serome und Wunddehiszenzen verbunden ist, jedoch nicht mit einer kürzeren Krankenhausverweildauer. Der SSI-Schätzer sollte aufgrund der substanziellen Heterogenität, der ausgeprägten Kleine-Studien-Effekte und des neutralen Ergebnisses der größten Studie vorsichtig interpretiert werden. Die Befunde sprechen für einen selektiven statt routinemäßigen Einsatz der NPWT.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42962611/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Negative Pressure Wound Therapy for Emergency Laparotomy: A Meta-Analysis With Trial Sequential Analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt eher einen selektiven als einen routinemäßigen Einsatz der NPWT nach Notfall-Laparotomie.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43224286",
    "typ": "studie",
    "status": "RCT · BMC Surg",
@@ -6964,6 +7223,26 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42928993",
+   "typ": "studie",
+   "status": "Meta-Analyse · Br J Clin Pharmacol",
+   "datum": "2026-10",
+   "bereich": [
+    "phy-kardio"
+   ],
+   "titel": "Kardiovaskuläre Ergebnisse von SGLT2-Inhibitoren über das Spektrum des Myokardinfarkts: Eine systematische Übersicht und Metaanalyse",
+   "quelle": "Elazab et al., Br J Clin Pharmacol 2027 · PMID 42928993",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass SGLT2-Inhibitoren Krankenhausaufnahmen wegen Herzinsuffizienz nach Myokardinfarkt reduzieren, dieser Nutzen aber vorsichtig zu interpretieren ist wegen Effekten kleiner Studien und möglichem Publikationsbias. Der Vorteil bei der Gesamtsterblichkeit wird von den Beobachtungsstudien getragen; die randomisierten Studien zeigen einen günstigen, aber nicht signifikanten Trend.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42928993/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cardiovascular outcomes of SGLT2 inhibitors across the spectrum of myocardial infarction: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt einen möglichen Nutzen von SGLT2-Inhibitoren bei Herzinsuffizienzaufnahmen nach Myokardinfarkt, bleibt aber wegen der Einschränkungen durch Studiendesign und Publikationsbias vorsichtig zu bewerten.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42851127",
    "typ": "studie",
    "status": "RCT · Mov Disord Clin Pract",
@@ -7039,6 +7318,28 @@
    "originaltitel": "Comparative efficacy of therapeutic exercise, percutaneous electrolysis, and magnetic neuromodulation in occupational lateral epicondylalgia: A randomized controlled trial.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42744281",
+   "typ": "studie",
+   "status": "Meta-Analyse · Ann Vasc Surg",
+   "datum": "2026-09",
+   "bereich": [
+    "ou-endo",
+    "ou-alter",
+    "vis-periop"
+   ],
+   "titel": "Endovaskuläre versus hybride Revaskularisation bei aortoiliakaler Okklusionserkrankung TASC C/D: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Obara et al., Ann Vasc Surg 2027 · PMID 42744281",
+   "kurz": "Verglichen werden endovaskuläre (EVT) und hybride (HB) Revaskularisationsergebnisse bei Patienten mit aortoiliakaler Okklusionserkrankung (AIOD) TASC C/D hinsichtlich primärer und sekundärer Offenheit, chirurgischer Wundkomplikationen, Major-Amputation und Mortalität. Es handelt sich um eine systematische Übersichtsarbeit mit Metaanalyse. Die hybride Revaskularisation zeigte eine höhere primäre Offenheit (HR 0,48; 95%-KI 0,27-0,86; P = 0,01). Eine chirurgische Wundinfektion trat in der HB-Gruppe numerisch häufiger auf, ohne statistische Signifikanz (RR 6,36; 95%-KI 0,86-47,16; P = 0,07). Für die sekundäre Offenheit war der Unterschied zwischen EVT und HB nicht statistisch signifikant (HR 0,72; 95%-KI 0,31-1,69; P = 0,45).",
+   "praxis": "Bei Patienten mit TASC-II-C/D-aortoiliakaler Okklusionserkrankung zeigte die hybride Revaskularisation eine höhere primäre Offenheit. Sekundäre Offenheit, chirurgische Wundinfektion, Hämatom, Major-Amputation und Mortalität unterschieden sich zwischen HB- und EVT-Gruppe nicht statistisch signifikant.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42744281/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Endovascular Versus Hybrid Revascularization in TASC C/D Aortoiliac Occlusive Disease: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit spricht die höhere primäre Offenheit für die hybride Revaskularisation bei TASC-II-C/D-Befunden, während bei den übrigen Endpunkten kein statistisch signifikanter Unterschied gezeigt wurde."
   },
   {
    "id": "pm43218439",
@@ -9343,15 +9644,17 @@
    "status": "Meta-Analyse · BMC Neurol",
    "datum": "2026-09",
    "bereich": [
-    "phy-neuro"
+    "phy-ws"
    ],
-   "titel": "Association between chiropractic spinal manipulation and adverse vascular events of the head and neck: systematic review and meta-analysis.",
+   "titel": "Zusammenhang zwischen chiropraktischer Wirbelsäulenmanipulation und unerwünschten vaskulären Ereignissen des Kopfes und Halses: systematische Übersicht und Metaanalyse",
    "quelle": "Trager et al., BMC Neurol 2026 · PMID 43173383",
    "kurz": "",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43173383/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association between chiropractic spinal manipulation and adverse vascular events of the head and neck: systematic review and meta-analysis.",
+   "pruefung": 2
   },
   {
    "id": "pm42773001",
@@ -11510,6 +11813,26 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42530288",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Adv Nurs",
+   "datum": "2026-07",
+   "bereich": [
+    "uro-funktion"
+   ],
+   "titel": "Globale Prävalenz und Inzidenz von inkontinenzassoziierter Dermatitis bei Erwachsenen: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Ohde et al., J Adv Nurs 2027 · PMID 42530288",
+   "kurz": "Fazit der Autoren: Inkontinenzassoziierte Dermatitis ist bei inkontinenten Erwachsenen in allen Versorgungssettings häufig. Die hohe Prävalenz und Inzidenz unterstreichen den Bedarf an wirksamen Präventions- und Managementstrategien.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42530288/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Global Prevalence and Incidence of Incontinence-Associated Dermatitis in Adults: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "aenderung": "Die hohen Auftretensraten unterstreichen laut dieser Arbeit die Notwendigkeit einer systematischen Risikoeinschätzung, präventiver Hautpflegestrategien und eines frühen Managements in der pflegerischen Praxis.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42531564",
    "typ": "studie",
    "status": "RCT · Urogynecology (Phila)",
@@ -11603,6 +11926,26 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Prognostic role of the Glasgow prognostic score and modified Glasgow prognostic score in patients with renal cell carcinoma undergoing immunotherapy: a meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43235433",
+   "typ": "studie",
+   "status": "Meta-Analyse · World J Surg Oncol",
+   "datum": "2026-07",
+   "bereich": [
+    "vis-kolo",
+    "vis-prokto"
+   ],
+   "titel": "Low Anterior Resection Syndrome nach intersphinkterer Resektion bei tiefem und ultratiefem Rektumkarzinom: eine systematische Übersichtsarbeit und Metaanalyse mit narrativer Synthese berichteter Faktoren",
+   "quelle": "Shamohammadi et al., World J Surg Oncol 2026 · PMID 43235433",
+   "kurz": "Untersucht werden Häufigkeit und Schweregradverteilung des Low Anterior Resection Syndroms (LARS) nach intersphinkterer Resektion (ISR) bei tiefem und ultratiefem Rektumkarzinom sowie berichtete Faktoren, die mit einem schweren LARS in Verbindung stehen. Eingeschlossen wurden 18 Studien mit 1.337 ISR-Patienten, davon 1.141 mit postoperativen LARS-Score-Daten. Gepoolt lag der Anteil eines schweren LARS bei 46 % (95%-KI 33 %–60 %). Ein leichtes LARS lag gepoolt bei 25 % (95%-KI 17 %–33 %) und kein LARS bei 37 % (95%-KI 24 %–49 %). Als mit der LARS-Belastung assoziierte Faktoren wurden unter anderem distale Tumorlage, niedriges Anastomosenniveau, Radiochemotherapie, Rekonstruktions- bzw. Anastomosentechnik und Zeitpunkt der funktionellen Erhebung genannt.",
+   "praxis": "Ein schweres LARS betrifft laut den Autoren geschätzt fast die Hälfte der Patienten nach ISR bei tiefem und ultratiefem Rektumkarzinom. Die berichteten assoziierten Faktoren waren uneinheitlich und sind als hypothesengenerierend zu betrachten. Standardisierte ISR-spezifische LARS-Score-Berichterstattung und prospektive Studien zu Prädiktoren postoperativer Darmfunktionsstörungen werden benötigt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235433/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Low anterior resection syndrome after intersphincteric resection for low and ultralow rectal cancer: a systematic review and meta-analysis with narrative synthesis of reported factors.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
@@ -12270,6 +12613,40 @@
    "pruefung": 2
   },
   {
+   "id": "pm42324636",
+   "typ": "studie",
+   "status": "Meta-Analyse · PM R",
+   "datum": "2026-06",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Innovative technologies for gait rehabilitation in incomplete spinal cord injury: A systematic review and meta-analysis.",
+   "quelle": "de Carvalho et al., PM R 2026 · PMID 42324636",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42324636/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
+   "id": "pm42307582",
+   "typ": "studie",
+   "status": "Meta-Analyse · Disabil Rehabil",
+   "datum": "2026-06",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Wirkungen von Erholungstherapie (recreational therapy) auf psychische und soziale Ergebnisse bei Schlaganfall-Überlebenden: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Sun et al., Disabil Rehabil 2026 · PMID 42307582",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42307582/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of recreational therapy on psychological and social outcomes among stroke survivors: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42335365",
    "typ": "studie",
    "status": "Meta-Analyse · J Neurol Phys Ther",
@@ -12823,6 +13200,26 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42201338",
+   "typ": "studie",
+   "status": "RCT · Nephrol Dial Transplant",
+   "datum": "2026-05",
+   "bereich": [
+    "uro-niere"
+   ],
+   "titel": "Wirksamkeit und Sicherheit des CFTR-Inhibitors GLPG2737 bei autosomal dominanter polyzystischer Nierenerkrankung: Phase-2a-Studie MANGROVE",
+   "quelle": "Gansevoort et al., Nephrol Dial Transplant 2026 · PMID 42201338",
+   "kurz": "Untersucht wurden Wirksamkeit und Sicherheit von GLPG2737, einem CFTR-Inhibitor, bei autosomal dominanter polyzystischer Nierenerkrankung (ADPKD). Es handelt sich um eine randomisierte, doppelblinde, explorative Phase-2a-Studie mit Placebokontrolle über 52 Wochen. Die Veränderung des höhenbezogenen Gesamtnierenvolumens (htTKV) unterschied sich zwischen GLPG2737 und Placebo nicht (Differenz -0,91 %; 95%-KI -4,34 % bis 2,64 %; P = ,61). Treatment-bedingte unerwünschte Ereignisse traten bei 30 % (GLPG2737, 13/44) bzw. 27 % (Placebo, 6/22) auf; lebensbedrohliche Ereignisse oder Todesfälle gab es nicht. Die Veränderung der eGFR zeigte keinen signifikanten Unterschied (-2,31 ml/min/1,73 m²; 95%-KI -5,64 bis 1,02; P = ,17).",
+   "praxis": "GLPG2737 war insgesamt gut verträglich. Die Dosis von 150 mg einmal täglich war im Vergleich zu Placebo jedoch nicht wirksam, weder bei der Reduktion des htTKV noch bei der Verlangsamung des eGFR-Rückgangs über 52 Wochen. Die Studie wurde daher nach der doppelblinden Phase vorzeitig beendet; die Ergebnisse der offenen Verlängerungsphase werden nur kurz berichtet.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42201338/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy and safety of the cystic fibrosis transmembrane conductance regulator inhibitor GLPG2737 for autosomal dominant polycystic kidney disease: phase 2a MANGROVE study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Arbeit wird GLPG2737 in der untersuchten Dosierung bei ADPKD nicht als wirksam bestätigt."
+  },
+  {
    "id": "pm42120219",
    "typ": "leitlinie",
    "status": "Leitlinie · Eur Urol",
@@ -12938,6 +13335,44 @@
    "originaltitel": "Clinicopathological and prognostic value of DLL4 expression in gastric cancer: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42190170",
+   "typ": "studie",
+   "status": "Meta-Analyse · Top Stroke Rehabil",
+   "datum": "2026-05",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Die Auswirkungen eines fortgeschrittenen pflegerischen Programms auf die Lebensqualität und psychischen Ergebnisse von Schlaganfallpatienten: eine Meta-Analyse",
+   "quelle": "Ye et al., Top Stroke Rehabil 2027 · PMID 42190170",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42190170/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effects of advanced nursing program on the quality of life and psychological outcomes of patients with stroke: a meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42157052",
+   "typ": "studie",
+   "status": "RCT · PM R",
+   "datum": "2026-05",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Effekt einer auf virtuellem Gehen und therapeutischer Bewegung basierenden Intervention auf Gangbild und Gleichgewicht bei Menschen mit unvollständiger Rückenmarksverletzung",
+   "quelle": "Mollà-Casanova et al., PM R 2026 · PMID 42157052",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Ergänzung eines Bewegungsprogramms durch eine VW-Intervention Gangbild und Gleichgewicht bei Menschen mit unvollständiger Rückenmarksverletzung verbessern könnte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42157052/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of a virtual walking and therapeutic exercise-based intervention on gait and balance in people with incomplete spinal cord injury.",
+   "pruefung": 2,
+   "aenderung": "Die Ergebnisse deuten darauf hin, dass virtuelles Gehen als Ergänzung zu einem Bewegungsprogramm das Gangbild und das Gleichgewicht verbessern könnte; dies bedarf jedoch weiterer Bestätigung.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43200331",
@@ -13776,6 +14211,26 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm41534855",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Reconstr Microsurg",
+   "datum": "2026-01",
+   "bereich": [
+    "vis-oeso",
+    "vis-periop"
+   ],
+   "titel": "Supercharged gestielte Jejunum-Interposition zur Ösophagusrekonstruktion: Eine systematische Übersichtsarbeit und Metaanalyse bei erwachsenen und pädiatrischen Patienten",
+   "quelle": "Haas et al., J Reconstr Microsurg 2027 · PMID 41534855",
+   "kurz": "Fazit der Autoren: Erwachsene Patienten haben im Vergleich zu pädiatrischen Patienten eine deutlich höhere Wahrscheinlichkeit für postoperative Anastomoseninsuffizienz und Dysphagie. Präoperative Bestrahlung war mit Dumping-Symptomen, Stenose, Reoperationsbedarf, schlechter Wundheilung und pulmonalen Komplikationen assoziiert. Rauchen war mit einem geringeren Reoperationsbedarf und weniger Anastomoseninsuffizienzen assoziiert.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41534855/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Supercharged Pedicled Jejunal Interposition for Esophageal Reconstruction: A Systematic Review and Meta-analysis of Adult and Pediatric Patients.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm41533766",
    "typ": "studie",
    "status": "Meta-Analyse · Nutr Rev",
@@ -14025,6 +14480,27 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Prostate-specific Antigen and Objective Response Analyses in PROpel: Olaparib Plus Abiraterone Versus Placebo Plus Abiraterone as First-line Therapy for Metastatic Castration-resistant Prostate Cancer.",
    "pruefung": 2
+  },
+  {
+   "id": "pm41130831",
+   "typ": "studie",
+   "status": "RCT · J Formos Med Assoc",
+   "datum": "2025-10",
+   "bereich": [
+    "vis-hpb",
+    "vis-periop"
+   ],
+   "titel": "Der Einfluss des Hypotension Prediction Index auf intraoperative Hypotonie bei älteren Patienten während der Pankreatikoduodenektomie: Eine randomisierte kontrollierte Studie",
+   "quelle": "Lai et al., J Formos Med Assoc 2027 · PMID 41130831",
+   "kurz": "Es wurde untersucht, ob der Hypotension Prediction Index (HPI) intraoperative Hypotonie bei Patienten ab 65 Jahren während einer elektiven Pankreatikoduodenektomie reduziert. An der randomisierten Studie nahmen 60 Patienten teil, die im Verhältnis 1:1 entweder einer HPI-gesteuerten hämodynamischen Behandlung oder keiner HPI-Steuerung zugeteilt wurden. Die Interventionsgruppe hatte einen signifikant niedrigeren zeitgewichteten Durchschnitt (TWA) des MAP unter 65 mmHg als die Kontrollgruppe (p < 0,001). Bei Flüssigkeits- und Blutprodukten sowie der Vasoaktiva-Dosis gab es keine signifikanten Unterschiede. Die Interventionsgruppe hatte weniger postoperative pulmonale und gastrointestinale Komplikationen; in jeder Gruppe gab es einen Todesfall.",
+   "praxis": "Die Autoren schließen, dass der Einsatz des HPI intraoperative Hypotonie bei älteren Patienten während der Pankreatikoduodenektomie signifikant reduziert und so zu weniger pulmonalen und gastrointestinalen Komplikationen führt. Weitere Forschung sei nötig, um den Einfluss auf die gesamte postoperative Morbidität und Mortalität zu beurteilen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41130831/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The impact of hypotension prediction index on intraoperative hypotension in elderly patients during pancreaticoduodenectomy: A randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Studie bestätigt sich, dass der HPI bei älteren Patienten während der Pankreatikoduodenektomie intraoperative Hypotonie reduzieren kann; ob dies die postoperative Morbidität und Mortalität insgesamt senkt, ist laut den Autoren noch offen."
   },
   {
    "id": "pm40976803",
