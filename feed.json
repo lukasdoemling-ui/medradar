@@ -1,15 +1,55 @@
 {
  "version": 1,
- "generated": "2026-12-24T14:20:36.280Z",
+ "generated": "2026-12-25T14:17:18.251Z",
  "quellen": {
-  "ou": "2026-12-24T10:29:31.990Z",
-  "uro": "2026-12-24T10:29:39.781Z",
-  "vis": "2026-12-24T10:41:33.549Z",
+  "ou": "2026-12-25T10:43:20.660Z",
+  "uro": "2026-12-25T10:40:26.921Z",
+  "vis": "2026-12-25T10:48:50.016Z",
   "inn": "2026-12-21T13:48:08.346Z",
-  "phy": "2026-12-24T10:19:49.342Z"
+  "phy": "2026-12-25T10:28:37.284Z",
+  "ains": "2026-12-25T10:49:01.870Z"
  },
- "hinweis": "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere und Physio Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
+ "hinweis": "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere, Physio und AINS Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
  "items": [
+  {
+   "id": "pm43239868",
+   "typ": "studie",
+   "status": "Meta-Analyse · JBJS Rev",
+   "datum": "2026-12",
+   "bereich": [
+    "ou-endo",
+    "ou-trauma"
+   ],
+   "titel": "Geplante vs. erreichte Implantatpositionierungsgenauigkeit patientenspezifischer Pfannenkomponenten bei der Hüft-Totalendoprothesen-Revision: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Sheinberg et al., JBJS Rev 2026 · PMID 43239868",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239868/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Planned vs. Achieved Implant Positioning Accuracy of Patient-Specific Acetabular Components in Revision Total Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43238608",
+   "typ": "studie",
+   "status": "RCT · J Am Podiatr Med Assoc",
+   "datum": "2026-12",
+   "bereich": [
+    "ou-fuss"
+   ],
+   "titel": "Behandlung des Hallux rigidus mit einem Polyvinylalkohol-Hydrogel-Implantat im Vergleich zur Cheilektomie: Eine randomisierte kontrollierte Studie",
+   "quelle": "Moyer et al., J Am Podiatr Med Assoc 2026 · PMID 43238608",
+   "kurz": "Die Studie vergleicht ein Polyvinylalkohol-Hydrogel-Implantat (PAH) mit der Cheilektomie bei Hallux rigidus. Randomisiert wurden 20 Patienten, die Nachbeobachtung betrug ein Jahr. Es gab keine statistisch signifikanten Unterschiede zwischen den beiden Gruppen bei patientenberichteten und klinischen Ergebnissen. Komplikationen traten in der Cheilektomie-Gruppe bei einem Patienten (10 %) und in der PAH-Gruppe bei keinem Patienten (0 %) auf.",
+   "praxis": "Sowohl das PAH-Implantat als auch die Cheilektomie sind laut den Autoren praktikable Behandlungsoptionen für Hallux rigidus Grad 2. Es wurden jedoch keine statistisch signifikanten Unterschiede zwischen den beiden Gruppen gefunden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43238608/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Treatment of Hallux Rigidus with Polyvinyl Alcohol Hydrogel Versus Cheilectomy: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Das PAH-Implantat ist laut dieser Arbeit eine mögliche Alternative zur Cheilektomie bei Hallux rigidus Grad 2, da beide Verfahren als praktikabel gelten."
+  },
   {
    "id": "pm43080062",
    "typ": "studie",
@@ -57,7 +97,10 @@
    "status": "RCT · Med Sci Monit",
    "datum": "2026-12",
    "bereich": [
-    "ou-schulter"
+    "ou-schulter",
+    "ains-regional",
+    "ains-schmerz",
+    "ains-periop"
    ],
    "titel": "Wacher interskalenärer Plexusblock ist mit veränderten perioperativen Biomarker-Antworten und einer geringeren wundbezogenen Symptomlast nach offener Rotatorenmanschetten-Rekonstruktion assoziiert.",
    "quelle": "Tekeli et al., Med Sci Monit 2026 · PMID 43212731",
@@ -2122,7 +2165,8 @@
    "datum": "2026-12",
    "bereich": [
     "inn-infekt",
-    "inn-intensiv"
+    "inn-intensiv",
+    "ains-sepsis"
    ],
    "titel": "Adjuvante Therapie mit dem Jiedu-Yiqi-Huoxue-Dekokt bei Sepsis: Systematische Übersichtsarbeit und Metaanalyse",
    "quelle": "Lu et al., Medicine (Baltimore) 2026 · PMID 43210619",
@@ -2315,7 +2359,8 @@
    "datum": "2026-12",
    "bereich": [
     "inn-intensiv",
-    "inn-intensiv"
+    "ains-its",
+    "ains-periop"
    ],
    "titel": "Inzidenz und Risikofaktoren von Delir bei kritisch kranken Patienten nach Neurochirurgie: ein systematischer Review und eine Metaanalyse",
    "quelle": "Jia et al., BMJ Open 2026 · PMID 43205965",
@@ -2327,6 +2372,65 @@
    "originaltitel": "Incidence and risk factors of delirium in critically ill patients after neurosurgery: a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43237428",
+   "typ": "studie",
+   "status": "RCT · CNS Neurosci Ther",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Integrative Medizin moduliert die Gehirnaktivität und verbessert die kognitive Funktion bei kognitiver Beeinträchtigung nach Schlaganfall",
+   "quelle": "Li et al., CNS Neurosci Ther 2026 · PMID 43237428",
+   "kurz": "Fazit der Autoren: Im Vergleich zur alleinigen konventionellen Rehabilitation war die Kombination aus Akupunktur und Kräutermedizin mit größeren Verbesserungen der kognitiven Funktion, der Alltagsfähigkeiten und depressiver Symptome bei PSCI-Patienten assoziiert. Die explorativen rs-fMRT-Analysen in einer kleinen Stichprobe zeigten regionale Veränderungen der Hirnaktivität, deren Zusammenhang mit den klinischen Verbesserungen jedoch unklar bleibt. Weitere Validierung in größeren multizentrischen Studien ist erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237428/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Integrative Medicine Modulates Brain Activity and Improves Cognitive Function in Post-Stroke Cognitive Impairment.",
+   "pruefung": 2,
+   "aenderung": "Die Studie stützt den Einsatz von Akupunktur plus Kräutermedizin als mögliche Ergänzung zur konventionellen Rehabilitation bei PSCI, wobei die Autoren weitere größere multizentrische Studien für nötig halten.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43237762",
+   "typ": "studie",
+   "status": "Meta-Analyse · Adv Respir Med",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-kardio",
+    "phy-schmerz"
+   ],
+   "titel": "Die Wirkung von Interventionen mit langsamer Atmung auf die Blutdruckwerte bei Erwachsenen mit Hypertonie: Ein systematischer Review mit Meta-Analyse",
+   "quelle": "Themistocleous et al., Adv Respir Med 2026 · PMID 43237762",
+   "kurz": "Fazit der Autoren: Langsame Atmungsinterventionen können den Blutdruck bei Erwachsenen mit Hypertonie senken, die Befunde bleiben jedoch unsicher. Gründe sind die geringe Zahl unabhängiger Studien, die erhebliche Heterogenität, methodische Schwächen und die sehr niedrige Evidenzsicherheit. Der Verlust der statistischen Signifikanz unter REML-Hartung-Knapp-Inferenz schränkt das Vertrauen in die Schätzungen weiter ein. Ob verlängerte Ausatmung über andere langsame Atemmuster hinaus zusätzlich wirkt, ist derzeit nicht geklärt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237762/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Effects of Slow-Breathing Interventions on Blood Pressure Parameters in Adults with Hypertension: A Systematic Review with Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43236593",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Neurol",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Kombinierte bilaterale vs. unilaterale rTMS zur motorischen Erholung nach Schlaganfall: systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Kannan et al., Front Neurol 2026 · PMID 43236593",
+   "kurz": "Fazit der Autoren: Die kombinierte bilaterale rTMS zeigt derzeit keine eindeutige Überlegenheit gegenüber unilateraler hochfrequenter oder niederfrequenter Stimulation zur motorischen Erholung nach Schlaganfall. Ein Nutzen gegenüber Scheinstimulation wurde beobachtet, war aber grenzwertig signifikant und von starker Heterogenität begleitet. Die geringe Zahl an Studien, die weiten Konfidenzintervalle und die starke Heterogenität erlauben nach Angaben der Autoren keine sicheren Schlussfolgerungen oder Änderungen der klinischen Praxis; größere, standardisierte randomisierte Studien werden benötigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43236593/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Combined bilateral vs. unilateral rTMS for post-stroke motor recovery: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43233384",
@@ -2795,6 +2899,250 @@
    "originaltitel": "Kinesiology Taping Combined With Conventional Swallowing Therapy for Silent Aspiration in Patients With Post-Stroke Dysphagia: A Randomized, Assessor-Blinded Controlled Study.",
    "pruefung": 2,
    "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43235283",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-atem",
+    "ains-kinder",
+    "ains-periop"
+   ],
+   "titel": "Eine randomisierte Studie zum Vergleich von Ambu AuraGain, LarySeal Pro LMA und I-gel im pädiatrischen Atemwegsmanagement bei ambulanten Eingriffen unter kontrollierter Beatmung",
+   "quelle": "Abdelhafez et al., BMC Anesthesiol 2026 · PMID 43235283",
+   "kurz": "Verglichen wurde die klinische Funktionsfähigkeit der drei supraglottischen Atemwegshilfen Ambu AuraGain, LarySeal Pro LMA und I-gel bei planbaren ambulanten Kinderoperationen. Die Studie war eine randomisierte Dreiarm-Studie (Einfachverblindung) mit 165 Kindern im Alter von 2 bis 9 Jahren, je 55 pro Gruppe. Der oropharyngeale Leckdruck (primärer Endpunkt) war bei I-gel am höchsten (26,4 ± 2,81 cm H2O), gefolgt von Ambu AuraGain (24,2 ± 2,95 cm H2O) und LarySeal Pro (21,2 ± 2,62 cm H2O) (P < 0,001). Der Spitzenatemwegsdruck war bei Ambu AuraGain am niedrigsten (14 ± 2,33 cm H2O), die Einführzeit bei I-gel am kürzesten (14,0 ± 3,14 s). Ambu AuraGain zeigte signifikant mehr glottische Grade 3 und 4, und der Magenantrum-Querschnitt nahm bei I-gel am stärksten zu; Hämodynamik und Komplikationsraten waren vergleichbar.",
+   "praxis": "Alle drei supraglottischen Atemwegshilfen waren bei pädiatrischen ambulanten Eingriffen sicher und wirksam. Das I-gel bot die beste Abdichtung und die schnellste Einführung, war aber mit stärkerer Magenblähung verbunden; Ambu AuraGain bot die bessere glottische Ausrichtung und den niedrigeren Atemwegsdruck, LarySeal Pro lag dazwischen. Die Geräteauswahl sollte sich nach den klinischen Prioritäten richten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235283/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "A randomized trial comparing Ambu AuraGain, LarySeal Pro LMA, and I-gel in pediatric airway management for day-case surgery under controlled ventilation.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43227351",
+   "typ": "studie",
+   "status": "RCT · JMIR Hum Factors",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-schmerz"
+   ],
+   "titel": "Selbstberichtsmodalitäten zur Erfassung postoperativer Schmerzen bei stationären Patienten nach orthopädischer Operation: randomisierte kontrollierte Studie",
+   "quelle": "Hazem et al., JMIR Hum Factors 2026 · PMID 43227351",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43227351/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Self-Reporting Modalities for Postoperative Pain Assessment in Inpatients Undergoing Orthopedic Surgery: Randomized Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43210594",
+   "typ": "studie",
+   "status": "Meta-Analyse · Medicine (Baltimore)",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-periop",
+    "ains-kinder"
+   ],
+   "titel": "Multimediale Interventionen bei perioperativer Angst: Eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Chen et al., Medicine (Baltimore) 2026 · PMID 43210594",
+   "kurz": "Fazit der Autoren: Multimediabasierte Aufklärungsvideos können die Angstwerte von Erwachsenen vor der Anästhesie senken, wobei die klinische Bedeutung der gepoolten Unterschiede unsicher bleibt. Die Evidenz für Kinder im Warte- bzw. Vorbereitungsbereich und vor der Anästhesie ist nicht eindeutig. Statistische Signifikanz entspricht nicht einem klinisch bedeutsamen Nutzen. Die kleine Evidenzbasis und die erhebliche Heterogenität in mehreren Analysen begrenzen das Vertrauen in Ausmaß und Übertragbarkeit der Effekte. Weitere gut konzipierte RCTs sollten edukative, ablenkende und gemischte Interventionen unterscheiden und Interventionsinhalt, Zeitpunkt und klinisch relevante Outcomes konsistent berichten.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43210594/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Multimedia interventions for perioperative anxiety: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Für Erwachsene können multimediale Aufklärungsvideos vor der Anästhesie zur Angstreduktion eingesetzt werden, wobei der klinische Nutzen unsicher bleibt; für Kinder ist die Datenlage derzeit nicht eindeutig.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43231065",
+   "typ": "studie",
+   "status": "RCT · J Extra Corpor Technol",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-periop",
+    "ains-anae"
+   ],
+   "titel": "Verringerung der postoperativen neurokognitiven Dysfunktion durch hypobaren kardiopulmonalen Bypass: Eine Pilotstudie",
+   "quelle": "Gunertem et al., J Extra Corpor Technol 2026 · PMID 43231065",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass der hypobare Bypass die Mikroembolie-Last, entzündliche Biomarker und MES-Zahlen womöglich senken kann, mit geringerer Beeinträchtigung der CAM-IMU-Werte. Die Ergebnisse sind nach Angabe der Autoren vorläufig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231065/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Mitigating postoperative neurocognitive dysfunction through hypobaric cardiopulmonary bypass: A pilot study☆.",
+   "pruefung": 2,
+   "aenderung": "Die Ergebnisse deuten darauf hin, dass hypobarer Bypass Mikroembolien und Entzündungsmarker reduzieren kann; dies muss durch größere Studien bestätigt werden.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43231196",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Invest Med",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-its",
+    "ains-kinder"
+   ],
+   "titel": "Die Wirkung präventiver Pflege bei Neugeborenen mit Atemnotsyndrom: eine Metaanalyse",
+   "quelle": "Wang et al., Clin Invest Med 2026 · PMID 43231196",
+   "kurz": "Untersucht wird, wie sich präventive Pflege (PN) auf das neonatale Atemnotsyndrom (NRDS) auswirkt, da frühere Studien durch kleine Stichproben und enge Endpunkte begrenzt waren. Die Autoren führten dazu eine Metaanalyse durch, die sieben elektronische Datenbanken bis zum 26. Februar 2024 durchsuchte. Eingeschlossen wurden 19 geeignete Studien. Im Vergleich zur Routinepflege (RN) war PN mit einer kürzeren mechanischen Beatmung und weniger Surfactant-Gaben verbunden, außerdem mit besseren Oxygenierungswerten (SpO2, PaO2, pH-Wert, PaCO2). Zudem zeigten sich ein geringeres Komplikationsrisiko (RR 0,30; 95 %-KI 0,24 bis 0,39) und Mortalitätsrisiko (RR 0,23; 95 %-KI 0,07 bis 0,79), kürzere Klinikaufenthalte und niedrigere Krankenhauskosten.",
+   "praxis": "Die Autoren schlussfolgern, dass PN bei der Behandlung des NRDS vorteilhafte Effekte zeigt, und sie unterstützen daher die Integration in die klinische Versorgung beatmeter Neugeborener.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43231196/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effects of preventive nursing for neonates with respiratory distress syndrome: A meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43226390",
+   "typ": "studie",
+   "status": "RCT · Pain Physician",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-schmerz",
+    "ains-kinder",
+    "ains-regional"
+   ],
+   "titel": "Der Effekt von präoperativem oralem Melatonin auf die postoperative Schmerzkontrolle nach Sectio caesarea: Eine Dosisvergleichsstudie",
+   "quelle": "Sakr et al., Pain Physician 2026 · PMID 43226390",
+   "kurz": "Fazit der Autoren: Präoperatives orales Melatonin verbesserte die Analgesie nach Sectio caesarea, verlängerte das schmerzfreie Intervall, reduzierte den Fentanylverbrauch und förderte eine frühere Mobilisation. Melatonin 10 mg bewirkte die stärkste opioidsparende Wirkung, war aber mit mehr Sedierung und Schwindel verbunden. Die Autoren nennen als Einschränkungen das Single-Center-Design, die relativ kleine Stichprobe und die kurze postoperative Nachbeobachtung, die keine Aussagen zur langfristigen maternalen Erholung, zum Stillen oder zu persistierenden Schmerzen erlaubt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226390/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Effect of Preoperative Oral Melatonin on Postoperative Pain Control after Cesarean Section: A Dose-Comparison Study.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43218218",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Am Heart Assoc",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-periop",
+    "ains-gerinnung",
+    "ains-its"
+   ],
+   "titel": "Perioperative und mittelfristige Überlebensergebnisse der minimalinvasiven versus sternotomiebasierten Implantation eines linksventrikulären Unterstützungssystems (LVAD): Eine Time-to-Event-Metaanalyse",
+   "quelle": "Santos et al., J Am Heart Assoc 2026 · PMID 43218218",
+   "kurz": "Es wird verglichen, wie sich eine thorakotomiebasierte LVAD-Implantation (THORAC-LVAD) und eine sternotomiebasierte LVAD-Implantation (STERN-LVAD) auf das Überleben auswirken, wobei Kaplan-Meier-Daten rekonstruiert und Zeit-bis-Ereignis-Analysen durchgeführt wurden. Die Studie ist eine Metaanalyse vergleichender Studien. Das 2-Jahres-Überleben war zwischen beiden Verfahren vergleichbar (Hazard Ratio 0,87 [95%-KI 0,70-1,07]; P=0,200). Die THORAC-LVAD-Implantation war mit selteneren Rechtsherzversagen (Odds Ratio 0,52 [95%-KI 0,35-0,79]; P=0,002) und seltenerer Re-Exploration wegen Blutung (Odds Ratio 0,61 [95%-KI 0,41-0,93]; P=0,020) sowie geringerem Transfusionsbedarf (Mittelwertdifferenz -6,6 Einheiten [95%-KI -11,7 bis -0,6]; P=0,030) assoziiert. Die perioperative Mortalität war vergleichbar.",
+   "praxis": "Die THORAC-LVAD bietet ein 2-Jahres-Überleben, das mit der STERN-LVAD vergleichbar ist, bei niedrigeren Raten an Rechtsherzversagen und Re-Exploration wegen Blutung. Die Autoren sehen darin eine Stütze für die minimalinvasive LVAD-Implantation bei geeignet ausgewählten Patienten.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218218/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Perioperative and Intermediate-Term Survival Outcomes of Minimally Invasive Versus Sternotomy-Based Left Ventricular Assist Device Implantation: A Time-to-Event Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass die minimalinvasive LVAD-Implantation bei geeignet ausgewählten Patienten eine Option mit vergleichbarem 2-Jahres-Überleben ist."
+  },
+  {
+   "id": "pm43225644",
+   "typ": "studie",
+   "status": "RCT · Drug Des Devel Ther",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-anae",
+    "ains-atem"
+   ],
+   "titel": "Vergleich verschiedener Dosen von Mivacurium bei der Narkoseeinleitung zur Einlage einer Kehlkopfmaske bei hysteroskopischen Eingriffen: eine einzentrische, prospektive, einfach verblindete randomisierte kontrollierte Studie",
+   "quelle": "Cai et al., Drug Des Devel Ther 2026 · PMID 43225644",
+   "kurz": "Verglichen werden Stoffwechsel und Wirkung verschiedener Mivacurium-Dosen auf die Bedingungen bei der Einlage einer Kehlkopfmaske (LMA) während hysteroskopischer Eingriffe sowie der Nutzen für die Patientinnen. Insgesamt wurden 198 Patientinnen randomisiert drei Dosisgruppen zugeteilt. Der Erholungsindex unterschied sich nicht signifikant. Bei niedriger Dosis hatten weniger Patientinnen eine vollständige Mundöffnung (59,1 % gegenüber 89,4 % und 80,3 %), und es gab mehr intraoperative Körperbewegungen (18,2 % gegenüber 1,5 % und 1,5 %). Hautausschlag trat in der hohen Dosisgruppe häufiger auf (10,6 %), andere Nebenwirkungen unterschieden sich nicht. Mit steigender Dosis verlängerten sich die Zeit bis zur maximalen Wirkung und die neuromuskuläre Erholungszeit.",
+   "praxis": "Die Narkoseeinleitung mit mittlerer und hoher Mivacurium-Dosis schuf günstigere Bedingungen für die Einlage der Kehlkopfmaske als die niedrige Dosis, die hohe Dosis war jedoch mit einer höheren Rate an Hautausschlag verbunden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43225644/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparison of Different Doses of Mivacurium During Anesthesia Induction for Laryngeal Mask Airway Insertion in Hysteroscopic Surgery: A Single-Center, Prospective, Single-Blind Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Studie sprechen die Ergebnisse dafür, für die LMA-Einlage eher eine mittlere oder hohe Mivacurium-Dosis zu wählen als eine niedrige, wobei bei der hohen Dosis das häufigere Auftreten von Hautausschlag zu berücksichtigen ist."
+  },
+  {
+   "id": "pm43226389",
+   "typ": "studie",
+   "status": "RCT · Pain Physician",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-schmerz",
+    "ains-regional"
+   ],
+   "titel": "Wirkung von Verapamil als Zusatz zur epiduralen Steroidinjektion bei chronischen lumbalen radikulären Schmerzen: Eine randomisierte kontrollierte Studie",
+   "quelle": "Jain et al., Pain Physician 2026 · PMID 43226389",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226389/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Verapamil as an Adjuvant to Epidural Steroid Injection in Chronic Lumbar Radicular Pain: A Randomized Controlled Trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43203027",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arq Bras Cardiol",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-notfall"
+   ],
+   "titel": "Kann die brasilianische Bevölkerung Schlaganfälle erkennen und zeitnah handeln? Eine systematische Übersichtsarbeit mit Metaanalyse von Beobachtungsstudien",
+   "quelle": "Makita et al., Arq Bras Cardiol 2026 · PMID 43203027",
+   "kurz": "Es wurde untersucht, wie gut die allgemeine brasilianische Bevölkerung Schlaganfall-Warnzeichen erkennt und ob sie den Notdienst SAMU rufen würde. Eingeschlossen wurden 16 Beobachtungsstudien mit insgesamt 17.539 Teilnehmenden. 72,2 % erkannten einen Schlaganfall allgemein (95%-KI: 65,0-78,5). Einzelne Warnzeichen wurden von 51,4 % bis 55,6 % erkannt. Die Absicht oder Handlung, den SAMU zu rufen, lag bei 44,7 % (95%-KI: 37,6-52,0). Höhere Schulbildung war signifikant mit besserem Erkennen assoziiert (p = 0,0496).",
+   "praxis": "Es bestehen weiterhin erhebliche Lücken beim Erkennen der Schlaganfall-Warnzeichen und bei der Aktivierung des SAMU in der brasilianischen Bevölkerung, trotz nationaler Initiativen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43203027/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Can the Brazilian Population Recognize Stroke and Act Promptly? A Systematic Review with Meta-Analysis of Observational Studies.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43225176",
+   "typ": "studie",
+   "status": "RCT · Drug Des Devel Ther",
+   "datum": "2026-12",
+   "bereich": [
+    "ains-regional",
+    "ains-schmerz"
+   ],
+   "titel": "Epidurales Hydromorphon versus Morphin zur postoperativen Erholung nach thorakalen und oberen abdominellen Eingriffen: Eine randomisierte, doppelblinde Non-Inferiority-Studie",
+   "quelle": "Cai et al., Drug Des Devel Ther 2026 · PMID 43225176",
+   "kurz": "Untersucht wurde, ob epidurales Hydromorphon bei postoperativer Erholung nach thorakalen und oberen abdominellen Eingriffen hinsichtlich der Erholungsqualität nicht unterlegen ist im Vergleich zu epiduralem Morphin, und wie sich analgetische Wirksamkeit und opioidbedingte Nebenwirkungen unterscheiden. Es handelte sich um eine prospektive, randomisierte, doppelblinde Non-Inferiority-Studie an einem Zentrum mit 126 randomisierten Patienten, von denen 124 analysiert wurden. Nach 24 Stunden lag der mediane QoR-15-Score bei 114,00 in der Morphin-Gruppe und bei 115,00 in der Hydromorphon-Gruppe. Die mittlere Differenz betrug 2,56 (95%-KI: -1,11 bis 6,22), die untere Grenze lag über der vorab festgelegten Non-Inferiority-Grenze von -6.",
+   "praxis": "Bei Patienten mit thorakalen oder oberen abdominellen Eingriffen erfüllte epidurales Hydromorphon im untersuchten Dosisverhältnis von 5:1 das vorab festgelegte Non-Inferiority-Kriterium gegenüber epiduralem Morphin für den QoR-15-Score nach 24 Stunden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43225176/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Epidural Hydromorphone versus Morphine for Postoperative Recovery After Thoracic and Upper Abdominal Surgery: A Randomized, Double-Blind, Noninferiority Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Laut dieser Studie ist epidurales Hydromorphon im untersuchten Dosisverhältnis bezüglich des QoR-15-Scores nach 24 Stunden nicht unterlegen gegenüber Morphin."
+  },
+  {
+   "id": "pm42989838",
+   "typ": "studie",
+   "status": "RCT · Blood Coagul Fibrinolysis",
+   "datum": "2026-11",
+   "bereich": [
+    "ou-knie"
+   ],
+   "titel": "Perioperative kombinierte intravenöse und intraartikuläre Tranexamsäure erhöht nach totalem Kniegelenkersatz in Hochlagen nicht das Risiko für venöse Thromboembolien: eine randomisierte kontrollierte Studie.",
+   "quelle": "He et al., Blood Coagul Fibrinolysis 2027 · PMID 42989838",
+   "kurz": "Es wurde untersucht, ob die kombinierte intravenöse und intraartikuläre Gabe von Tranexamsäure (TXA) das Risiko für venöse Thromboembolien bei Patienten nach totalem Kniegelenkersatz in großer Höhe (über 3500 m) erhöht. Es handelte sich um eine einzentrische, prospektive, randomisierte, doppelblinde Pilotstudie mit 50 einseitig operierten Patienten. Es trat in keiner der beiden Gruppen eine venöse Thromboembolie auf. Nicht-thrombotische Ultraschallbefunde zeigten sich in 9 von 25 (36 %) der Experimentalgruppe und 13 von 25 (52 %) der Kontrollgruppe, ohne signifikanten Gruppenunterschied (P = 0,254). Hb und Hct fielen in der Experimentalgruppe zu allen Zeitpunkten weniger stark ab (P < 0,05).",
+   "praxis": "Die Autoren schlussfolgern, dass die Zugabe von intraartikulärer TXA zur intravenösen TXA das kurzfristige VTE-Risiko in dieser Population nicht erhöhte. Die Ergebnisse seien vorläufig, und die Kombination aus TXA mit Rivaroxaban könnte in dieser Population gut verträglich sein.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42989838/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Perioperative combined intravenous and intra-articular tranexamic acid does not increase venous thromboembolism risk after total knee arthroplasty in plateau areas: a randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit deutet darauf hin, dass die kombinierte Gabe von TXA (intravenös und intraartikulär) zusammen mit Rivaroxaban bei Hochlagen-Patienten nach Knie-TEP kurzfristig gut verträglich sein könnte; dies muss in größeren Studien bestätigt werden."
   },
   {
    "id": "pm43070991",
@@ -4207,6 +4555,25 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43237998",
+   "typ": "studie",
+   "status": "Meta-Analyse · Curr Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-oeso"
+   ],
+   "titel": "MR- und CT-Radiomics zur Vorhersage des Ansprechens auf neoadjuvante Therapie beim Ösophaguskarzinom: Systematische Übersicht und Metaanalyse",
+   "quelle": "Yen et al., Curr Oncol 2026 · PMID 43237998",
+   "kurz": "Fazit der Autoren: Die Autoren sehen in der explorativen Synthese eine Trennfähigkeit für das von den Studien definierte pathologische Ansprechen. Da Ergebnisdefinitionen und Bildgebungsansätze unterschiedlich waren, sind die Schätzwerte nicht als pCR-spezifische Genauigkeit zu interpretieren. Die Modelle sind nicht als alleinige Entscheidungshilfen für Therapie oder Operation etabliert; weitere große, prospektive und standardisierte Studien sind nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43237998/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "MR and CT Radiomics in Predicting Response to Neoadjuvant Therapy in Esophageal Cancer: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43038843",
    "typ": "studie",
    "status": "Meta-Analyse · J Surg Res",
@@ -5432,6 +5799,112 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Internet-Delivered Cognitive Behavioral Therapy for Pediatric Chronic Pain: A Systematic Review and Meta-Analysis.",
    "pruefung": 2
+  },
+  {
+   "id": "pm43098069",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Crit Care",
+   "datum": "2026-11",
+   "bereich": [
+    "ains-its",
+    "ains-notfall"
+   ],
+   "titel": "Lactatinfusion als therapeutische Strategie bei kritisch kranken Patienten: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Labenbacher et al., J Crit Care 2027 · PMID 43098069",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43098069/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Lactate infusion as therapeutic strategy in critically ill patients: A systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43078310",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Rev Esp Anestesiol Reanim (Engl Ed)",
+   "datum": "2026-11",
+   "bereich": [
+    "ains-kinder",
+    "ains-anae",
+    "ains-periop"
+   ],
+   "titel": "Konsensdokument zu bewährten Praktiken in der pädiatrischen Anästhesie in Spanien",
+   "quelle": "Hervías et al., Rev Esp Anestesiol Reanim (Engl Ed) 2026 · PMID 43078310",
+   "kurz": "Fazit der Autoren: Das Abstract nennt keine ausdrückliche Schlussfolgerung oder Einschränkung der Autoren über das Ziel der Harmonisierung und Sicherheit hinaus.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43078310/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Consensus document on best practices in paediatric anaesthesia in Spain.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43235415",
+   "typ": "studie",
+   "status": "RCT · Trials",
+   "datum": "2026-10",
+   "bereich": [
+    "ou-knie",
+    "ou-endo",
+    "phy-knie",
+    "phy-geri"
+   ],
+   "titel": "Wirkung von Core-Stabilisierungsübungen auf Gleichgewicht und Lebensqualität bei Patienten nach Knieendoprothese im Gazastreifen, Palästina: eine randomisierte kontrollierte Studie",
+   "quelle": "Mousa et al., Trials 2026 · PMID 43235415",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass das Hinzufügen von Core-Stabilisierungsübungen zur konventionellen postoperativen Physiotherapie zusätzlichen Nutzen bringen kann, besonders für Gleichgewicht und Lebensqualität. Sie weisen jedoch selbst darauf hin, dass die Verbesserungen gegenüber dem frühen postoperativen Ausgangswert zum Teil auf die natürliche postoperative Erholung zurückzuführen sein können.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235415/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of core stabilization exercises on balance and quality of life among patients with total knee replacement in Gaza Strip, Palestine: a randomized controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Die Studie legt nahe, dass Core-Stabilisierungsübungen als Ergänzung zur konventionellen Knierehabilitation nach TKR vor allem Gleichgewicht und Lebensqualität verbessern können, wobei die Autoren die Aussagekraft wegen möglicher natürlicher Erholung einschränken.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43235378",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Health Serv Res",
+   "datum": "2026-10",
+   "bereich": [
+    "ou-knie",
+    "ou-endo"
+   ],
+   "titel": "Auswirkungen digitaler Gesundheitsinterventionen bei Knieendoprothetik: systematische Übersichtsarbeit und Meta-Analyse",
+   "quelle": "Liao et al., BMC Health Serv Res 2026 · PMID 43235378",
+   "kurz": "Die Arbeit untersucht, wie digitale Gesundheitsinterventionen im Vergleich zu üblicher bzw. konventioneller Rehabilitation die postoperative Erholung nach Knieendoprothetik (TKA) beeinflussen. Eingeschlossen wurden randomisierte kontrollierte Studien mit insgesamt 3.811 Teilnehmern. Gepoolte Schätzungen sprachen statistisch signifikant zugunsten digitaler Interventionen beim WOMAC-Gesamtscore (SMD = -0,33; 95%-KI -0,59 bis -0,06) und bei der Knieflexion (SMD = 0,30; 95%-KI 0,12 bis 0,48), jeweils gestützt auf Evidenz niedriger Sicherheit. Für Schmerz, Knieextension und TUG-Leistung wurden keine statistisch signifikanten Unterschiede gefunden. Die Heterogenität zwischen den Studien war erheblich.",
+   "praxis": "Die statistisch signifikanten Befunde zum WOMAC-Gesamtscore und zur Knieflexion sind in ihrer klinischen Bedeutung unklar. Die Sicherheit der Evidenz reicht von sehr niedrig bis moderat. Angesichts der Heterogenität der Interventionen und der Vergleichsbehandlungen sollte digitale Rehabilitation als Ergänzung und nicht als Ersatz für die konventionelle Rehabilitation betrachtet werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235378/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of digital health interventions in total knee arthroplasty: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Digitale Rehabilitation kann laut dieser Arbeit eher als Ergänzung zur konventionellen Rehabilitation betrachtet werden, da die Belege für einen klinischen Nutzen nach Einschätzung der Autoren noch unsicher sind."
+  },
+  {
+   "id": "pm42962611",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Surg Res",
+   "datum": "2026-10",
+   "bereich": [
+    "ou-trauma",
+    "ou-infekt",
+    "vis-notfall",
+    "vis-periop"
+   ],
+   "titel": "Negative-Druck-Wundtherapie bei Notfall-Laparotomie: Eine Meta-Analyse mit Trial Sequential Analysis",
+   "quelle": "Alharran et al., J Surg Res 2026 · PMID 42962611",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die prophylaktische NPWT bei Notfall-Laparotomie ein tendenziell günstiges, aber unsicheres SSI-Signal zeigt und mit geringeren Raten an Serom und Wunddehiszenz, aber nicht mit einer kürzeren Krankenhausverweildauer assoziiert ist. Die SSI-Schätzung sei wegen der erheblichen Heterogenität, der deutlichen Kleine-Studien-Effekte und des neutralen Ergebnisses der größten Studie vorsichtig zu interpretieren. Die Befunde sprechen nach Ansicht der Autoren für einen selektiven statt routinemäßigen Einsatz der NPWT.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42962611/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Negative Pressure Wound Therapy for Emergency Laparotomy: A Meta-Analysis With Trial Sequential Analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43229123",
@@ -6812,6 +7285,28 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42862889",
+   "typ": "studie",
+   "status": "Meta-Analyse · Transplantation",
+   "datum": "2026-10",
+   "bereich": [
+    "vis-hpb",
+    "vis-adipo",
+    "vis-periop"
+   ],
+   "titel": "Einfluss der Spenderadipositas auf die Ergebnisse bei der Lebendlebertransplantation: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Monakhov et al., Transplantation 2027 · PMID 42862889",
+   "kurz": "Es wird untersucht, wie sich ein Body-Mass-Index von ≥30 kg/m² bei Lebendlebenspendern im Vergleich zu <30 kg/m² auf Spender-, Empfänger- und Transplantatergebnisse auswirkt. Die Metaanalyse umfasst neun vergleichende Kohortenstudien mit 6652 Spendern. Adipositas war nicht mit Gesamtkomplikationen (RR 1,09; 95%-KI 0,89-1,34) oder schweren Komplikationen (RR 1,02; 95%-KI 0,62-1,67) assoziiert. Spender mit Adipositas hatten jedoch häufiger Wundkomplikationen (RR 2,05; 95%-KI 1,25-3,37) und Wiederaufnahmen ins Krankenhaus (RR 1,34; 95%-KI 1,07-1,69). Das 1-Jahres-Patientenüberleben und Transplantatüberleben der Empfänger sowie die biliären Komplikationen waren vergleichbar.",
+   "praxis": "Die Autoren schlussfolgern, dass Adipositas allein bei sorgfältig ausgewählten Kandidaten die Lebendlebenspende nicht ausschließen sollte. Die erhöhte Wundmorbidität und die Wiederaufnahmen sprechen laut den Autoren für verstärkte Prophylaxe und Nachsorge nach der Entlassung statt für einen Ausschluss der Spender.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42862889/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Impact of Donor Obesity on Outcomes in Living Donor Liver Transplantation: A Systematic Review and Meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit spricht dafür, dass Adipositas allein bei sorgfältig ausgewählten Spendern kein Grund für einen Ausschluss sein muss, wobei verstärkte Wundprophylaxe und poststationäre Nachsorge empfohlen werden."
+  },
+  {
    "id": "pm43235077",
    "typ": "studie",
    "status": "Meta-Analyse · Mol Med",
@@ -6830,27 +7325,6 @@
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)",
    "aenderung": "Laut dieser Arbeit könnte das CD8⁺T/MDSC-Verhältnis künftig als zusätzlicher Biomarker zur Einschätzung von Prognose und Immuntherapie-Ansprechen beim Magenkarzinom dienen, wobei die Befunde noch einer weiteren Validierung bedürfen."
-  },
-  {
-   "id": "pm42962611",
-   "typ": "studie",
-   "status": "Meta-Analyse · J Surg Res",
-   "datum": "2026-10",
-   "bereich": [
-    "vis-notfall",
-    "vis-periop"
-   ],
-   "titel": "Negative-Druck-Wundtherapie bei Notfall-Laparotomie: Eine Meta-Analyse mit Trial-Sequential-Analyse",
-   "quelle": "Alharran et al., J Surg Res 2026 · PMID 42962611",
-   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass die prophylaktische NPWT bei Notfall-Laparotomie ein gerichtetes, aber unsicheres SSI-Signal zeigt und mit einem geringeren Risiko für Serome und Wunddehiszenzen verbunden ist, jedoch nicht mit einer kürzeren Krankenhausverweildauer. Der SSI-Schätzer sollte aufgrund der substanziellen Heterogenität, der ausgeprägten Kleine-Studien-Effekte und des neutralen Ergebnisses der größten Studie vorsichtig interpretiert werden. Die Befunde sprechen für einen selektiven statt routinemäßigen Einsatz der NPWT.",
-   "praxis": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/42962611/",
-   "ki": true,
-   "quelleTyp": "pubmed",
-   "originaltitel": "Negative Pressure Wound Therapy for Emergency Laparotomy: A Meta-Analysis With Trial Sequential Analysis.",
-   "pruefung": 2,
-   "aenderung": "Die Arbeit stützt eher einen selektiven als einen routinemäßigen Einsatz der NPWT nach Notfall-Laparotomie.",
-   "kurzTyp": "fazit"
   },
   {
    "id": "pm43224286",
@@ -7317,6 +7791,196 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Comparative efficacy of therapeutic exercise, percutaneous electrolysis, and magnetic neuromodulation in occupational lateral epicondylalgia: A randomized controlled trial.",
    "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43235296",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Anesthesiol",
+   "datum": "2026-10",
+   "bereich": [
+    "ains-anae",
+    "ains-atem",
+    "ains-kinder"
+   ],
+   "titel": "Niedrig- versus standarddosiertes Rocuronium zur Trachealintubation mit Remifentanil: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Nafeh et al., BMC Anesthesiol 2026 · PMID 43235296",
+   "kurz": "Fazit der Autoren: Die Evidenz bleibt zum Effekt von niedrig dosiertem im Vergleich zu standarddosiertem Rocuronium bei Erwachsenen und zum Effekt von niedrig dosiertem Rocuronium im Vergleich zu keiner neuromuskulären Blockade bei Kindern sehr unsicher. Moderate Evidenz deutet jedoch darauf hin, dass niedrig dosiertes Rocuronium mit Remifentanil bei Erwachsenen akzeptable Intubationsbedingungen im Vergleich zu keiner neuromuskulären Blockade wahrscheinlich verbessert. Größere randomisierte Studien sind nötig, um zu klären, ob reduzierte Dosen akzeptable Intubationsbedingungen erhalten und gleichzeitig die Dauer der neuromuskulären Blockade minimieren können.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235296/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Low- vs. standard-dose rocuronium for tracheal intubation with remifentanil: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Für erwachsene Patienten bestätigt die Arbeit nach moderater Evidenz eine Verbesserung der Intubationsbedingungen durch niedrig dosiertes Rocuronium mit Remifentanil im Vergleich zu keiner neuromuskulären Blockade; für die übrigen Vergleiche reicht die Evidenz nach Angabe der Autoren nicht aus.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43229178",
+   "typ": "studie",
+   "status": "RCT · BMC Vet Res",
+   "datum": "2026-10",
+   "bereich": [
+    "ains-schmerz",
+    "ains-periop"
+   ],
+   "titel": "Wirkung von Lidocain-Pharmakopunktur und Lidocain-Dauerinfusion auf die perioperative Analgesie und Interleukinspiegel bei Hunden mit Ovariohysterektomie",
+   "quelle": "Nicácio et al., BMC Vet Res 2026 · PMID 43229178",
+   "kurz": "Verglichen wurde, ob Lidocain-Injektionen an Akupunkturpunkten (Stomach 36 und Spleen 6) oder eine Lidocain-Dauerinfusion die perioperative Analgesie und die Serum-Interleukinspiegel (IL-6 und IL-10) bei Hündinnen mit Ovariohysterektomie beeinflussen. Die randomisierte Studie umfasste 27 Hunde, jeweils 9 pro Gruppe (Lidocain-Pharmakopunktur, Lidocain-Dauerinfusion, Kochsalz-Dauerinfusion). Kardiopulmonale Variablen, Isofluranbedarf, Interleukinspiegel sowie Schmerz- und Sedierungsscores unterschieden sich laut Abstract nicht zwischen den Gruppen. Der perioperative Analgetikabedarf war in der Lidocain-Pharmakopunktur-Gruppe niedriger als in der Kochsalz-Gruppe (p = 0,049). Nach der Operation war IL-6 nur in der Pharmakopunktur-Gruppe gegenüber dem Ausgangswert gesunken (p = 0,031).",
+   "praxis": "Die Autoren schließen, dass die Lidocain-Pharmakopunktur einen geringeren Analgetikabedarf zur Folge hatte als die anderen Behandlungen, wobei der signifikante Unterschied nur im Vergleich zur Kochsalz-Dauerinfusion bestand. Zudem war die Pharmakopunktur mit niedrigeren IL-6-Spiegeln 24 Stunden nach der Operation im Vergleich zu den präoperativen Werten verbunden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229178/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of lidocaine pharmacopuncture and lidocaine constant rate infusion on perioperative analgesia and interleukin levels in dogs undergoing ovariohysterectomy.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43224260",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Surg",
+   "datum": "2026-10",
+   "bereich": [
+    "ains-gerinnung",
+    "ains-periop"
+   ],
+   "titel": "Tranexamsäure versus Aminocapronsäure bei größeren chirurgischen Eingriffen: eine systematische Übersichtsarbeit und Metaanalyse zum Blutverlust",
+   "quelle": "Singh et al., BMC Surg 2026 · PMID 43224260",
+   "kurz": "Fazit der Autoren: TXA ist bei orthopädischen Eingriffen wirksamer als EACA zur Senkung des Gesamtblutverlusts, am konsistentesten bei der Knieendoprothetik, wobei dies auf einer begrenzten Zahl von Studien beruht. In der Herzchirurgie ergab die begrenzte Subgruppenanalyse keinen Unterschied, eine größere herzspezifische Metaanalyse spricht jedoch für TXA; weitere eingriffsspezifische RCTs sind nötig. Trotz geringerem Gesamtblutverlust benötigte unter TXA ein größerer Anteil der Patienten eine Erythrozytentransfusion, was die Autoren eher variablen Transfusionsschwellen als einem echten pharmakologischen Effekt zuschreiben. Die Befunde sind vor allem auf orthopädische Settings anwendbar; für Wirbelsäulen-, Leberchirurgie und andere Eingriffe sind weitere fachspezifische RCTs erforderlich. Die Nierenbefunde sind aufgrund der geringen Ereigniszahl vorsichtig zu interpretieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43224260/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Tranexamic acid versus aminocaproic acid in major surgery: a systematic review and meta-analysis on blood loss.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt eine bevorzugte Anwendung von TXA gegenüber EACA zur Reduktion des Gesamtblutverlusts vor allem bei orthopädischen Eingriffen, insbesondere der Knieendoprothetik, wobei weitere Studien nötig sind.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43224187",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-10",
+   "bereich": [
+    "ains-anae",
+    "ains-kinder",
+    "ains-schmerz"
+   ],
+   "titel": "Oliceridin versus Sufentanil zur Narkoseeinleitung bei Schielkorrekturoperationen: eine randomisierte, doppelblinde Nicht-Unterlegenheitsstudie.",
+   "quelle": "Tang et al., BMC Anesthesiol 2026 · PMID 43224187",
+   "kurz": "Verglichen wurde die Wirksamkeit von Oliceridin mit Sufentanil bei der Narkoseeinleitung zu Schielkorrekturoperationen. Eingeschlossen wurden 288 Patienten im Alter von 3 bis 19 Jahren, die randomisiert einer der beiden Gruppen zugeteilt wurden. Die Rate ausreichender intraoperativer Analgesie unterschied sich zwischen den Gruppen nicht signifikant; die Nicht-Unterlegenheit von Oliceridin wurde bestätigt. In der Oliceridin-Gruppe trat Husten bei der Narkoseeinleitung signifikant seltener auf (P < 0,05), und die Aufwachzeit war kürzer (P < 0,05). Hinsichtlich Propofol-Gesamtdosis, Remifentanil-Infusionsrate, oculokardialem Reflex, Operationsdauer, Aufenthaltsdauer im Aufwachraum, postoperativer VAS-Schmerzwerte, Nebenwirkungen, Krankenhausaufenthaltsdauer und Bedarf an Rescue-Analgetika gab es keine signifikanten Unterschiede.",
+   "praxis": "Die Autoren schließen, dass Oliceridin 0,08 mg/kg bei der intraoperativen Analgesie für Schielkorrekturoperationen nicht unterlegen gegenüber Sufentanil 0,4 μg/kg ist. Verglichen mit Sufentanil war Oliceridin mit einer geringeren Husteninzidenz bei der Einleitung und kürzeren Aufwach- und Extubationszeiten verbunden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43224187/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Oliceridine versus sufentanil for anesthesia induction in strabismus surgery: a randomized double-blind non-inferiority trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43228996",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-10",
+   "bereich": [
+    "ains-regional",
+    "ains-kinder",
+    "ains-schmerz"
+   ],
+   "titel": "Der Effekt der Periduralanalgesie mit Hydromorphon in Kombination mit Ropivacain auf Fieber unter der Geburt bei Frauen mit vaginaler Entbindung",
+   "quelle": "Zhao et al., BMC Anesthesiol 2026 · PMID 43228996",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Periduralanalgesie mit Hydromorphon in Kombination mit Ropivacain bei vaginaler Entbindung das Auftreten von epiduralbedingtem mütterlichem Fieber wirksam senken kann. Zusätzlich soll sie den Temperaturanstieg nach der Analgesie durch Hemmung der Freisetzung von IL-6 und TNF-α verringern.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228996/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effect of epidural analgesia with hydromorphone combined with ropivacaine on intrapartum fever in women undergoing vaginal delivery.",
+   "pruefung": 2,
+   "aenderung": "Die Studie legt nahe, dass der Zusatz von Hydromorphon zu Ropivacain bei der Periduralanalgesie unter der Geburt das Fieberrisiko senken kann.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43229056",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Geriatr",
+   "datum": "2026-10",
+   "bereich": [
+    "ains-periop",
+    "ains-anae"
+   ],
+   "titel": "Perioperative pharmakologische Prophylaxe des postoperativen Delirs nach größeren orthopädischen Eingriffen bei älteren Erwachsenen: systematische Übersichtsarbeit und Netzwerk-Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Yang et al., BMC Geriatr 2026 · PMID 43229056",
+   "kurz": "Die Arbeit vergleicht perioperative pharmakologische Strategien zur Vorbeugung eines postoperativen Delirs (POD) bzw. postoperativer kognitiver Störungen bei Patienten ab 60 Jahren nach größeren orthopädischen Eingriffen. Dafür wurde eine Netzwerk-Metaanalyse randomisierter kontrollierter Studien durchgeführt, und die Sicherheit der Evidenz wurde bewertet. Anti-Entzündungs-Bündel (OR 0,21; 95%-KI 0,09-0,51), Dexmedetomidin (OR 0,37; 95%-KI 0,27-0,51), Dexamethason (OR 0,36; 95%-KI 0,15-0,84) und Parecoxib (OR 0,46; 95%-KI 0,30-0,72) zeigten Konfidenz- und Prädiktionsintervalle, die die 1 ausschließen. Dexmedetomidin stützt sich dabei auf die größte Evidenzbasis. Esketamin war gegenüber Placebo nicht signifikant schützend (OR 0,77; 95%-KI 0,33-1,76). Die chirurgische Situation veränderte die Behandlungseffekte nicht signifikant.",
+   "praxis": "Für die POD-Prophylaxe nach größeren orthopädischen Eingriffen gibt es für Dexmedetomidin die größte und präziseste Evidenz aus randomisierten Studien, die Sicherheit bleibt jedoch moderat und das Netzwerk ist dünn. Mehrere weitere Interventionen zeigen möglicherweise günstige Schätzungen, einige davon beruhen jedoch auf einzelnen kleinen Studien. Eine chirurgisch stressabhängige Behandlungshierarchie wurde nicht nachgewiesen. Es werden ausreichend powerete, standardisierte direkte Vergleichsstudien benötigt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43229056/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Perioperative pharmacological prophylaxis of postoperative delirium after major orthopedic surgery in older adults: a systematic review and network meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Dexmedetomidin ist laut dieser Arbeit die am besten belegte Option zur POD-Prophylaxe nach größeren orthopädischen Eingriffen, wobei die Evidenz nur moderat sicher ist."
+  },
+  {
+   "id": "pm43206812",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Public Health",
+   "datum": "2026-10",
+   "bereich": [
+    "ains-sepsis",
+    "ains-kinder"
+   ],
+   "titel": "Die Prävalenz neonataler Sepsis durch gramnegative Bakterien und ihre Antibiotikaresistenzmuster in Pakistan: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Ali et al., BMC Public Health 2026 · PMID 43206812",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43206812/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The prevalence of neonatal sepsis caused by gram-negative bacteria and their antibiotic resistance patterns in Pakistan: a systematic review and meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43235356",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "ou-trauma",
+    "ou-ws",
+    "ou-knie",
+    "ou-schulter",
+    "ou-fuss"
+   ],
+   "titel": "Zusammenhang zwischen aus tragbaren Trägheitssensoren abgeleiteten Trainingsbelastungsmaßen und muskuloskelettalen Verletzungen bei Sportlern: ein systematisches Review und eine Meta-Analyse",
+   "quelle": "Zhang et al., BMC Musculoskelet Disord 2026 · PMID 43235356",
+   "kurz": "Fazit der Autoren: Die Evidenz ist von sehr geringer Sicherheit und sollte als hypothesenerzeugend betrachtet werden. Es wurde ein möglicher positiver Zusammenhang zwischen erhöhten sensorbasierten Trainingsbelastungen und muskuloskelettalen Verletzungen beobachtet, die gepoolten Werte sollten jedoch weder als kausale Effektgrößen noch als Nachweis einer Vorhersagefähigkeit interpretiert werden. Da unterschiedliche Konstrukte in unterschiedlichen Populationen untersucht wurden, lässt sich keine Aussage über die Überlegenheit eines Konstrukts treffen. Die aktuelle Evidenz unterstützt die Festlegung verlässlicher Belastungsschwellen zur Verletzungsprävention nicht.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235356/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association between wearable inertial-sensor-derived training-load metrics and musculoskeletal injury in athletes: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt keine praxisrelevante Änderung; sie zeigt lediglich einen möglichen, aber sehr unsicheren Zusammenhang, der weitere Forschung erfordert, bevor belastbare Schwellenwerte für die Verletzungsprävention abgeleitet werden können.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43235150",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Musculoskelet Disord",
+   "datum": "2026-09",
+   "bereich": [
+    "ou-knie"
+   ],
+   "titel": "Single-Bundle- versus Double-Bundle-Rekonstruktion des vorderen Kreuzbandes: eine Metaanalyse",
+   "quelle": "Chen et al., BMC Musculoskelet Disord 2026 · PMID 43235150",
+   "kurz": "Fazit der Autoren: DB-VKB-Rekonstruktion kann statistisch Verbesserungen in bestimmten objektiven Stabilitätsparametern und langfristigen Lysholm-Scores bringen. Die aktuelle Evidenz zeigt jedoch für die meisten Patienten keine klinisch bedeutsame Überlegenheit gegenüber der SB-Rekonstruktion. Die SB-Rekonstruktion bleibt eine verlässliche Option zur Deckung kurzfristiger Behandlungsbedürfnisse. Die Wahl der Operationstechnik sollte daher individuell anhand von Alter, Aktivitätsanforderungen und Operateurerfahrung erfolgen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43235150/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Single-bundle versus double-bundle reconstruction in anterior cruciate ligament: a meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit bestätigt, dass die Wahl zwischen SB- und DB-Technik individuell getroffen werden sollte, da für die meisten Patienten kein klinisch bedeutsamer Unterschied belegt ist.",
    "kurzTyp": "fazit"
   },
   {
@@ -9060,7 +9724,10 @@
    "datum": "2026-09",
    "bereich": [
     "vis-periop",
-    "vis-mic"
+    "vis-mic",
+    "ains-kinder",
+    "ains-periop",
+    "ains-anae"
    ],
    "titel": "Vergleich eines pH-angepassten intranasalen Midazolam-Sprays mit der Off-Label-intranasalen Anwendung von Midazolam-Injektionslösung als präoperative Sedierung bei pädiatrischen Patienten mit Leistenhernien-OP: eine randomisierte klinische Studie.",
    "quelle": "Jafari et al., BMC Pediatr 2026 · PMID 43188112",
@@ -9570,7 +10237,8 @@
    "status": "Meta-Analyse · BMC Emerg Med",
    "datum": "2026-09",
    "bereich": [
-    "inn-intensiv"
+    "inn-intensiv",
+    "ains-notfall"
    ],
    "titel": "Faktoren, die mit einer nicht abgeschlossenen Notaufnahmebehandlung assoziiert sind: ein systematischer Review und eine Metaanalyse",
    "quelle": "Yang et al., BMC Emerg Med 2026 · PMID 43206742",
@@ -9908,6 +10576,66 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Non-invasive stimulation techniques for fall prevention and balance control: an overview of reviews and meta-analyses.",
    "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43212496",
+   "typ": "studie",
+   "status": "Meta-Analyse · BMC Pediatr",
+   "datum": "2026-09",
+   "bereich": [
+    "ains-kinder",
+    "ains-its"
+   ],
+   "titel": "Peripher eingeführter zentraler Venenkatheter versus Nabelvenenkatheter für den zentralvenösen Zugang bei Neugeborenen am ersten Lebenstag: eine systematische Übersichtsarbeit und Metaanalyse zu katheterassoziierten Blutstrominfektionen und klinischen Ergebnissen",
+   "quelle": "Anne et al., BMC Pediatr 2026 · PMID 43212496",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43212496/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Peripherally inserted central catheter versus umbilical venous catheter for central venous access in neonates on the first day of life: a systematic review and meta-analysis of central line-associated bloodstream infections and clinical outcomes.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43206720",
+   "typ": "studie",
+   "status": "RCT · BMC Emerg Med",
+   "datum": "2026-09",
+   "bereich": [
+    "ains-notfall"
+   ],
+   "titel": "Wirkung einer medizinischen Checkliste auf die Leistung in einem Szenario mit trizyklischer Antidepressiva-Vergiftung: eine simulationsbasierte randomisierte kontrollierte Studie",
+   "quelle": "van der Capellen et al., BMC Emerg Med 2026 · PMID 43206720",
+   "kurz": "Die Studie untersuchte, ob eine Checkliste die Dauer und die Einhaltung kritischer Interventionen bei einer simulierten Vergiftung mit trizyklischen Antidepressiva verbessert. Es handelte sich um eine simulationsbasierte randomisierte kontrollierte Studie mit 56 Notfallmedizinern, die 1:1 einer Gruppe mit oder ohne Checkliste zugeteilt wurden. Mit Checkliste war die mittlere Szenariodauer mit 520,7 Sekunden (95 %-KI: 471,1-570,3) deutlich kürzer als ohne Checkliste mit 665,8 Sekunden (95 %-KI: 619,1-712,5; p < 0,001). Die Einhaltung kritischer Interventionen war mit Checkliste höher (Median 87,5 % gegenüber 62,5 %; p < 0,001). Die Zeit bis zur Gabe von Natriumbicarbonat unterschied sich nicht signifikant (p = 0,08).",
+   "praxis": "Die Autoren schließen, dass kognitive Checklisten die Aufgabenleistung in hochrealistischen Notfallsimulationen verbessern können. Sie betonen, dass weitere Forschung nötig ist, um ihren klinischen Nutzen in der realen Reanimation zu bewerten. Die Ergebnisse stammen aus einer Simulation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43206720/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of a medical checklist on performance in a tricyclic antidepressant poisoning scenario: a simulation-based randomized controlled trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, dass Checklisten im simulierten Notfall die Einhaltung kritischer Schritte verbessern können; ob dies auch in der realen Versorgung gilt, ist laut den Autoren noch offen."
+  },
+  {
+   "id": "pm43193877",
+   "typ": "studie",
+   "status": "RCT · BMC Anesthesiol",
+   "datum": "2026-09",
+   "bereich": [
+    "ains-gerinnung",
+    "ains-periop"
+   ],
+   "titel": "Synergistischer Blutspareffekt der akuten normovolämischen Hämodilution in Kombination mit intraoperativer Cell Salvage bei großer orthopädischer Chirurgie: eine randomisierte kontrollierte Studie",
+   "quelle": "Jin et al., BMC Anesthesiol 2026 · PMID 43193877",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass ANH in Kombination mit ICS den perioperativen Bedarf an allogenen Erythrozytenkonzentraten und die Transfusionskosten signifikant senkt, den Hämoglobinspiegel höher hält und die Gerinnungs- und hämodynamische Sicherheit nicht beeinträchtigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193877/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Synergistic blood‑sparing effect of acute normovolemic hemodilution combined with intraoperative cell salvage in major orthopedic surgery: a randomized controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Die Kombination aus ANH und ICS kann bei großen orthopädischen Eingriffen eine Möglichkeit sein, Fremdbluttransfusionen zu reduzieren, wie diese Single-Center-Studie mit 60 Patienten nahelegt.",
    "kurzTyp": "fazit"
   },
   {
@@ -11197,6 +11925,24 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43218742",
+   "typ": "studie",
+   "status": "RCT · Langenbecks Arch Surg",
+   "datum": "2026-08",
+   "bereich": [
+    "ains-periop"
+   ],
+   "titel": "Wirkung einer multimodalen Prähabilitation mit Überwachung durch tragbare Geräte bei Lungenkrebspatienten nach neoadjuvanter Therapie: eine randomisierte kontrollierte Studie",
+   "quelle": "Zhang et al., Langenbecks Arch Surg 2026 · PMID 43218742",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218742/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of multimodal prehabilitation with wearable device monitoring in lung cancer patients after neoadjuvant therapy: a randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42424434",
    "typ": "studie",
    "status": "RCT · J Bone Joint Surg Am",
@@ -12145,6 +12891,27 @@
    "kurzTyp": "fazit"
   },
   {
+   "id": "pm43200426",
+   "typ": "studie",
+   "status": "RCT · J Bodyw Mov Ther",
+   "datum": "2026-06",
+   "bereich": [
+    "ou-ws",
+    "ou-schulter",
+    "phy-sport",
+    "phy-schulter"
+   ],
+   "titel": "Auswirkungen eines mobilen, multimodalen Übungsprogramms auf das Management der lateralen Epicondylalgie bei olympischen Sportschützen mit Pistole: eine randomisierte kontrollierte Studie",
+   "quelle": "Bartual-Ballester et al., J Bodyw Mov Ther 2026 · PMID 43200426",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43200426/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of a mobile-based multimodal exercise program on managing lateral epicondylalgia in Olympic pistol shooters: a randomized controlled trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm42295164",
    "typ": "studie",
    "status": "RCT · Anesth Analg",
@@ -12495,6 +13262,25 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42468186",
+   "typ": "studie",
+   "status": "Meta-Analyse · Clin Genitourin Cancer",
+   "datum": "2026-06",
+   "bereich": [
+    "uro-niere"
+   ],
+   "titel": "Vorhersage von Lymphknotenmetastasen im kleinen Becken bei Peniskarzinom: Eine Metaanalyse retrospektiver Studien",
+   "quelle": "Mehra et al., Clin Genitourin Cancer 2026 · PMID 42468186",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass Befall von mehr als 2 inguinalen Lymphknoten und ENE des Tumors signifikante Prädiktoren für PLNM sind. Sie folgern, dass die pelvine Lymphknotendissektion anhand dieser Risikofaktoren gesteuert werden sollte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42468186/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Predicting Pelvic Lymph-Node Metastasis in Carcinoma Penis: A Meta-Analysis of Retrospective Studies.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42319982",
    "typ": "studie",
    "status": "RCT · Urogynecology (Phila)",
@@ -12620,13 +13406,17 @@
    "bereich": [
     "phy-neuro"
    ],
-   "titel": "Innovative technologies for gait rehabilitation in incomplete spinal cord injury: A systematic review and meta-analysis.",
+   "titel": "Innovative Technologien für die Gangrehabilitation bei unvollständiger Rückenmarksverletzung: Ein systematisches Review und eine Meta-Analyse",
    "quelle": "de Carvalho et al., PM R 2026 · PMID 42324636",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: RAGT scheint die am konsistentesten wirksame Intervention zur Verbesserung gangbezogener Outcomes bei iSCI zu sein. Zusätzliche hochwertige randomisierte kontrollierte Studien sind jedoch nötig, um diese Befunde zu bestätigen und die klinische Entscheidungsfindung zu unterstützen.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42324636/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Innovative technologies for gait rehabilitation in incomplete spinal cord injury: A systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit scheint robotergestütztes Gangtraining bei unvollständiger Rückenmarksverletzung die konsistenteste Wirkung auf gangbezogene Outcomes zu haben, wobei die Autoren weitere hochwertige Studien für eine Bestätigung fordern.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42307582",
@@ -12723,26 +13513,6 @@
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)",
    "aenderung": "Die Studie stützt den Einsatz von Musiktherapie mit Laban-Übungen als mögliche Ergänzung zur Gleichgewichtsschulung in der Sturzprävention, wobei die Autoren weitere größere Studien für eine sichere Übertragung in die Praxis fordern."
-  },
-  {
-   "id": "pm43200426",
-   "typ": "studie",
-   "status": "RCT · J Bodyw Mov Ther",
-   "datum": "2026-06",
-   "bereich": [
-    "phy-sport",
-    "phy-schulter"
-   ],
-   "titel": "Auswirkungen eines mobilbasierten multimodalen Übungsprogramms auf das Management der lateralen Epikondylalgie bei olympischen Sportschützen mit Pistole: eine randomisierte kontrollierte Studie.",
-   "quelle": "Bartual-Ballester et al., J Bodyw Mov Ther 2026 · PMID 43200426",
-   "kurz": "Fazit der Autoren: Ein 4-wöchiges mobilbasiertes multimodales Übungsprogramm kann laut den Autoren eine Verschlechterung der mechanischen Schmerzempfindlichkeit und der Schmerzen beim Schießen verhindern. Es zeigte jedoch keine überlegene Wirksamkeit bei Ruheschmerz, Griffkraft oder subjektiver technischer Empfindung. Die Autoren betonen, dass sich der Nutzen der Intervention strikt auf eine vorübergehende Stabilisierung der Symptome beschränkt und keine umfassende therapeutische Heilung bietet.",
-   "praxis": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43200426/",
-   "ki": true,
-   "quelleTyp": "pubmed",
-   "originaltitel": "Effects of a mobile-based multimodal exercise program on managing lateral epicondylalgia in Olympic pistol shooters: a randomized controlled trial.",
-   "pruefung": 2,
-   "kurzTyp": "fazit"
   },
   {
    "id": "pm43200428",
@@ -13335,6 +14105,24 @@
    "originaltitel": "Clinicopathological and prognostic value of DLL4 expression in gastric cancer: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42077180",
+   "typ": "studie",
+   "status": "RCT · Top Stroke Rehabil",
+   "datum": "2026-05",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Auswirkungen von Ganzkörpervibrationstraining auf die Spastik der unteren Extremität bei Schlaganfallüberlebenden: eine einfach verblindete randomisierte kontrollierte Studie",
+   "quelle": "Dong et al., Top Stroke Rehabil 2027 · PMID 42077180",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42077180/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of whole-body vibration exercise on lower limb spasticity for stroke survivors: a single-blind randomized controlled trial.",
+   "pruefung": 2
   },
   {
    "id": "pm42190170",
