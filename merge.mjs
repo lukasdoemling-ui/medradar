@@ -1,7 +1,7 @@
 // Med Radar – führt die Feeds der Einzel-Apps zu einem Feed zusammen (ohne KI, kostenlos).
 // Läuft täglich über GitHub Actions nach den Einzel-Feeds. Bereiche bekommen das Fach als Vorsilbe (z. B. "uro-prostata").
 import { readFile, writeFile } from "node:fs/promises";
-const SRC = [["ou", "ouradar"], ["uro", "uroradar"], ["vis", "viszeralradar"], ["inn", "innereradar"], ["phy", "physioradar"]];
+const SRC = [["ou", "ouradar"], ["uro", "uroradar"], ["vis", "viszeralradar"], ["inn", "innereradar"], ["phy", "physioradar"], ["ains", "ainsradar"]];
 const FEED_FILE = "feed.json";
 const fachOf = b => String(b || "").split("-")[0];
 const mapB = (k, b) => k === "inn" ? "inn-" + fachOf(b) : k + "-" + b;
@@ -37,7 +37,7 @@ export async function main() {
   }
   const items = [...byId.values()].sort((a, b) => (b.datum || "").localeCompare(a.datum || ""));
   const out = { version: 1, generated: new Date().toISOString(), quellen,
-    hinweis: "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere und Physio Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
+    hinweis: "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere, Physio und AINS Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
     items };
   // nur schreiben, wenn sich inhaltlich etwas geändert hat (spart Commits)
   const sig = o => JSON.stringify({ q: o.quellen, n: (o.items || []).map(i => i.id + ":" + (i.bereich || []).join(",") + ":" + (i.kurz || "").length) });
