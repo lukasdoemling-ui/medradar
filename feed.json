@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generated": "2026-12-25T14:17:18.251Z",
+ "generated": "2026-12-26T13:42:13.126Z",
  "quellen": {
-  "ou": "2026-12-25T10:43:20.660Z",
-  "uro": "2026-12-25T10:40:26.921Z",
-  "vis": "2026-12-25T10:48:50.016Z",
+  "ou": "2026-12-26T10:07:26.892Z",
+  "uro": "2026-12-26T10:07:14.952Z",
+  "vis": "2026-12-26T10:18:17.008Z",
   "inn": "2026-12-21T13:48:08.346Z",
-  "phy": "2026-12-25T10:28:37.284Z",
+  "phy": "2026-12-26T09:54:34.768Z",
   "ains": "2026-12-25T10:49:01.870Z"
  },
  "hinweis": "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere, Physio und AINS Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
