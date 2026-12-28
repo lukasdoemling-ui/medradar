@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generated": "2026-12-27T13:57:30.980Z",
+ "generated": "2026-12-28T17:14:23.006Z",
  "quellen": {
-  "ou": "2026-12-27T10:23:52.517Z",
-  "uro": "2026-12-27T10:29:24.284Z",
-  "vis": "2026-12-27T10:36:12.033Z",
+  "ou": "2026-12-28T11:39:32.202Z",
+  "uro": "2026-12-28T11:39:06.532Z",
+  "vis": "2026-12-28T11:53:16.953Z",
   "inn": "2026-12-21T13:48:08.346Z",
-  "phy": "2026-12-27T10:20:12.147Z",
+  "phy": "2026-12-28T11:25:10.497Z",
   "ains": "2026-12-25T10:49:01.870Z"
  },
  "hinweis": "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere, Physio und AINS Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
@@ -701,6 +701,25 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43244144",
+   "typ": "studie",
+   "status": "RCT · Int J Urol",
+   "datum": "2026-12",
+   "bereich": [
+    "uro-prostata"
+   ],
+   "titel": "Objektiv gemessene Zunahme des Unterschenkelvolumens nach roboterassistierter radikaler Prostatektomie mit erweiterter Lymphadenektomie im Becken: Häufigkeit und früher Verlauf in einer prospektiven Kohorte",
+   "quelle": "Pettenuzzo et al., Int J Urol 2026 · PMID 43244144",
+   "kurz": "Untersucht werden Häufigkeit, früher Verlauf und Zusammenhang mit genitalen Beschwerden einer objektiv gemessenen Zunahme des Unterschenkelvolumens nach roboterassistierter radikaler Prostatektomie mit erweiterter Lymphadenektomie im Becken. Es handelt sich um eine Sekundäranalyse von 98 Patienten aus einer prospektiven, randomisierten Studie mit einem Nahrungsergänzungsmittel (49 pro Arm). Im Kontrollarm nahm das Unterschenkelvolumen bei 16,7 % (95 %-KI 7,5 bis 30,2) nach 1 Monat und bei 27,3 % (95 %-KI 15,0 bis 42,8) nach 3 Monaten um mindestens 10 % zu. Die Konfidenzintervalle zwischen den Armen waren weit. Zwischen Lymphödem-Messung und genitaler Schwellung bestand nur eine vernachlässigbare Übereinstimmung (κ -0,07); ein Zusammenhang mit der Zahl entfernter Lymphknoten oder dem BMI zeigte sich nicht, bei ebenfalls weiten Konfidenzintervallen.",
+   "praxis": "Etwa jeder vierte unbehandelte Patient zeigte drei Monate nach roboterassistierter radikaler Prostatektomie mit erweiterter Lymphadenektomie eine Zunahme des Unterschenkelvolumens um mindestens 10 %. Ob es sich dabei um klinisch relevantes, anhaltendes Lymphödem handelt, lässt sich laut den Autoren erst mit längerer Nachbeobachtung, patientenberichteten Ergebnissen und dem Ausschluss nicht-lymphatischer Ursachen klären.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244144/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Objectively Measured Lower-Limb Volume Increase After Robot-Assisted Radical Prostatectomy With Extended Pelvic Lymph Node Dissection: Frequency and Early Trajectory in a Prospective Cohort.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43138171",
    "typ": "studie",
    "status": "Meta-Analyse · Urol Int",
@@ -1361,6 +1380,26 @@
    "originaltitel": "Sacral-Abdominal Electroacupuncture for Female Stress Urinary Incontinence.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43244029",
+   "typ": "studie",
+   "status": "Meta-Analyse · Cancer Med",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-hpb"
+   ],
+   "titel": "Intrakardiale Ausbreitung und Tumorthrombus in der Vena cava inferior bei hepatozellulärem Karzinom: Systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Le et al., Cancer Med 2027 · PMID 43244029",
+   "kurz": "Beschrieben werden die klinischen Merkmale, das anatomische Ausmaß und der Verlauf des hepatozellulären Karzinoms (HCC) mit dokumentiertem intrakardialem Befall sowie mit ausschließlich auf die Vena cava inferior begrenztem Tumorthrombus. Außerdem werden die Mortalität nach 6 und 12 Monaten sowie die Fallletalität geschätzt. Eingeschlossen wurden 474 Studien mit 3256 Patienten. Bei 663 Patienten (20,4 %) war ein intrakardialer Befall dokumentiert, bei 2577 Patienten (79,1 %) nur ein Thrombus in der Vena cava inferior. Bei intrakardialem Befall betrug die Kaplan-Meier-Mortalität 49,7 % nach 6 Monaten und 61,1 % nach 12 Monaten, verglichen mit 19,0 % bzw. 28,9 % bei Thrombus nur in der Vena cava inferior. Die gepoolte Fallletalität betrug 0,88 (95 %-KI 0,81-0,94), wobei für die Hälfte der berichteten Patienten keine Angaben zum Vitalstatus vorlagen.",
+   "praxis": "Eine intrakardiale Ausbreitung des HCC geht mit einer hohen Kurzzeitmortalität einher, etwa die Hälfte der berichteten Patienten war innerhalb von 6 Monaten verstorben. Der Verlauf bei ausschließlichem Thrombus in der Vena cava inferior wird deutlich besser berichtet. Da für die Hälfte der Patienten Verlaufsdaten fehlen und das Follow-up nicht standardisiert ist, ist die gepoolte Fallletalität nur beschreibend zu verstehen; prospektive Register mit standardisiertem Follow-up sind erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244029/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Intracardiac Extension and Inferior Vena Cava Tumor Thrombus in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit bestätigt, dass ein intrakardialer Befall beim HCC mit einer sehr ungünstigen Kurzzeitprognose verbunden ist, wobei die Datenlage wegen fehlender Verlaufsangaben und unstandardisiertem Follow-up unsicher bleibt."
   },
   {
    "id": "pm43164664",
@@ -2608,6 +2647,46 @@
    "originaltitel": "Incidence and risk factors of delirium in critically ill patients after neurosurgery: a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43244506",
+   "typ": "studie",
+   "status": "RCT · Occup Ther Int",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Die Wirkung des Occupational Therapy Intervention Process Model (OTIPM) auf Handlungsleistung und Zufriedenheit bei Patienten mit chronischem Schlaganfall: Eine randomisierte kontrollierte Pilotstudie",
+   "quelle": "Sadeghi et al., Occup Ther Int 2026 · PMID 43244506",
+   "kurz": "Fazit der Autoren: Die OTIPM-geleitete Ergotherapie zeigte vielversprechende vorläufige Effekte auf Handlungsleistung, Zufriedenheit und motorische Funktion bei Menschen mit chronischem Schlaganfall. Aufgrund des Pilotdesigns und der kleinen Stichprobe sind größere, ausreichend powerte randomisierte kontrollierte Studien nötig, um diese Befunde zu bestätigen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244506/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Effect of Applying the Occupational Therapy Intervention Process Model (OTIPM) on Occupational Performance and Satisfaction in Patients With Chronic Stroke: A Pilot Randomized Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Pilotstudie gibt es Hinweise, dass eine OTIPM-geleitete Ergotherapie bei chronischem Schlaganfall Vorteile bringen könnte, die jedoch durch größere Studien noch bestätigt werden müssen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43243623",
+   "typ": "studie",
+   "status": "RCT · Psychiatr Danub",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Die Wirksamkeit von Kunsttherapie bei Depressionen bei Morbus Parkinson",
+   "quelle": "Telarović et al., Psychiatr Danub 2026 · PMID 43243623",
+   "kurz": "Untersucht wird, welchen Einfluss Kunsttherapie auf das Ausmaß von Depressionen bei Morbus Parkinson hat. Die Studie umfasste zwei Gruppen mit je 30 Patienten mit Morbus Parkinson; eine Gruppe erhielt zusätzlich zur medikamentösen Therapie ein Jahr lang alle drei Monate Zyklen von Kunsttherapie (bildnerisches Gestalten und Musiktherapie), die Kontrollgruppe nur die medikamentöse Therapie. In der Interventionsgruppe zeigte sich über die Zeit ein deutlicher Trend zur Stimmungsverbesserung; in der Kontrollgruppe sank der Anteil der Personen mit normaler Stimmung, während der Anteil mit mittelschwerer bis schwerer Depression etwa gleich blieb. In der Interventionsgruppe waren die Depressionswerte vor der Therapie am höchsten und nach Abschluss des Workshop-Zyklus am niedrigsten, in der Kontrollgruppe stiegen die Depressionswerte über die drei Messzeitpunkte statistisch signifikant an.",
+   "praxis": "Die Autoren schlussfolgern, dass Kunsttherapie eine wertvolle ergänzende Methode neben anderen Behandlungen der Depression bei Patienten mit Morbus Parkinson ist und zu positiven Ergebnissen für die psychische Gesundheit führt.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243623/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The effectiveness of art therapy on depression in Parkinson's disease.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass Kunsttherapie als ergänzende Maßnahme zur Behandlung der Depression bei Morbus Parkinson in Betracht gezogen werden kann."
   },
   {
    "id": "pm43155887",
@@ -5129,6 +5208,28 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43050857",
+   "typ": "studie",
+   "status": "RCT · J Pediatr Nurs",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-notfall",
+    "vis-periop",
+    "vis-mic"
+   ],
+   "titel": "Wirkung der intelligenten roboterassistierten Pflege auf perioperative Angst, Schmerzen und die Einhaltung der postoperativen Mobilisationsvorgaben bei Kindern im Alter von 6 bis 12 Jahren mit Appendizitis: Eine randomisierte kontrollierte Studie",
+   "quelle": "Zhu et al., J Pediatr Nurs 2027 · PMID 43050857",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass roboterassistierte Pflege mit präoperativer Vorbereitung und postoperativer Unterstützung mit niedrigeren Angst- und Schmerzwerten und einer höheren Mobilisationsadhärenz bei schulpflichtigen Kindern nach laparoskopischer Appendektomie verbunden war. Der Zusammenhang wird als \"assoziiert\" beschrieben, nicht als gesicherter Kausalnachweis; vor einer breiteren Einführung sei weitere Evaluation nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43050857/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of intelligent robot-assisted care on perioperative anxiety, pain, and postoperative activity compliance in children aged 6-12 years with appendicitis: A randomized controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Roboterunterstützte Aufklärung und Mobilisationsförderung könnten die übliche perioperative Pflege von Kindern ergänzen; vor einer breiteren Umsetzung sei weitere Evaluation nötig.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43083998",
    "typ": "studie",
    "status": "Meta-Analyse · J Gastrointest Cancer",
@@ -5169,22 +5270,6 @@
    "pruefung": 2,
    "aenderung": "Vor dem Vergleich von Rückverlagerungs- und stomafreien Überlebensraten sollte geprüft werden, welche Population jeweils abgebildet wird.",
    "kurzTyp": "fazit"
-  },
-  {
-   "id": "pm43071334",
-   "typ": "studie",
-   "status": "RCT · J Egypt Natl Canc Inst",
-   "datum": "2026-11",
-   "bereich": [
-    "vis-kolo"
-   ],
-   "titel": "Efficacy of novel compression gloves and stockings for prevention oxaliplatin induced peripheral neuropathy, the randomized controlled trial.",
-   "quelle": "Leksuwankun et al., J Egypt Natl Canc Inst 2026 · PMID 43071334",
-   "kurz": "",
-   "praxis": "",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43071334/",
-   "ki": false,
-   "quelleTyp": "pubmed"
   },
   {
    "id": "pm43064876",
@@ -7956,6 +8041,27 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42962350",
+   "typ": "studie",
+   "status": "RCT · J Pediatr Nurs",
+   "datum": "2026-10",
+   "bereich": [
+    "uro-kinder",
+    "uro-funktion"
+   ],
+   "titel": "Wirkung der Stärkung von Müttern von Kindern mit nächtlicher Enuresis auf Wissen, Praktiken und Lebensqualität",
+   "quelle": "Elsawy et al., J Pediatr Nurs 2027 · PMID 42962350",
+   "kurz": "Fazit der Autoren: Das Programm verbesserte Wissen, selbstberichtete Praktiken und Lebensqualität der Mütter, und die Effekte blieben nach drei Monaten erhalten. Diese von den Müttern berichteten Ergebnisse zeigen jedoch keine Verbesserung der Enuresis bei den Kindern. Vor einer routinemäßigen Einführung seien multizentrische Studien mit längerer Nachbeobachtung und objektiven Kindergesundheitsergebnissen nötig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42962350/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of empowering mothers of children with nocturnal enuresis on knowledge, practices and quality of life.",
+   "pruefung": 2,
+   "aenderung": "Das Programm kann laut den Autoren als Ergänzung zur Standardversorgung in ambulanten Settings erwogen werden, da es die Mütter in Wissen, Praxis und Lebensqualität stärkt, ohne dass eine Besserung der Kinder belegt ist.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm42918420",
    "typ": "studie",
    "status": "RCT · Ann Oncol",
@@ -8531,6 +8637,26 @@
    "originaltitel": "A novel ureteric stent coating reduces encrustation and improves tolerability in a randomised trial.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42963003",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Hosp Infect",
+   "datum": "2026-10",
+   "bereich": [
+    "vis-periop",
+    "vis-mic"
+   ],
+   "titel": "Prophylaktische Unterdruck-Wundtherapie zur Prävention von Wundinfektionen nach elektiver offener Bauchchirurgie: eine risikostratifizierte systematische Übersichtsarbeit und Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Moqbel et al., J Hosp Infect 2027 · PMID 42963003",
+   "kurz": "Fazit der Autoren: Die Autoren schreiben, dass die NPWT die Gesamt-SSI, oberflächliche SSI und Serome nach elektiver offener Bauchchirurgie reduzieren kann, die Effekte aber kontextabhängig erscheinen und in den qualitativ hochwertigsten multizentrischen Studien nicht auftraten. Eine routinemäßige Anwendung bei unselektierten elektiven Patienten wird nicht unterstützt; eine selektive Anwendung bei Hochrisikopatienten kann angemessen sein, bis bestätigende Studien wie PROPEL-2 vorliegen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42963003/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Negative-pressure wound therapy for surgical-site infection prevention after elective open abdominal surgery: a risk-stratified systematic review and meta-analysis of randomized controlled trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43073269",
@@ -13102,6 +13228,45 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm42765294",
+   "typ": "studie",
+   "status": "Meta-Analyse · Eur J Gastroenterol Hepatol",
+   "datum": "2026-08",
+   "bereich": [
+    "vis-hpb"
+   ],
+   "titel": "Transarterielle Chemoembolisation kombiniert mit Radiofrequenzablation versus Hepatektomie bei hepatozellulärem Karzinom innerhalb der Mailand-Kriterien: eine systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Wan et al., Eur J Gastroenterol Hepatol 2027 · PMID 42765294",
+   "kurz": "Verglichen werden die kombinierte transarterielle Chemoembolisation mit Radiofrequenzablation (TACE-RFA) und die chirurgische Resektion beim hepatozellulären Karzinom innerhalb der Mailand-Kriterien. Die Metaanalyse folgt den PRISMA-Leitlinien und schloss 12 Studien mit 1625 Patienten ein (797 in der TACE-RFA-Gruppe, 828 in der Resektionsgruppe), darunter randomisierte kontrollierte Studien und retrospektive Studien. Die chirurgische Resektion war mit einem signifikant besseren Gesamtüberleben assoziiert (Hazard Ratio = 1,17; 95%-KI: 1,05-1,30; P = 0,003). Zwischen den Gruppen zeigte sich kein signifikanter Unterschied im krankheitsfreien Überleben (Hazard Ratio = 1,05; 95%-KI: 0,89-1,23; P = 0,55). TACE-RFA war mit deutlich weniger schweren Komplikationen assoziiert (Odds Ratio = 0,24; 95%-KI: 0,14-0,39; P < 0,00001).",
+   "praxis": "Die Autoren schließen, dass die chirurgische Resektion beim HCC innerhalb der Mailand-Kriterien das langfristige Überleben verbessert, mit Vorteilen in Subgruppenanalysen für 3-5 cm große Tumoren und primäre HCC. TACE-RFA hat ein günstigeres Sicherheitsprofil und zeigt bei kleineren oder rezidivierten Läsionen eine vergleichbare Tumorkontrolle. Die Behandlung sollte individualisiert erfolgen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42765294/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Transarterial chemoembolization combined with radiofrequency ablation versus hepatectomy for hepatocellular carcinoma within the Milan criteria: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, die Behandlung beim HCC innerhalb der Mailand-Kriterien individuell festzulegen, wobei die Resektion mit besserem Gesamtüberleben und TACE-RFA mit weniger schweren Komplikationen verbunden ist."
+  },
+  {
+   "id": "pm42622289",
+   "typ": "leitlinie",
+   "status": "Leitlinie · Am J Clin Oncol",
+   "datum": "2026-08",
+   "bereich": [
+    "vis-hpb"
+   ],
+   "titel": "Zusammenfassung des Appropriate-Use-Criteria-Dokuments der American Radium Society (ARS) zur adjuvanten Therapie des resezierten duktalen Pankreasadenokarzinoms",
+   "quelle": "Jethwa et al., Am J Clin Oncol 2027 · PMID 42622289",
+   "kurz": "Es geht um die adjuvante Therapie nach kurativ intendierter Resektion eines lokalisierten Pankreasadenokarzinoms. Die Autoren aktualisieren und fassen die aktuelle Evidenz zusammen, mit Schwerpunkt auf hochwertigen Studien und randomisierten kontrollierten Studien. Zur Fallzahl macht das Abstract keine Angaben. Es wurden 74 Referenzen eingeschlossen. Davon waren 31 gut konzipierte Studien (Phase-II-randomisiert und Phase-III), 14 mäßig gut konzipierte Studien, 28 Studien mit Designlimitationen (retrospektive Übersichten) und 1 Metaanalyse.",
+   "praxis": "Die Autoren geben aktualisierte Empfehlungen zur adjuvanten Behandlung des resezierten Pankreasadenokarzinoms. Im Fokus stehen neuere Fortschritte mit modernen systemischen Therapieschemata und der selektive Einsatz der Strahlentherapie mit modernen Techniken.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42622289/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Executive Summary of the American Radium Society (ARS) Appropriate Use Criteria (AUC) for Adjuvant Therapy for Resected Adenocarcinoma of the Pancreas.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
    "id": "pm43058529",
    "typ": "studie",
    "status": "Meta-Analyse · BMC Gastroenterol",
@@ -13127,13 +13292,16 @@
    "bereich": [
     "vis-kolo"
    ],
-   "titel": "Reduced adenoma miss rate with two versus a single forward-view examination of the proximal colon: a prospective, randomized tandem trial.",
+   "titel": "Reduzierte Adenom-Miss-Rate bei zwei versus einer Vorwärtsblick-Untersuchung des proximalen Kolons: eine prospektive, randomisierte Tandem-Studie",
    "quelle": "Zhu et al., BMC Gastroenterol 2026 · PMID 43058526",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: Zwei Vorwärtsblick-Untersuchungen des proximalen Kolons senkten die proximale Adenom-Miss-Rate, die proximale Polyp-Miss-Rate und die Miss-Rate für proximale sessile serratierte Läsionen bei Patienten mit Screening-Koloskopie signifikant.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43058526/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Reduced adenoma miss rate with two versus a single forward-view examination of the proximal colon: a prospective, randomized tandem trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43045976",
@@ -16521,6 +16689,26 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Association of nonselective β blockers with the development of hepatocellular carcinoma in liver cirrhosis: a meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm41797547",
+   "typ": "studie",
+   "status": "Meta-Analyse · J Appl Gerontol",
+   "datum": "2026-03",
+   "bereich": [
+    "phy-geri",
+    "phy-neuro"
+   ],
+   "titel": "Tai Chi und Qigong zur Verbesserung der kognitiven Funktion bei selbstständig lebenden älteren Erwachsenen: Evidenz aus einem systematischen Review und einer Meta-Analyse",
+   "quelle": "Li et al., J Appl Gerontol 2027 · PMID 41797547",
+   "kurz": "Fazit der Autoren: Die Autoren sehen die Ergebnisse als Unterstützung für TCQ als eine machbare nicht-medikamentöse Intervention zur kognitiven Verbesserung bei selbstständig lebenden älteren Erwachsenen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/41797547/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Tai Chi and Qigong to Enhance Cognitive Function in Community-Dwelling Older Adults: Evidence from a Systematic Review and Meta-Analysis.",
    "pruefung": 2,
    "kurzTyp": "fazit"
   },
