@@ -1,16 +1,37 @@
 {
  "version": 1,
- "generated": "2026-12-28T17:14:23.006Z",
+ "generated": "2026-12-29T15:26:19.482Z",
  "quellen": {
-  "ou": "2026-12-28T11:39:32.202Z",
-  "uro": "2026-12-28T11:39:06.532Z",
-  "vis": "2026-12-28T11:53:16.953Z",
+  "ou": "2026-12-29T11:07:00.701Z",
+  "uro": "2026-12-29T11:06:48.711Z",
+  "vis": "2026-12-29T11:21:23.161Z",
   "inn": "2026-12-21T13:48:08.346Z",
-  "phy": "2026-12-28T11:25:10.497Z",
+  "phy": "2026-12-29T10:56:29.966Z",
   "ains": "2026-12-25T10:49:01.870Z"
  },
  "hinweis": "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere, Physio und AINS Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
  "items": [
+  {
+   "id": "pm43248075",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Public Health",
+   "datum": "2026-12",
+   "bereich": [
+    "ou-endo",
+    "ou-knie"
+   ],
+   "titel": "Zusammenhang zwischen gerätegemessenen täglichen Schrittzahlen und patientenberichteten Ergebnissen nach totalem Hüft- und Knieersatz: systematischer Review und Meta-Analyse",
+   "quelle": "Li et al., Front Public Health 2026 · PMID 43248075",
+   "kurz": "Fazit der Autoren: Zu ausgewählten postoperativen Zeitpunkten zeigten tägliche Schrittzahlen eine kleine positive Assoziation mit gelenkspezifischen PROMs. Die Evidenz für Zusammenhänge zwischen Veränderungen der Schrittzahl und PROMs ist nicht eindeutig. Die Korrelationen belegen weder einen prädiktiven Wert noch die Austauschbarkeit von Schrittzahlen und PROMs.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43248075/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Association between device-derived daily step counts and patient-reported outcomes after total hip and knee arthroplasty: a systematic review and meta-analysis.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass Schrittzahlen und PROMs nach Gelenkersatz nur schwach zusammenhängen und nicht als Ersatz füreinander gelten können.",
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43239868",
    "typ": "studie",
@@ -1382,6 +1403,92 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43250097",
+   "typ": "studie",
+   "status": "RCT · PLoS One",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-oeso",
+    "vis-periop",
+    "vis-mic"
+   ],
+   "titel": "Effekt eines individuell angepassten positiven endexspiratorischen Drucks auf postoperative Atelektasen und Oxygenierung bei Patienten mit Ösophagektomie: Eine randomisierte kontrollierte Studie",
+   "quelle": "Zhu et al., PLoS One 2026 · PMID 43250097",
+   "kurz": "Fazit der Autoren: Die Autoren schlussfolgern, dass diese lungenschonende Beatmungsstrategie die Entstehung postoperativer Lungenatelektasen verringern, die intraoperative Oxygenierung und die Atemmechanik bei Patienten mit laparoskopischer und thorakoskopischer Ösophagektomie verbessern kann.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43250097/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of individual positive end-expiratory pressure on postoperative atelectasis and oxygenation in patients undergoing esophagectomy: A randomized controlled trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43246844",
+   "typ": "studie",
+   "status": "RCT · Front Endocrinol (Lausanne)",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-endokrin",
+    "vis-mic"
+   ],
+   "titel": "Klinische Studie zum negativen Fluoreszenz-Bildgebungseffekt der Nebenschilddrüsen bei unterschiedlichen Konzentrationen von Indocyaningrün, das bei gleichem Volumen lokal in die Drüse injiziert wird, während der endoskopischen einseitigen Schilddrüsenkrebs-Operation",
+   "quelle": "Chen et al., Front Endocrinol (Lausanne) 2026 · PMID 43246844",
+   "kurz": "Untersucht wird, welche Indocyaningrün-Konzentration bei gleichem Injektionsvolumen in das Schilddrüsenparenchym einen klaren negativen Bildkontrast der Nebenschilddrüsen während einer endoskopischen einseitigen Lobektomie mit zentraler Lymphknotendissektion ergibt. Es handelt sich um eine randomisierte Studie mit drei Gruppen. In Gruppe B zeigten sich bei allen Bildgebungsindikatoren die höchsten Werte (NCR, Bildklarheit, Identifikationsrate der Nebenschilddrüsen; alle p < 0,05). Nur in Gruppe B war die Differenz zwischen Nebenschilddrüsenregion und Umgebung negativ (-39,445 ± 2,943), in den Gruppen A und C dagegen positiv. Die Operationszeit war in Gruppe B kürzer als in Gruppe A (109 ± 11,58 min vs. 116 ± 14,10 min, p < 0,05).",
+   "praxis": "Bei einem festen Injektionsvolumen von 0,2 ml kann eine 4-fach verdünnte ICG-Lösung (0,625 mg/ml) in das Schilddrüsenparenchym den negativen Kontrast der Nebenschilddrüsen verbessern und so deren intraoperative Identifikation erleichtern. Der genaue klinische Nutzen muss jedoch noch in weiteren Studien bestätigt werden.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43246844/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Clinical study on the negative fluorescence imaging effect of parathyroid glands with different concentrations of indocyanine green at the same volume injected locally into the gland during endoscopic unilateral thyroid cancer surgery.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse deuten darauf hin, dass eine 4-fach verdünnte ICG-Lösung zur besseren intraoperativen Identifikation der Nebenschilddrüsen beitragen kann, wobei der klinische Nutzen noch nicht abschließend belegt ist."
+  },
+  {
+   "id": "pm43248740",
+   "typ": "studie",
+   "status": "RCT · Drug Des Devel Ther",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-hpb",
+    "vis-mic",
+    "vis-periop"
+   ],
+   "titel": "Wirkung einer einmaligen intraoperativen niedrig dosierten Esketamin-Injektion auf die Qualität der postoperativen Erholung bei Patienten mit laparoskopischer Cholezystektomie als Tageschirurgie: eine randomisierte kontrollierte Studie",
+   "quelle": "Li et al., Drug Des Devel Ther 2026 · PMID 43248740",
+   "kurz": "Es wurde untersucht, ob eine einmalige Esketamin-Gabe vor dem Schnitt die frühe Erholung nach laparoskopischer Cholezystektomie in der Tageschirurgie verbessert. Die Studie war prospektiv, randomisiert, doppelblind und placebokontrolliert mit 100 erwachsenen Patienten (je 50 pro Gruppe). Am postoperativen Tag 1 lagen die QoR-15-Werte mit Esketamin höher als mit Kochsalzlösung (Median 124,0 vs. 111,5; mediane Differenz 14,0; 95%-KI 12,0-15,0; P<0,001). Die Schmerzwerte in Ruhe und bei Aktivität waren in der Esketamin-Gruppe nach 6 und 12 Stunden niedriger, nach 2 Stunden jedoch nicht. Der Unterschied bei postoperativer Übelkeit und Erbrechen war nicht statistisch signifikant (P=0,051); Hämodynamik sowie Erholungs- und Entlassungsparameter waren vergleichbar.",
+   "praxis": "Die Autoren schließen, dass eine einmalige Esketamin-Gabe vor dem Schnitt mit einem höheren QoR-15-Wert am ersten postoperativen Tag und niedrigeren Schmerzwerten nach 6 und 12 Stunden, nicht aber nach 2 Stunden, assoziiert war. Die Unterschiede bei Übelkeit und Erbrechen waren nicht signifikant, Erholung und Entlassung ähnlich. Die Befunde deuten auf eine mögliche Verbesserung der frühen postoperativen Erholung hin, die in weiteren Studien bestätigt werden muss.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43248740/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of a Single Intraoperative Low-Dose Esketamine Injection on Postoperative Recovery Quality in Patients Undergoing Laparoscopic Cholecystectomy as Day Surgery: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse deuten auf eine mögliche Verbesserung der frühen postoperativen Erholung durch Esketamin bei Tageschirurgie-Cholezystektomien hin, was laut Autoren noch in weiteren Studien bestätigt werden muss."
+  },
+  {
+   "id": "pm43245852",
+   "typ": "studie",
+   "status": "RCT · Drug Des Devel Ther",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-periop",
+    "vis-hpb",
+    "vis-mic"
+   ],
+   "titel": "Präoperatives Vortioxetin zur Schmerzbehandlung nach laparoskopischer Cholezystektomie: Eine randomisierte kontrollierte Proof-of-Concept-Studie",
+   "quelle": "Bayoumi et al., Drug Des Devel Ther 2026 · PMID 43245852",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass eine einmalige präoperative Gabe von Vortioxetin als Zusatz zur multimodalen Analgesie mit einer moderaten Reduktion des kumulativen Schmerzes von 2 bis 24 Stunden und einem geringeren Auftreten persistierender Schmerzen nach 3 Monaten verbunden war. Da es sich um eine offene Proof-of-Concept-Studie handelt, ist eine Bestätigung in ausreichend großen, verblindeten, placebokontrollierten Studien notwendig.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43245852/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Preoperative Vortioxetine for Postoperative Pain Management Following Laparoscopic Cholecystectomy: A Randomized Controlled Proof of Concept Study.",
+   "pruefung": 2,
+   "aenderung": "Die Ergebnisse liefern einen Hinweis darauf, dass Vortioxetin als Zusatz zur multimodalen Analgesie nach laparoskopischer Cholezystektomie erwogen werden könnte, die Evidenz reicht dafür laut Autoren jedoch noch nicht aus.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43244029",
    "typ": "studie",
    "status": "Meta-Analyse · Cancer Med",
@@ -2647,6 +2754,83 @@
    "originaltitel": "Incidence and risk factors of delirium in critically ill patients after neurosurgery: a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43250227",
+   "typ": "studie",
+   "status": "RCT · Neurol Clin Pract",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Ökonomische Evaluation eines Screenings auf emotionale und kognitive Probleme nach Schlaganfall: Eine multizentrische, cluster-randomisierte kontrollierte Studie",
+   "quelle": "Slenders et al., Neurol Clin Pract 2027 · PMID 43250227",
+   "kurz": "Untersucht wurde die Kosteneffektivität der ECO-stroke-Intervention (Screening und Versorgung bei emotionalen und kognitiven Problemen nach Schlaganfall) aus niederländischer gesellschaftlicher Perspektive. Die multizentrische, cluster-randomisierte kontrollierte Studie randomisierte Krankenhäuser 1:1 zur Intervention oder zur Regelversorgung; eingeschlossen wurden Patienten mit ischämischem Schlaganfall ohne stationäre oder ambulante Rehabilitation. Zwischen August 2019 und Mai 2022 wurden 531 Patienten in 12 Krankenhäusern eingeschlossen. Die Nachbeobachtung erfolgte nach 6 Wochen, 3 Monaten und 1 Jahr.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43250227/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Economic Evaluation of Screening for Emotional and Cognitive Problems After Stroke: A Multicenter, Cluster-Randomized Controlled Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt, dass Screening und Versorgung emotionaler und kognitiver Probleme nach Schlaganfall als Standard vorgesehen werden könnten, wobei die Autoren Kosteneffektivität als möglich, nicht als gesichert beschreiben."
+  },
+  {
+   "id": "pm43249855",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Public Health",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-geri"
+   ],
+   "titel": "Vergleichende Wirksamkeit von Bewegungsformen auf die körperliche Funktion bei älteren Menschen mit Gebrechlichkeit oder Sarkopenie: ein systematischer Review und Netzwerk-Metaanalyse von 97 randomisierten kontrollierten Studien",
+   "quelle": "Tian et al., Front Public Health 2026 · PMID 43249855",
+   "kurz": "Fazit der Autoren: Krafttraining und multikomponentes Training können die Griffkraft und die zusammengesetzte körperliche Leistungsfähigkeit bei älteren Menschen mit Gebrechlichkeit oder Sarkopenie verbessern. Die Sicherheit der meisten Schätzungen ist jedoch niedrig oder sehr niedrig, und die Unterschiede zwischen den Bewegungsformen bleiben unsicher. Es werden Studien mit vollständiger Ergebnisberichterstattung benötigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43249855/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effectiveness of exercise modalities on physical function in older adults with frailty or sarcopenia: a systematic review and network meta-analysis of 97 randomised controlled trials.",
+   "pruefung": 2,
+   "aenderung": "Krafttraining und multikomponentes Training scheinen die Griffkraft und die körperliche Leistungsfähigkeit älterer Menschen mit Gebrechlichkeit oder Sarkopenie zu verbessern, wobei die Evidenz aufgrund der niedrigen Sicherheit der Schätzungen noch begrenzt ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43248446",
+   "typ": "studie",
+   "status": "Meta-Analyse · PeerJ",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-geri"
+   ],
+   "titel": "Auswirkungen traditioneller chinesischer Medizin-Übungen auf Sarkopenie und Gebrechlichkeit bei älteren Erwachsenen: eine systematische Übersichtsarbeit und Metaanalyse mit explorativen Subgruppenanalysen",
+   "quelle": "He et al., PeerJ 2026 · PMID 43248446",
+   "kurz": "Die Studie untersucht, ob Übungen der traditionellen chinesischen Medizin (TCM) bei älteren Menschen mit Sarkopenie oder Gebrechlichkeit die körperliche Funktion und muskelbezogene Parameter verbessern. Eingeschlossen wurden randomisierte kontrollierte Studien; die Fallzahl umfasst 1.205 randomisierte Teilnehmende aus 12 Berichten. TCM-Übungen verbesserten das Aufstehen aus dem Sitzen (g = 1,09; 95%-KI [0,35-1,83]), die Gehleistung (g = 0,23; 95%-KI [0,06-0,41]), die Gehgeschwindigkeit (g = 0,20; 95%-KI [0,05-0,35]), die Griffkraft (g = 0,15; 95%-KI [0,02-0,28]) und die Skelettmuskelmasse (g = 0,35; 95%-KI [0,11-0,60]). Für das Aufstehen aus dem Sitzen zeigte sich eine erhebliche Heterogenität. Die Sicherheit der Evidenz war für die Griffkraft moderat und für die übrigen Parameter niedrig.",
+   "praxis": "Die Autoren schließen, dass TCM-Übungen die körperliche Funktion, Griffkraft und Skelettmuskelmasse bei älteren Menschen mit Sarkopenie oder Gebrechlichkeit verbessern können. Wegen der geringen Anzahl an Studien, der Heterogenität, unvollständiger Interventionsberichte und indirekter Subgruppenvergleiche lassen sich jedoch keine Aussagen zur optimalen Übungsform oder zu optimalen Dosierungsparametern treffen. Dafür sind direkte Vergleichsstudien mit standardisierten Endpunkten und vollständiger Interventionsbeschreibung nötig.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43248446/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of traditional Chinese medicine exercises on sarcopenia and frailty in older adults: a systematic review and meta-analysis with exploratory subgroup analyses.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit bestätigt, dass TCM-Übungen bei älteren Menschen mit Sarkopenie oder Gebrechlichkeit einzelne Funktions- und Muskelparameter verbessern können, die optimale Auswahl und Dosierung bleibt jedoch offen."
+  },
+  {
+   "id": "pm43247782",
+   "typ": "studie",
+   "status": "Meta-Analyse · Front Public Health",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-geri"
+   ],
+   "titel": "Vergleichende Effekte verschiedener Bewegungsinterventionen auf die Muskelkraft älterer Erwachsener mit Sarkopenie: ein systematisches Review und eine Netzwerk-Metaanalyse",
+   "quelle": "Peng et al., Front Public Health 2026 · PMID 43247782",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43247782/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Comparative effects of different physical activity interventions on muscle strength in older adults with sarcopenia: a systematic review and network meta-analysis.",
+   "pruefung": 2
   },
   {
    "id": "pm43244506",
@@ -6485,6 +6669,24 @@
    "pruefung": 2
   },
   {
+   "id": "pm43017772",
+   "typ": "studie",
+   "status": "RCT · Stroke",
+   "datum": "2026-11",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Wirksamkeit der repetitiven transkraniellen Magnetstimulation zur Vorbeugung von Spastik nach Schlaganfall: Eine scheinkontrollierte Studie",
+   "quelle": "Mupparaju et al., Stroke 2027 · PMID 43017772",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43017772/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of Repetitive Transcranial Magnetic Stimulation in Preventing Poststroke Spasticity: A Sham-Controlled Trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43092945",
    "typ": "studie",
    "status": "Meta-Analyse · Nutrients",
@@ -8637,6 +8839,26 @@
    "originaltitel": "A novel ureteric stent coating reduces encrustation and improves tolerability in a randomised trial.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43228481",
+   "typ": "studie",
+   "status": "Meta-Analyse · ESMO Open",
+   "datum": "2026-10",
+   "bereich": [
+    "vis-kolo"
+   ],
+   "titel": "Flüssigbiopsie-gestützte molekulare Hyperselektion für die Anti-EGFR-Rechallenge-Therapie bei refraktärem metastasiertem Kolorektalkarzinom: eine gepoolte Analyse von vier Studien",
+   "quelle": "Ciardiello et al., ESMO Open 2026 · PMID 43228481",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die Daten die potenzielle Rolle der Flüssigbiopsie-basierten molekularen Hyperselektion für die Anti-EGFR-Rechallenge-Therapie beim mCRC stützen. Diese Rolle soll durch prospektive Studien validiert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228481/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Liquid biopsy-guided molecular hyperselection for anti-EGFR rechallenge therapy in refractory metastatic colorectal cancer: a pooled analysis of four trials.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt die mögliche Rolle der Flüssigbiopsie-basierten molekularen Hyperselektion zur Patientenauswahl für eine Anti-EGFR-Rechallenge beim mCRC, deren Nutzen jedoch noch prospektiv validiert werden muss.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42963003",
@@ -11924,6 +12146,27 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Factors associated with uncompleted emergency department care: a systematic review and meta-analysis.",
    "pruefung": 2
+  },
+  {
+   "id": "pm42789938",
+   "typ": "studie",
+   "status": "RCT · J Occup Environ Med",
+   "datum": "2026-09",
+   "bereich": [
+    "phy-ws",
+    "phy-schulter"
+   ],
+   "titel": "Neuromuskuläres Training als Ergänzung zu ergonomischem Training für professionelle Metzger: Eine randomisierte kontrollierte Studie zu arbeitsbedingten muskuloskelettalen Beschwerden",
+   "quelle": "Çal et al., J Occup Environ Med 2027 · PMID 42789938",
+   "kurz": "Es wurde untersucht, ob die Ergänzung eines 12-wöchigen neuromuskulären Übungsprogramms zu einem berufsspezifischen ergonomischen Training arbeitsbedingte muskuloskelettale Beschwerden bei professionellen Metzgern verbessert. Es handelte sich um eine einfach verblindete randomisierte kontrollierte Studie mit 50 symptomatischen männlichen Metzgern, die 1:1 zugeteilt wurden. Bei Schmerz (visuelle Analogskala), QuickDASH, Fatigue Severity Scale und Pittsburgh Sleep Quality Index zeigten sich Gruppe-mal-Zeit-Interaktionen zugunsten der kombinierten Intervention; alle P < 0,001, partielles η² = 0,31–0,58. Nackenbeschwerden (explorativ) sanken von 60 % auf 8 % gegenüber 56 % auf 56 % in der Vergleichsgruppe. Alle Teilnehmer schlossen die Nachbeobachtung ab.",
+   "praxis": "Die Autoren schließen, dass die Ergänzung des ergonomischen Trainings durch neuromuskuläres Training kurzfristig eine größere Verbesserung erbrachte als ergonomisches Training allein. Sie betonen, dass Ungleichgewichte zu Studienbeginn und die Selbstauskunft eine vorsichtige Interpretation erfordern.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42789938/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Adding Neuromuscular Exercise to Ergonomics Training for Professional Butchers: A Randomized Controlled Trial of Work-Related Musculoskeletal Symptoms.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit legt nahe, dass neuromuskuläres Training als Ergänzung zu ergonomischem Training bei symptomatischen Metzgern kurzfristig Vorteile bringen kann, wobei die Autoren aufgrund der genannten Einschränkungen zur Vorsicht mahnen."
   },
   {
    "id": "pm43161708",
@@ -16223,6 +16466,28 @@
    "originaltitel": "Clinicopathological and prognostic value of DLL4 expression in gastric cancer: A systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42168830",
+   "typ": "studie",
+   "status": "RCT · J Occup Environ Med",
+   "datum": "2026-05",
+   "bereich": [
+    "phy-ws",
+    "phy-schmerz",
+    "phy-sport"
+   ],
+   "titel": "Die Wirksamkeit von neuromuskulärem Training bei multiplen Schmerzlokalisationen bei derzeit berufstätigen Beschäftigten im Gesundheitswesen",
+   "quelle": "Virkkunen et al., J Occup Environ Med 2027 · PMID 42168830",
+   "kurz": "Ziel war es, die Wirksamkeit von neuromuskulärem Training bei Beschäftigten im Gesundheitswesen mit multiplen Schmerzlokalisationen (MSP) zu untersuchen. Es handelt sich um eine Sekundäranalyse einer randomisiert-kontrollierten Studie mit 110 Teilnehmenden in der Trainingsgruppe und 109 in der Kontrollgruppe (weibliche Beschäftigte im Gesundheitswesen, 30–55 Jahre, mit Kreuzschmerzen). Nach 6 Monaten nahm die MSP-Prävalenz in der Trainingsgruppe ab, in der Kontrollgruppe stieg sie an. In der Längsschnittanalyse über 24 Monate zeigte sich zwischen den Gruppen ein statistisch nicht signifikanter Unterschied (P = 0,053).",
+   "praxis": "Die 6-monatige neuromuskuläre Trainingsintervention reduzierte die MSP, der Effekt nahm jedoch nach Ende der Intervention ab.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42168830/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Effectiveness of Neuromuscular Exercise on Multisite Pain Among Currently Working Healthcare Workers.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse deuten darauf hin, dass ein 6-monatiges neuromuskuläres Training kurzfristig multiple Schmerzen reduzieren kann, wobei der Effekt nach Ende der Intervention nachlässt."
   },
   {
    "id": "pm42077180",
