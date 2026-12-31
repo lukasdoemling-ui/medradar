@@ -1,16 +1,36 @@
 {
  "version": 1,
- "generated": "2026-12-30T14:42:27.080Z",
+ "generated": "2026-12-31T14:53:39.565Z",
  "quellen": {
-  "ou": "2026-12-30T10:54:02.243Z",
-  "uro": "2026-12-30T10:55:00.809Z",
-  "vis": "2026-12-30T10:59:10.384Z",
+  "ou": "2026-12-31T11:04:05.383Z",
+  "uro": "2026-12-31T11:04:04.793Z",
+  "vis": "2026-12-31T11:17:13.948Z",
   "inn": "2026-12-21T13:48:08.346Z",
-  "phy": "2026-12-30T10:44:44.715Z",
+  "phy": "2026-12-31T10:51:53.765Z",
   "ains": "2026-12-25T10:49:01.870Z"
  },
  "hinweis": "Zusammengeführt aus den Feeds von O&U, Uro, Viszeral, Innere, Physio und AINS Radar. KI-Zusammenfassungen (ki: true) sind nicht ärztlich geprüft. Maßgeblich ist die verlinkte Originalquelle.",
  "items": [
+  {
+   "id": "pm43127134",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arthroscopy",
+   "datum": "2026-12",
+   "bereich": [
+    "ou-trauma",
+    "ou-schulter"
+   ],
+   "titel": "Arthroskopische Unterstützung bei der operativen Behandlung distaler Radiusfrakturen führt nicht zu überlegenen radiologischen und funktionellen Ergebnissen: Systematische Übersichtsarbeit und Metaanalyse randomisiert kontrollierter Studien",
+   "quelle": "Seok et al., Arthroscopy 2027 · PMID 43127134",
+   "kurz": "Fazit der Autoren: Die arthroskopisch unterstützte Operation distaler Radiusfrakturen führt laut den Autoren nicht zu signifikant verbesserten radiologischen Ergebnissen, Funktionsscores, Griffkraft und Komplikationen, obwohl die Bewegungsausmaße (radiale und ulnare Abduktion) bei den arthroskopisch unterstützten Fällen besser waren. Angesichts der verlängerten Operationszeit ist der Nutzen der assistierten Arthroskopie bei der operativen Behandlung distaler Radiusfrakturen mit Gelenkbeteiligung nach Ansicht der Autoren nicht gerechtfertigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127134/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Arthroscopic Assistance in the Surgical Management of Distal Radius Fractures Does Not Result in Superior Radiological and Functional Outcomes: A Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
   {
    "id": "pm43252786",
    "typ": "studie",
@@ -824,6 +844,65 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43256669",
+   "typ": "studie",
+   "status": "Meta-Analyse · Folia Biol (Praha)",
+   "datum": "2026-12",
+   "bereich": [
+    "uro-prostata"
+   ],
+   "titel": "ELAC2-Polymorphismen und Prostatakarzinom-Risiko: eine umfassende Meta-Analyse",
+   "quelle": "He et al., Folia Biol (Praha) 2026 · PMID 43256669",
+   "kurz": "Es wurde untersucht, ob Polymorphismen im ELAC2-Gen mit dem Risiko für ein Prostatakarzinom zusammenhängen, da bisherige Studien uneinheitliche Ergebnisse lieferten. Die Meta-Analyse schloss 21 Fall-Kontroll-Studien mit 11.479 Prostatakarzinom-Patienten und 15.050 altersgleichen gesunden Kontrollen ein. Die Varianten c.1560A>G (p.Thr520=) und c.1890A>G (p.Arg630=) waren mit einem erhöhten Prostatakarzinom-Risiko assoziiert. Die Variante c.1621G>A (p.Ala541Thr) war nach ethnischer Stratifizierung nur in asiatischen Populationen als Risikovariante aufgefallen. Der Polymorphismus c.650C>T (p.Ser217Leu) war in ethnisch stratifizierten und krankenhausbasierten Kontrollgruppen mit einem signifikant höheren Risiko verbunden.",
+   "praxis": "Die vier untersuchten ELAC2-Polymorphismen sind potenzielle Beiträge zur Anfälligkeit für ein Prostatakarzinom und könnten als Kandidaten-Biomarker für die Früherkennung dienen. Weitere groß angelegte Validierungsstudien über verschiedene Populationen hinweg sind jedoch erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256669/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "ELAC2 Polymorphisms and Prostate Cancer Risk from a Comprehensive Meta-analysis.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43139050",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-12",
+   "bereich": [
+    "uro-prostata"
+   ],
+   "titel": "Talazoparib plus Enzalutamid versus Placebo plus Enzalutamid bei Patienten mit metastasiertem kastrationssensitivem Prostatakarzinom und Veränderungen in Genen der homologen Rekombinationsreparatur: Patientenberichtete Endpunkte aus der randomisierten, doppelblinden, placebokontrollierten Phase-3-Studie TALAPRO-3",
+   "quelle": "Azad et al., Lancet Oncol 2027 · PMID 43139050",
+   "kurz": "Untersucht wurden patientenberichtete Endpunkte (Lebensqualität, Funktion, Symptome, Schmerzen) von Talazoparib plus Enzalutamid im Vergleich zu Placebo plus Enzalutamid bei Männern mit metastasiertem kastrationssensitivem Prostatakarzinom und Veränderungen in Genen der homologen Rekombinationsreparatur. Es handelt sich um eine randomisierte, doppelblinde, placebokontrollierte Phase-3-Studie. Zwischen den Gruppen gab es keine klinisch bedeutsamen Unterschiede in den Veränderungen von Lebensqualität, Funktion und Symptomen gegenüber Studienbeginn, mit Ausnahme von Appetitverlust, der unter Talazoparib höher war. Die Zeit bis zur definitiven Verschlechterung der globalen Gesundheit/Lebensqualität, der urinären Symptome und der stärksten Schmerzen war zwischen den Gruppen ähnlich.",
+   "praxis": "Talazoparib plus Enzalutamid führte außer bei Appetitverlust zu keinen klinisch bedeutsamen Unterschieden in der gesundheitsbezogenen Lebensqualität. Diese Ergebnisse könnten die Nutzen-Risiko-Bewertung von Talazoparib plus Enzalutamid bei Patienten mit metastasiertem kastrationssensitivem Prostatakarzinom und Veränderungen in Genen der homologen Rekombinationsreparatur unterstützen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43139050/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Talazoparib plus enzalutamide versus placebo plus enzalutamide in patients with metastatic castration-sensitive prostate cancer and homologous recombination repair gene alterations: patient-reported outcomes from the randomised, double-blind, placebo-controlled, phase 3 TALAPRO-3 trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43257622",
+   "typ": "studie",
+   "status": "RCT · JAMA Netw Open",
+   "datum": "2026-12",
+   "bereich": [
+    "uro-stein",
+    "uro-funktion"
+   ],
+   "titel": "Patientenerleben und Ergebnisse mit silikonbeschichteten versus nicht-silikonbeschichteten Harnleiterschienen nach Ureteroskopie: Eine randomisierte klinische Studie",
+   "quelle": "DiBianco et al., JAMA Netw Open 2026 · PMID 43257622",
+   "kurz": "Fazit der Autoren: Silikonschienen reduzierten die PROMIS-Schmerzintensitäts- und Schmerzinterferenz-T-Werte nach 1 Woche im Vergleich zu nicht-silikonbeschichteten Schienen nicht signifikant. Die sekundären Unterschiede zugunsten von Silikon bei frühen täglichen Schmerzen, Behandlungszufriedenheit und Arbeitsfähigkeit waren explorativ und bedürfen weiterer Untersuchung.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257622/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Patient Experience and Outcomes With Silicone vs Nonsilicone Ureteral Stents After Ureteroscopy: A Randomized Clinical Trial.",
+   "pruefung": 2,
+   "aenderung": "Die Studie stützt nicht, dass silikonbeschichtete Schienen die Schmerzen nach einer Ureteroskopie insgesamt stärker senken als nicht-silikonbeschichtete Schienen; die Sekundärergebnisse sind explorativ.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43251809",
    "typ": "studie",
    "status": "RCT · CPT Pharmacometrics Syst Pharmacol",
@@ -1602,6 +1681,87 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Sacral-Abdominal Electroacupuncture for Female Stress Urinary Incontinence.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43258580",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-oeso"
+   ],
+   "titel": "Erstlinientherapie mit Bemarituzumab plus mFOLFOX6 versus Placebo plus mFOLFOX6 bei FGFR2b-überexprimierendem, fortgeschrittenem Magen- oder gastroösophagealem Übergangskarzinom (FORTITUDE-101): eine randomisierte, doppelblinde Phase-3-Studie",
+   "quelle": "Rha et al., Lancet Oncol 2027 · PMID 43258580",
+   "kurz": "Fazit der Autoren: Die Autoren schreiben, dass Bemarituzumab zur Chemotherapie bei fortgeschrittenem FGFR2b-überexprimierendem Magen- und gastroösophagealem Übergangskarzinom anfangs einen Überlebensvorteil bringt. Wegen der mit längerer Nachbeobachtung abgeschwächten Behandlungswirkung rechtfertigen diese Befunde derzeit keine Änderung der klinischen Praxis. Sie betonen die Notwendigkeit, Patientensubgruppen zu identifizieren, die am ehesten von der FGFR2b-gerichteten Therapie profitieren.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258580/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "First-line bemarituzumab plus mFOLFOX6 versus placebo plus mFOLFOX6 for FGFR2b-overexpressing, advanced gastric or gastro-oesophageal junction cancer (FORTITUDE-101): a randomised, double-blind, phase 3 study.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit ändert sich die klinische Praxis derzeit nicht, da der anfängliche Überlebensvorteil mit längerer Nachbeobachtung abgeschwächt ist.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43257158",
+   "typ": "studie",
+   "status": "RCT · J Vis Exp",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-hernie",
+    "vis-mic"
+   ],
+   "titel": "Chronische Schmerzen nach transabdomineller präperitonealer Hernienreparatur mit selbstfixierendem oder mit Klammern fixiertem Netz: eine randomisierte Studie",
+   "quelle": "Wang et al., J Vis Exp 2026 · PMID 43257158",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass das standardisierte Protokoll einen reproduzierbaren Vergleich der beiden Netz- und Fixationsstrategien bei TAPP ermöglicht. Die selbstfixierende Polyester-Netz-Strategie war mit weniger Schmerzen und besseren Lebensqualitätswerten nach 6 Monaten assoziiert. Die Rezidiv-Befunde bleiben wegen der geringen Ereigniszahl und des 12-Monats-Follow-ups eingeschränkt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257158/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Chronic Pain After Transabdominal Preperitoneal Hernia Repair Using Self-Fixating or Tack-Fixed Mesh: a Randomized Trial.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Studie spricht die Befundlage nach 6 Monaten für das selbstfixierende Polyester-Netz gegenüber der Klammerfixation bei TAPP, wobei die Aussagen zu Rezidiven aufgrund weniger Ereignisse und des 12-Monats-Follow-ups eingeschränkt bleiben.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43257357",
+   "typ": "studie",
+   "status": "RCT · J Vis Exp",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-endokrin",
+    "vis-periop"
+   ],
+   "titel": "Präoperative orale Glukosekonzentrationen für die Schilddrüsenchirurgie: Eine randomisierte kontrollierte Studie zu Magenvolumen und Erholung",
+   "quelle": "Wei et al., J Vis Exp 2026 · PMID 43257357",
+   "kurz": "Fazit der Autoren: Präoperative Glukosegetränke verbesserten einige Komfort- und Erholungsparameter, doch die Ergebnisse belegen keine Sicherheitsäquivalenz und zeigen nicht, dass 5 % Glukose gegenüber 10 % Glukose überlegen ist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257357/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Preoperative Oral Glucose Concentrations for Thyroid Surgery: A Randomized Controlled Trial of Gastric Volume and Recovery.",
+   "pruefung": 2,
+   "aenderung": "Präoperative Glukosegetränke können laut dieser Arbeit Komfort und Erholung verbessern, eine Sicherheitsäquivalenz ist damit jedoch nicht belegt.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43257097",
+   "typ": "studie",
+   "status": "RCT · J Tradit Chin Med",
+   "datum": "2026-12",
+   "bereich": [
+    "vis-prokto"
+   ],
+   "titel": "Studie zur klassischen Rezeptur Liangxue Dihuang-Dekokt bei blutenden Hämorrhoiden Grad I-III auf Basis der Kombination aus „Krankheiten – Syndrome der Traditionellen Chinesischen Medizin – klinische Symptome“: eine randomisierte, multizentrische, doppelblinde, Doppel-Dummy-, aktiv kontrollierte Studie",
+   "quelle": "Qing et al., J Tradit Chin Med 2026 · PMID 43257097",
+   "kurz": "Untersucht werden Wirksamkeit und Sicherheit von Liangxue Dihuang-Dekokt (LXDHD) bei Patienten mit blutenden Hämorrhoiden Grad I-III mit dem TCM-Muster „Wind-schädigende Darmkollateralen“. In die randomisierte, multizentrische, doppelblinde, aktiv kontrollierte Studie wurden 220 Patienten eingeschlossen, die 1:1 LXDHD oder Diosmin für 1 Woche erhielten. Im Vergleich zu Diosmin führte LXDHD bei Grad I zu einer schnelleren Blutstillung, bei Grad II-III zu niedrigeren Hämorrhoidektomieraten und zu einer verbesserten Stuhlkonsistenz (jeweils P < 0,05). Die Patientenzufriedenheit war in der LXDHD-Gruppe höher. Es wurden keine signifikanten Unterschiede bei Prolaps oder Lebensqualität gefunden, und es traten keine schwerwiegenden unerwünschten Ereignisse auf.",
+   "praxis": "Die Autoren schlussfolgern, dass LXDHD eine sichere und wirksame Behandlung für blutende Hämorrhoiden Grad I-III mit dem Muster „Wind-schädigende Darmkollateralen“ ist, insbesondere bei gleichzeitig bestehendem harten Stuhl.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257097/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Study on ancient classical prescription Liangxue Dihuang decoction in treating grade I-III bleeding hemorrhoids based on the combination of \"Diseases-Traditional Chinese Medicine syndromes-Clinical symptoms\": a randomized, multicenter, double-blind, double-dummy, active-controlled trial.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
@@ -3115,6 +3275,103 @@
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
   },
   {
+   "id": "pm43255281",
+   "typ": "studie",
+   "status": "RCT · Eur J Sport Sci",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-sport"
+   ],
+   "titel": "Die akuten Effekte von knie- versus hüftbasierten statischen Dehnübungen auf die Mechanik der distalen Hamstring-Sehnen",
+   "quelle": "Sahinis et al., Eur J Sport Sci 2027 · PMID 43255281",
+   "kurz": "Fazit der Autoren: Statisches Dehnen verändert die mechanischen Eigenschaften der distalen Hamstring-Sehnen. Das knieorientierte Dehnen wirkt vor allem auf die medialen Sehnen, das hüftorientierte vor allem auf die lateralen Sehnen. Die Autoren betonen, dass die Spezifität der akuten Anpassungen der Sehneneigenschaften durch Dehnübungen zu beachten ist.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43255281/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "The Acute Effects of Knee- Versus Hip-Based Static Stretching Maneuvers on Distal Hamstring Tendon Mechanics.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit legt nahe, dass die Wahl der Dehnposition (knie- oder hüftbasiert) die betroffenen Sehnenanteile unterschiedlich beeinflusst, was bei der Auswahl von Dehnübungen berücksichtigt werden kann.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43257516",
+   "typ": "studie",
+   "status": "RCT · Zh Nevrol Psikhiatr Im S S Korsakova",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Wirksamkeit und Sicherheit von Cortexin in der akuten Phase des ischämischen Schlaganfalls (Ergebnisse einer multizentrischen, randomisierten, doppelblinden, placebokontrollierten Studie)",
+   "quelle": "Shchukin et al., Zh Nevrol Psikhiatr Im S S Korsakova 2026 · PMID 43257516",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass Cortexin bei Patienten in der akuten und frühen Erholungsphase des ischämischen Schlaganfalls der Placebogabe überlegen war. Das Prüfpräparat zeigte ein günstiges und vorhersagbares Sicherheitsprofil. Bei Einbindung in eine umfassende Therapie erhöht Cortexin deutlich die Wahrscheinlichkeit eines günstigen funktionellen Ergebnisses.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257516/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Efficacy and safety of Cortexin in the acute phase of ischemic stroke. (Results from a multicenter, randomized, double-blind, placebo-controlled study)].",
+   "pruefung": 2,
+   "aenderung": "Die Studie spricht laut Abstract dafür, dass Cortexin als Zusatz zur Standardtherapie in der Schlaganfall-Akutphase die Chance auf ein günstiges funktionelles Ergebnis erhöhen kann; ob dies auch für die Praxis außerhalb dieser Studie gilt, lässt das Abstract offen.",
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43257286",
+   "typ": "studie",
+   "status": "RCT · J Vis Exp",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-sport"
+   ],
+   "titel": "Kältetherapie kombiniert mit Kurzwellendiathermie bei verzögertem Muskelkater (DOMS) bei männlichen Studenten: eine randomisierte kontrollierte Studie",
+   "quelle": "Xie et al., J Vis Exp 2026 · PMID 43257286",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass die kombinierte Kryotherapie und Kurzwellendiathermie in dieser Studienpopulation mit größeren kurzfristigen Verbesserungen bei DOMS-bezogenen klinischen, funktionellen und biochemischen Outcomes verbunden war als jede Intervention allein oder keine Intervention.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257286/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Cold Therapy Combined with Shortwave Diathermy for Delayed Onset Muscle Soreness in Male College Students: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43256210",
+   "typ": "studie",
+   "status": "RCT · Front Neurol",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro",
+    "phy-schulter"
+   ],
+   "titel": "Bilaterales Suspensionstraining verschiebt die Muskelaktivierung der oberen Extremität nach Schlaganfall in Richtung eines gesunden Musters: Eine explorative randomisierte Within-Subject-Studie mit unmittelbaren Befunden aus der Elektromyographie",
+   "quelle": "Lei et al., Front Neurol 2026 · PMID 43256210",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256210/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Bilateral suspension training shifts upper limb muscle activation toward healthy pattern in stroke: An exploratory randomized within-subject study of immediate evidence from electromyography.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43255537",
+   "typ": "studie",
+   "status": "RCT · Front Neurol",
+   "datum": "2026-12",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Differenzielle Muster der Gehirnreorganisation: Zwei Achsen der Konnektom-Neugewichtung erklären die motorische Erholung nach Schlaganfall",
+   "quelle": "Boddeda et al., Front Neurol 2026 · PMID 43255537",
+   "kurz": "Fazit der Autoren: Die Autoren schlagen zwei niedrigdimensionale Indizes vor, die die Neuverschaltung des Konnektoms in interpretierbarer Form zusammenfassen. Die Analysen sind explorativ und hypothesengenerierend, die Indizes wurden in einer einzelnen kleinen Kohorte definiert und geprüft. Vor einer klinischen Interpretation ist eine Validierung in einer unabhängigen Stichprobe erforderlich.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43255537/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Differential patterns of brain reorganization: two axes of connectome reweighting explain post-stroke motor recovery.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43252635",
    "typ": "studie",
    "status": "RCT · Zh Nevrol Psikhiatr Im S S Korsakova",
@@ -3122,13 +3379,17 @@
    "bereich": [
     "phy-neuro"
    ],
-   "titel": "[Effectiveness of stabilometric biofeedback in early medical rehabilitation following stroke].",
+   "titel": "Wirksamkeit des stabilometrischen Biofeedbacks in der frühen medizinischen Rehabilitation nach Schlaganfall",
    "quelle": "Minina et al., Zh Nevrol Psikhiatr Im S S Korsakova 2026 · PMID 43252635",
-   "kurz": "",
-   "praxis": "",
+   "kurz": "Untersucht wird die klinische Wirksamkeit des stabilometrischen Biofeedbacks in der frühen Rehabilitation nach Schlaganfall, gemessen an posturaler Kontrolle, motorischer Funktion und funktioneller Selbstständigkeit. Es handelt sich um eine prospektive randomisierte Studie mit 88 Patienten mit ischämischem Schlaganfall (je 44 pro Gruppe). Nach 14 Tagen verbesserte sich die Hauptgruppe (Standardrehabilitation plus stabilometrisches Biofeedback, 10 Sitzungen à 20 Minuten) stärker als die Vergleichsgruppe (Standardrehabilitation). Signifikante Unterschiede zeigten sich bei Gleichgewicht (BBS: 39,5 vs. 37,5; p=0,002), neurologischem Status (NIHSS: 3,0 vs. 5,0; p<0,001), Mobilität (RMI: 10,5 vs. 8,0; p<0,001) und funktioneller Selbstständigkeit (FIM: 111,0 vs. 106,0; p=0,044).",
+   "praxis": "Die Autoren schließen, dass die Integration des stabilometrischen Biofeedbacks in die frühe Rehabilitation bei Patienten mit beeinträchtigter statisch-motorischer Funktion nach Schlaganfall die Erholung von posturaler Kontrolle, Gehen und Selbstversorgung bis zum 14. Tag signifikant beschleunigt. Die Methode sei sicher und wirke gezielt auf sensomotorische Funktionen, was ihre pathogenetische Begründung innerhalb der Behandlungsstandards nach Schlaganfall unterstütze.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43252635/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "[Effectiveness of stabilometric biofeedback in early medical rehabilitation following stroke].",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Studie stützt den Einsatz des stabilometrischen Biofeedbacks als ergänzende Methode in der frühen Schlaganfall-Rehabilitation bei Patienten mit eingeschränkter statisch-motorischer Funktion, wobei die Autoren nur kurzfristige Effekte bis Tag 14 belegen."
   },
   {
    "id": "pm43253137",
@@ -4279,6 +4540,26 @@
    "aenderung": "Laut dieser Studie ist epidurales Hydromorphon im untersuchten Dosisverhältnis bezüglich des QoR-15-Scores nach 24 Stunden nicht unterlegen gegenüber Morphin."
   },
   {
+   "id": "pm43104686",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arthroscopy",
+   "datum": "2026-11",
+   "bereich": [
+    "ou-knie"
+   ],
+   "titel": "Aktuelle Techniken der Meniskuszentralisierung reduzieren die mediale Meniskusextrusion nach Reparatur der hinteren Wurzel des medialen Meniskus nicht zuverlässig: Systematische Übersichtsarbeit und Metaanalyse vergleichender Studien",
+   "quelle": "Moews et al., Arthroscopy 2027 · PMID 43104686",
+   "kurz": "Fazit der Autoren: Die verfügbaren vergleichenden Studien zeigen keine konsistente Reduktion der postoperativen Meniskusextrusion durch Zusatz einer Zentralisierung zur Reparatur des hinteren Wurzelrisses des medialen Meniskus. Die aktuelle Evidenz ist jedoch begrenzt und heterogen, mit Unterschieden bei Operationstechniken, Indikationen, Zeitpunkt der postoperativen MRT-Untersuchung und Ergebnisdefinitionen.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43104686/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Current Meniscal Centralization Techniques Do Not Reliably Reduce Meniscal Extrusion After Medial Meniscus Posterior Root Repair: A Systematic Review and Meta-analysis of Comparative Studies.",
+   "pruefung": 2,
+   "aenderung": "Nach dieser Arbeit ist die Zentralisierung zusätzlich zur Wurzelreparatur zur Reduktion der Meniskusextrusion nicht belegt; die Datenlage ist jedoch begrenzt und heterogen.",
+   "kurzTyp": "fazit"
+  },
+  {
    "id": "pm43059479",
    "typ": "studie",
    "status": "Meta-Analyse · Aliment Pharmacol Ther",
@@ -5368,6 +5649,81 @@
    "pruefung": 2
   },
   {
+   "id": "pm43085380",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "uro-niere"
+   ],
+   "titel": "Populationsmerkmale und Ergebnisse der Induktionsbehandlung bei Patienten mit metastasiertem klarzelligem Nierenzellkarzinom, behandelt mit Ipilimumab plus Nivolumab (A031704/PDIGREE): eine adaptive, randomisierte, offene Phase-3-Studie",
+   "quelle": "Zhang et al., Lancet Oncol 2027 · PMID 43085380",
+   "kurz": "Untersucht wurde eine auf Ipilimumab-Nivolumab basierende, am Ansprechen ausgerichtete Behandlungsstrategie bei metastasiertem klarzelligem Nierenzellkarzinom mit mittlerem oder ungünstigem IMDC-Risiko. In Schritt 1 erhielten 1111 eingeschlossene Patienten bis zu vier Zyklen Ipilimumab-Nivolumab; in Schritt 2 wurden 596 Patienten mit partiellem Ansprechen oder stabiler Erkrankung randomisiert Nivolumab allein oder Nivolumab plus Cabozantinib zugeteilt. Von 1093 Patienten, die mindestens eine Dosis Ipilimumab-Nivolumab erhielten, brachen 365 die Behandlung in Schritt 1 ab. In Schritt 1 traten 44 Todesfälle auf, von denen 15 möglicherweise mit der Behandlung zusammenhingen. Es wurden keine neuen Sicherheitssignale gegenüber früheren Studien festgestellt.",
+   "praxis": "Die Autoren schließen, dass die Ergebnisse die Anwendung von Ipilimumab-Nivolumab als Erstlinientherapie vor einer am Ansprechen ausgerichteten Behandlungsstrategie unterstützen. Dies gilt trotz des realen Versorgungssettings und einer vergleichsweise ungünstigen Risikopopulation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43085380/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Population characteristics and induction treatment outcomes of patients with metastatic clear-cell renal cell carcinoma treated with ipilimumab plus nivolumab (A031704/PDIGREE): an adaptive, randomised, open-label, phase 3 trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43063962",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "uro-prostata"
+   ],
+   "titel": "Prostata- und Beckenlymphknoten-Stereotaktische Körperbestrahlung (SBRT) versus reine Prostata-SBRT bei Hochrisiko-Prostatakarzinom mit lokalisierter Erkrankung (PACE-NODES): frühe Ergebnisse zu unerwünschten Ereignissen aus einer internationalen, offenen, randomisierten kontrollierten Phase-3-Studie",
+   "quelle": "Pathmanathan et al., Lancet Oncol 2027 · PMID 43063962",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43063962/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Prostate and pelvic nodal stereotactic body radiotherapy (SBRT) versus prostate-only SBRT for high-risk, localised prostate cancer (PACE-NODES): early adverse event results from an international, open-label, phase 3, randomised controlled trial.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm43109172",
+   "typ": "studie",
+   "status": "Meta-Analyse · Biomark Med",
+   "datum": "2026-11",
+   "bereich": [
+    "uro-blase",
+    "uro-niere"
+   ],
+   "titel": "Dysregulierte Expression von Tropomyosinen als diagnostischer Marker bei Krebserkrankungen",
+   "quelle": "Ma et al., Biomark Med 2026 · PMID 43109172",
+   "kurz": "Fazit der Autoren: Die diagnostische Leistung von TPM unterscheidet sich je nach Krebsart und TPM-Protein. TPM sollte daher nicht als einzelner pan-Krebs-Diagnosemarker interpretiert werden. Wegen des hohen Risikos eines Selektionsbias durch Fall-Kontroll-Designs sollten die gepoolten Schätzungen nicht als Leistung in einer klinisch relevanten diagnostischen Population gelten. Diese Werte müssen in größeren prospektiven Studien weiter validiert werden.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43109172/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Dysregulated expression of tropomyosins serves as a diagnostic marker in cancer.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43112885",
+   "typ": "studie",
+   "status": "RCT · Lancet Oncol",
+   "datum": "2026-11",
+   "bereich": [
+    "uro-niere"
+   ],
+   "titel": "Fruquintinib plus Sintilimab versus Axitinib oder Everolimus bei Patienten mit fortgeschrittenem Nierenzellkarzinom (FRUSICA-2): eine offene, randomisierte kontrollierte Phase-3-Studie",
+   "quelle": "Qu et al., Lancet Oncol 2027 · PMID 43112885",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112885/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Fruquintinib plus sintilimab versus axitinib or everolimus in patients with advanced renal cell carcinoma (FRUSICA-2): an open-label, phase 3, randomised controlled trial.",
+   "pruefung": 2
+  },
+  {
    "id": "pm43035127",
    "typ": "studie",
    "status": "Meta-Analyse · Crit Rev Oncol Hematol",
@@ -6046,6 +6402,28 @@
    "originaltitel": "The impact of non-radical hysterectomy on urinary functions: urodynamic assessment - a systematic review and meta-analysis.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm43020742",
+   "typ": "studie",
+   "status": "RCT · Pancreatology",
+   "datum": "2026-11",
+   "bereich": [
+    "vis-hpb",
+    "vis-notfall",
+    "vis-periop"
+   ],
+   "titel": "Die Rolle von Procalcitonin bei der Steuerung der Antibiotikatherapie bei akuter Pankreatitis: Eine randomisierte kontrollierte Studie",
+   "quelle": "Chakravarthy et al., Pancreatology 2027 · PMID 43020742",
+   "kurz": "Fazit der Autoren: In dieser monozentrischen randomisierten Studie führte die PCT-gesteuerte Antibiotikatherapie im Vergleich zur Standardbehandlung nicht zu einer statistisch signifikanten Reduktion des Antibiotikaverbrauchs. Größere, entsprechend powerte multizentrische Studien, besonders bei Patienten mit Risiko für eine infizierte pankreatische Nekrose, sind erforderlich, um zu klären, ob die PCT-gesteuerte Therapie eine klinisch bedeutsame Rolle in der Antibiotic Stewardship haben kann.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43020742/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Role of procalcitonin in guiding antibiotic therapy in acute pancreatitis: A randomised controlled trial.",
+   "pruefung": 2,
+   "aenderung": "Laut dieser Arbeit ist die PCT-gesteuerte Antibiotikatherapie bei akuter Pankreatitis auf Basis dieser Studie nicht als Verfahren zur Reduktion des Antibiotikaverbrauchs belegt; größere Studien sind dafür erforderlich.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm43078287",
@@ -7342,6 +7720,44 @@
    "ki": true,
    "quelleTyp": "pubmed",
    "originaltitel": "Efficacy of continuous zanubrutinib monotherapy versus fixed-duration acalabrutinib plus venetoclax or venetoclax plus obinutuzumab in treatment-naïve chronic lymphocytic leukemia: a network meta-analysis.",
+   "pruefung": 2
+  },
+  {
+   "id": "pm42982319",
+   "typ": "studie",
+   "status": "RCT · Arch Phys Med Rehabil",
+   "datum": "2026-11",
+   "bereich": [
+    "phy-kardio",
+    "phy-geri"
+   ],
+   "titel": "Effekte von funktionellem Inspirationsmuskeltraining bei Menschen mit Adipositas: Eine randomisierte kontrollierte Studie",
+   "quelle": "Yigit et al., Arch Phys Med Rehabil 2027 · PMID 42982319",
+   "kurz": "Fazit der Autoren: Beide Trainingsprogramme verbesserten die funktionelle Leistungsfähigkeit und die meisten sekundären Ergebnisse bei Adipositas ähnlich. FIMT bot zusätzliche Vorteile bei den Ventilationsantworten und der Inspirationsmuskelleistung. Die Autoren halten FIMT für einen machbaren Ansatz, der in Trainingsprogramme für Adipositas integriert werden könnte.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42982319/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Functional Inspiratory Muscle Training in Individuals With Obesity: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm43055422",
+   "typ": "studie",
+   "status": "RCT · Mult Scler",
+   "datum": "2026-11",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Ergebnisse des Studienprogramms zum überwachten versus telerehabilitativen Bewegungstraining bei Multipler Sklerose: Eine vergleichende Wirksamkeitsstudie",
+   "quelle": "Backus et al., Mult Scler 2027 · PMID 43055422",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43055422/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Primary results of the supervised versus telerehabilitation exercise program for multiple sclerosis trial: A comparative effectiveness trial.",
    "pruefung": 2
   },
   {
@@ -8943,15 +9359,20 @@
    "status": "RCT · Eur Urol Focus",
    "datum": "2026-10",
    "bereich": [
-    "uro-stein"
+    "uro-stein",
+    "uro-niere"
    ],
-   "titel": "First-in-clinical Evaluation of Dual Contrast-enhanced Ultrasound-guided PCNL: A Multicenter Randomized Trial Versus Fluoroscopy.",
+   "titel": "Erstmalige klinische Evaluation der dualen kontrastmittelverstärkten ultraschallgesteuerten PCNL: Eine multizentrische randomisierte Studie im Vergleich zur Fluoroskopie",
    "quelle": "Shen et al., Eur Urol Focus 2026 · PMID 42823258",
-   "kurz": "",
+   "kurz": "Fazit der Autoren: D-CEUS ermöglicht laut den Autoren eine genaue und sichere Punktion, eine effiziente Zugangsbahn-Anlage und eine Echtzeit-Bestätigung des Kelchzugangs ohne Strahlenbelastung. Die Autoren sehen die Befunde als Grundlage für weitere Evaluationen von D-CEUS als strahlenfreie Alternative zur Fluoroskopie beim Nierenzugang während PCNL. Sie nennen als Einschränkung, dass das offene (nicht verblindete) Design die Robustheit der Ergebnisse beeinträchtigen kann.",
    "praxis": "",
    "link": "https://pubmed.ncbi.nlm.nih.gov/42823258/",
-   "ki": false,
-   "quelleTyp": "pubmed"
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "First-in-clinical Evaluation of Dual Contrast-enhanced Ultrasound-guided PCNL: A Multicenter Randomized Trial Versus Fluoroscopy.",
+   "pruefung": 2,
+   "aenderung": "Die Arbeit stützt die weitere Prüfung von D-CEUS als strahlenfreie Alternative zur Fluoroskopie beim Nierenzugang während PCNL, ist aber aufgrund des offenen Designs noch nicht abschließend belegt.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42919758",
@@ -10043,6 +10464,66 @@
    "originaltitel": "24-hour glycemic and cardiovascular responses after aerobic sessions in type-1 diabetics: A randomized crossover study.",
    "pruefung": 2,
    "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42854889",
+   "typ": "studie",
+   "status": "Meta-Analyse · Arch Phys Med Rehabil",
+   "datum": "2026-10",
+   "bereich": [
+    "phy-sport",
+    "phy-schmerz"
+   ],
+   "titel": "Optimale Dextrosekonzentration für die Prolotherapie bei Tendinopathie: Systematische Übersichtsarbeit und Netzwerk-Metaanalyse randomisierter kontrollierter Studien",
+   "quelle": "Sahlan et al., Arch Phys Med Rehabil 2027 · PMID 42854889",
+   "kurz": "Verglichen wird die Wirksamkeit verschiedener Dextrosekonzentrationen in der Prolotherapie zur Schmerzreduktion bei Patienten mit Tendinopathie. Es handelt sich um eine systematische Übersichtsarbeit und Netzwerk-Metaanalyse randomisierter kontrollierter Studien; eingeschlossen wurden 9 Studien mit 490 Teilnehmenden. Im Vergleich zu Kochsalz reduzierten 15% Dextrose (MD=-4,66; 95%-KI -5,36 bis -3,96) und 5% Dextrose (MD=-3,55; 95%-KI -4,24 bis -2,86) den Schmerz über die minimal klinisch wichtige Differenz von 1,4 Punkten hinaus. Beide Schätzungen stammen aus einer einzigen Studie mit drei Gruppen bei lateraler Epicondylitis; 20% Dextrose und 10,7% Dextrose-Morrhuat unterschieden sich nicht von Kochsalz. Die Sicherheit der Evidenz wurde als niedrig bis sehr niedrig eingestuft.",
+   "praxis": "Die Evidenz zur optimalen Dextrosekonzentration bei Tendinopathie ist begrenzt. Der scheinbare Vorteil von 5% und 15% Dextrose beruht auf einer einzigen Studie und könnte eher auf Unterschiede in Sehnenlokalisation, Injektionsschema und Nachbeobachtung als auf die Konzentration allein zurückzuführen sein. Vor Dosierungsempfehlungen werden ausreichend powerte Studien benötigt, die Konzentrationen direkt miteinander vergleichen.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42854889/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Optimal Dextrose Concentration for Prolotherapy in Tendinopathy: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Aus dieser Arbeit lassen sich laut Autoren noch keine Dosierungsempfehlungen für die Praxis ableiten; die Ergebnisse sind nur eingeschränkt belastbar."
+  },
+  {
+   "id": "pm42913768",
+   "typ": "studie",
+   "status": "RCT · Arch Phys Med Rehabil",
+   "datum": "2026-10",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Wirkung von bimodalem Signal-Biofeedback auf das supraglottische Schluckmanöver bei Menschen mit Dysphagie nach Schlaganfall: Eine randomisierte kontrollierte Studie",
+   "quelle": "Wang et al., Arch Phys Med Rehabil 2027 · PMID 42913768",
+   "kurz": "Untersucht wird, ob bimodales Biofeedback, das einen Beschleunigungssensor und einen nasalen Luftstromsensor kombiniert, das supraglottische Schluckmanöver bei Patienten mit Schluckstörung nach Schlaganfall verbessert. Es handelt sich um eine prospektive randomisierte kontrollierte Studie mit insgesamt 30 Patienten (je 15 in Versuchs- und Kontrollgruppe). Nach der Intervention und im Ein-Monats-Follow-up hatten Patienten der Versuchsgruppe signifikant höhere Werte auf der Functional Oral Intake Scale als die Kontrollgruppe (P<,001). Nach der Intervention war der Anteil der Werte ≥6 auf der Penetration-Aspiration Scale in der Versuchsgruppe signifikant niedriger als in der Kontrollgruppe (P=,026).",
+   "praxis": "Die Autoren schließen, dass supraglottisches Schlucken mit bimodalem Biofeedback zu signifikanten Verbesserungen der Schluckfunktion bei Patienten mit Dysphagie nach Schlaganfall führen kann.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42913768/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effect of Bimodal Signal Biofeedback on the Supraglottic Swallowing Maneuver in Individuals With Poststroke Dysphagia: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)"
+  },
+  {
+   "id": "pm42830125",
+   "typ": "studie",
+   "status": "RCT · Arch Phys Med Rehabil",
+   "datum": "2026-10",
+   "bereich": [
+    "phy-neuro"
+   ],
+   "titel": "Auswirkungen von Training mit Blutflussrestriktion auf die motorische Funktion der unteren Extremität und das Gleichgewicht bei Menschen nach einem Schlaganfall: Eine randomisierte kontrollierte Studie",
+   "quelle": "Ma et al., Arch Phys Med Rehabil 2027 · PMID 42830125",
+   "kurz": "Untersucht wurde, ob Training mit Blutflussrestriktion (BFR), entweder als BFR-Gehen oder als Krafttraining mit geringer Last und BFR (LL-BFR), die motorische Funktion der unteren Extremität und das Gleichgewicht bei Schlaganfallpatienten verbessert. Es handelte sich um eine einfach verblindete randomisierte kontrollierte Studie mit 96 Patienten auf einer stationären Reha-Station. Beide BFR-Gruppen verbesserten sich bei der FMA-LE stärker als die Kontrollgruppe (BFR-Gehen: 1,66 Punkte; LL-BFR: 2,25 Punkte), ohne Unterschied zwischen den beiden BFR-Varianten. Auch bei BBS, TUG und 30sSTS schnitten beide BFR-Gruppen besser ab als die Kontrollgruppe. 34,4 % der LL-BFR-Teilnehmer erreichten die MCID für die FMA-LE gegenüber 15,6 % in der Kontrollgruppe. Es traten keine schwerwiegenden Nebenwirkungen auf.",
+   "praxis": "Ein 3-wöchiges Programm mit BFR-Gehen oder LL-BFR verbesserte Gleichgewicht und Mobilität über das konventionelle Training hinaus. Die durchschnittliche Verbesserung ist zwar gering, aber deutlich mehr Patienten können eine klinisch bedeutsame Verbesserung erreichen. Vor einem routinemäßigen klinischen Einsatz sind größere und längerfristige Studien erforderlich.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42830125/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Blood Flow Restriction Training on Lower Limb Motor Function and Balance in Individuals With Stroke: A Randomized Controlled Trial.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Arbeit stützt, dass BFR-Training als Ergänzung zur Standardrehabilitation bei Schlaganfallpatienten eine klinisch relevante Verbesserung bewirken kann, wobei die Autoren den routinemäßigen Einsatz erst nach größeren, längerfristigen Studien für angebracht halten."
   },
   {
    "id": "pm43252314",
@@ -11962,6 +12443,42 @@
    "pruefung": 2
   },
   {
+   "id": "pm42765518",
+   "typ": "studie",
+   "status": "Meta-Analyse · Scand J Gastroenterol",
+   "datum": "2026-09",
+   "bereich": [
+    "vis-oeso",
+    "vis-endokrin"
+   ],
+   "titel": "Wirksamkeit einer zusätzlichen hyperthermen intraperitonealen Chemotherapie (HIPEC) beim Magenkarzinom mit peritonealer Metastasierung: eine aktualisierte systematische Übersichtsarbeit und Metaanalyse",
+   "quelle": "Cao et al., Scand J Gastroenterol 2027 · PMID 42765518",
+   "kurz": "Fazit der Autoren: Die Autoren schließen, dass eine zusätzliche HIPEC insgesamt mit einem längeren Gesamtüberleben assoziiert war, besonders in Studien mit kombinierter CRS. Der scheinbare Überlebensvorteil wurde jedoch hauptsächlich in observationellen Kohortenstudien beobachtet und in der gepoolten Analyse der randomisierten Studien nicht bestätigt.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42765518/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Efficacy of additional hyperthermic intraperitoneal chemotherapy for gastric cancer with peritoneal metastasis: an updated systematic review and meta-analysis.",
+   "pruefung": 2,
+   "kurzTyp": "fazit"
+  },
+  {
+   "id": "pm42765458",
+   "typ": "studie",
+   "status": "Meta-Analyse · Scand J Gastroenterol",
+   "datum": "2026-09",
+   "bereich": [
+    "vis-kolo"
+   ],
+   "titel": "Prognostic and severity value of the neutrophil-to-lymphocyte ratio in patients with acute diverticulitis: a systematic review with meta-analysis.",
+   "quelle": "Castro-Suárez et al., Scand J Gastroenterol 2027 · PMID 42765458",
+   "kurz": "",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42765458/",
+   "ki": false,
+   "quelleTyp": "pubmed"
+  },
+  {
    "id": "pm42775537",
    "typ": "studie",
    "status": "RCT · Dis Colon Rectum",
@@ -12955,6 +13472,28 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Factors associated with uncompleted emergency department care: a systematic review and meta-analysis.",
    "pruefung": 2
+  },
+  {
+   "id": "pm42772542",
+   "typ": "studie",
+   "status": "RCT · Arch Phys Med Rehabil",
+   "datum": "2026-09",
+   "bereich": [
+    "phy-neuro",
+    "phy-schulter",
+    "phy-schmerz"
+   ],
+   "titel": "Effekte der transkutanen elektrischen Nervenstimulation (TENS), der neuromuskulären Elektrostimulation (NMES) und einer Kombinationstherapie auf Schulterschmerz und Funktion bei hemiplegischer Schulter nach Schlaganfall",
+   "quelle": "Külekçioğlu et al., Arch Phys Med Rehabil 2027 · PMID 42772542",
+   "kurz": "Fazit der Autoren: Im Vergleich zu TENS oder NMES allein verbesserte die Kombinationsintervention Schmerzen, schulterbezogene Einschränkungen und die Schulterbeweglichkeit, nicht aber die Motorik der oberen Extremität, die Spastik oder die Alltagsaktivitäten (ADL). Kombinierte Elektrostimulation könnte eine nützliche Ergänzung zur Behandlung von Schmerz und Schulterfunktion in der frühen Schlaganfallrehabilitation sein, wobei größere Studien zur Bestätigung dieser Befunde nötig sind.",
+   "praxis": "",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42772542/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Effects of Transcutaneous Electrical Nerve Stimulation, Neuromuscular Electrical Stimulation, and Combination Therapy on Hemiplegic Shoulder Pain and Function After Stroke.",
+   "pruefung": 2,
+   "aenderung": "Die kombinierte Elektrostimulation (TENS+NMES) könnte laut dieser Arbeit als ergänzende Maßnahme bei Schmerz und Schulterfunktion in der frühen Schlaganfallrehabilitation in Betracht kommen, wobei die Autoren größere Studien zur Bestätigung für nötig halten.",
+   "kurzTyp": "fazit"
   },
   {
    "id": "pm42789938",
@@ -16907,6 +17446,27 @@
    "quelleTyp": "pubmed",
    "originaltitel": "Kinesio taping for knee osteoarthritis: A single-blind, randomised controlled trial.",
    "pruefung": 2
+  },
+  {
+   "id": "pm42227342",
+   "typ": "studie",
+   "status": "RCT · Disabil Rehabil",
+   "datum": "2026-06",
+   "bereich": [
+    "phy-neuro",
+    "phy-geri"
+   ],
+   "titel": "Machbarkeit und vorläufige Effekte von axialem Rollen auf Gleichgewicht und funktionelle Mobilität bei Menschen mit Parkinson-Krankheit: eine einfach verblindete randomisierte kontrollierte Pilotstudie",
+   "quelle": "Elsherif et al., Disabil Rehabil 2027 · PMID 42227342",
+   "kurz": "Untersucht wurde die Machbarkeit von axialem Rollen anhand vorab festgelegter Kriterien sowie Veränderungen von Gleichgewicht und Mobilität. Es handelte sich um eine einfach verblindete randomisierte kontrollierte Pilotstudie mit 32 Personen mit Parkinson-Krankheit. Axiales Rollen war machbar, sicher und gut akzeptiert; die Ziele für Eignung, Rekrutierung, Verbleib und Adhärenz wurden übertroffen. Im Gruppenvergleich zeigten sich zugunsten von SMNR-AR Vorteile bei Gleichgewicht und Mobilität (p < 0,001 bis 0,027), nicht jedoch bei der Sturzangst, die sich nur unter SMNR verbesserte.",
+   "praxis": "Axiales Rollen scheint bei Menschen mit Parkinson-Krankheit sicher und machbar zu sein und kann Gleichgewicht und Mobilität verbessern, nicht jedoch die Sturzangst im Vergleich zur standardmäßigen multidisziplinären neurologischen Rehabilitation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/42227342/",
+   "ki": true,
+   "quelleTyp": "pubmed",
+   "originaltitel": "Feasibility and preliminary effects of axial rolling on balance and functional mobility in people with Parkinson's disease: a single-blind randomised controlled pilot study.",
+   "pruefung": 2,
+   "praxisLabel": "Fazit der Autoren (laut Abstract)",
+   "aenderung": "Die Ergebnisse deuten darauf hin, dass axiales Rollen als Ergänzung zur multidisziplinären Rehabilitation bei Parkinson Gleichgewicht und Mobilität verbessern kann, wobei die Autoren keine Wirkung auf die Sturzangst nennen."
   },
   {
    "id": "pm42339598",
